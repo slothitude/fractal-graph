@@ -1,0 +1,6 @@
+# holds the ChatGPT session cookies — NEVER commit
+chrome-profile*/
+.ask-lock*/
+__pycache__/
+*.pyc
+.venv/
