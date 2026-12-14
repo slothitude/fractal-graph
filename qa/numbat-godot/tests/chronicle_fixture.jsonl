@@ -1,0 +1,7 @@
+{"command":"echo one","decision":"allow","round":1,"risk_tier":"R0","ts":1765668000.0,"proposer":"fixture","output_tail":"one"}
+{"command":"rm -rf /tmp/x","decision":"escalate-allowed","round":2,"risk_tier":"R2","ts":1765668060.0,"proposer":"fixture","output_tail":""}
+{this line is corrupt on purpose - the reader must skip it}
+"and this bare string is a non-dict record - skipped too"
+{"command":"curl example.com","decision":"escalate-denied","round":3,"risk_tier":"R1","ts":1765668120.0,"proposer":"fixture","output_tail":"blocked by denylist"}
+{"command":"echo four","decision":"deny","round":4,"risk_tier":"R1","ts":1765668180.0,"proposer":"fixture","output_tail":"tier cap exceeded"}
+{"command":"echo five","decision":"allow","round":5,"risk_tier":"R0","ts":1765668240.0,"proposer":"fixture","output_tail":"five"}

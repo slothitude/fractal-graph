@@ -1,0 +1,51 @@
+{
+  "embedding_entries": 239,
+  "experiment": "flagship_v01 policy comparison at decision granularity",
+  "notes": "LIMITS: (1) one workload family \u2014 train/test are the same 100-task compile/IO generator, seeds 4500 vs 4501 differ only in rng draws, so this measures within-family emulation, not generalisation; compact state_text (tick/resources/counts/history tail) aliases many distinct decisions to the same text, and the measured cosine sim_mean is >= 0.7 on EVERY held-out decision \u2014 the hashed state embedding cannot discriminate decisions here (the spec's warning that similarity is not confidence, observed), so P3's similarity floor never fires and its abstentions come from neighbour comparability/disagreement. (2) OFF-POLICY: the TRAIN probabilities were produced by d1-2B while it drove the episode, so the embeddings organ imitates d1 rather than learning from realised outcomes \u2014 no deadline/turnaround labels are used yet (spec's off-policy caveat; IPS/doubly-robust evaluation is future work). (3) P4's top1 agreement and tau are 1.0 by construction: it is the reference being emulated, not a competitor. (4) d1 saw at most MAX_ASK=12 candidates per question (live server 512-token batch); unasked candidates carry a deterministic appended tail in P4's ranking. (5) one episode per role \u2014 small sample, no error bars. (6) P3 abstentions are excluded from its accuracy metrics, so its answered-set is a self-selected easy subset; safe-autonomy cost is the abstention rate, not accuracy.",
+  "policies": {
+    "P1_traditional": {
+      "answered": 228,
+      "interactive_first_decisions": 118,
+      "interactive_first_rate": 1.0,
+      "mean_kendall_tau": -0.0672,
+      "top1_agreement_d1": 0.1974
+    },
+    "P2_embeddings_no_abstention": {
+      "answered": 228,
+      "interactive_first_decisions": 118,
+      "interactive_first_rate": 0.4661,
+      "mean_kendall_tau": 0.0645,
+      "top1_agreement_d1": 0.1842
+    },
+    "P3_numbat_abstention": {
+      "abstain_reasons": {
+        "neighbour disagreement": 77,
+        "no comparable neighbour": 80
+      },
+      "abstained": 157,
+      "abstention_rate": 0.6886,
+      "answered": 228,
+      "answered_non_abstained": 71,
+      "interactive_first_decisions": 37,
+      "interactive_first_rate": 0.3784,
+      "mean_kendall_tau": 0.0371,
+      "top1_agreement_d1": 0.0746
+    },
+    "P4_d1_reference": {
+      "answered": 228,
+      "by_construction": true,
+      "interactive_first_decisions": 118,
+      "interactive_first_rate": 0.3644,
+      "mean_kendall_tau": 1.0,
+      "top1_agreement_d1": 1.0
+    }
+  },
+  "test_domain_units": 228,
+  "test_file": "C:\\Users\\aaron\\AppData\\Local\\Temp\\gym_full\\full_decisions_seed4501.jsonl",
+  "test_records": 86,
+  "test_seed": 4501,
+  "test_units_skipped_d1_fallback": 0,
+  "train_file": "C:\\Users\\aaron\\AppData\\Local\\Temp\\gym_full\\full_decisions_seed4500.jsonl",
+  "train_records": 80,
+  "train_seed": 4500
+}

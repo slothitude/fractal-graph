@@ -1,0 +1,676 @@
+{
+  "chance_all_test_units": 0.1638,
+  "diagnostics": {
+    "P2c_standardized_domain_blind": {
+      "abstain_keys": {
+        "admit/20": 2,
+        "admit/24": 1,
+        "admit/29": 2,
+        "admit/35": 1,
+        "admit/39": 1,
+        "admit/41": 2,
+        "admit/43": 2,
+        "admit/46": 2,
+        "admit/51": 2,
+        "admit/56": 1,
+        "admit/57": 3,
+        "disk/20": 3
+      },
+      "abstained": 22,
+      "abstention_rate": 0.0965,
+      "answered": 206,
+      "label": "P2c numeric-probe standardized (domain-blind global)",
+      "lift_over_chance": 0.0841,
+      "mean_chance": 0.178,
+      "mean_kendall_tau": 0.1345,
+      "per_arity_bucket": {
+        "large (13+)": {
+          "chance": 0.0553,
+          "top1": 0.119,
+          "units": 84
+        },
+        "medium (5-12)": {
+          "chance": 0.1438,
+          "top1": 0.25,
+          "units": 64
+        },
+        "small (2-4)": {
+          "chance": 0.3937,
+          "top1": 0.4828,
+          "units": 58
+        }
+      },
+      "per_domain": {
+        "admit": {
+          "chance": 0.1274,
+          "top1": 0.119,
+          "units": 42
+        },
+        "cpu": {
+          "chance": 0.2685,
+          "top1": 0.3125,
+          "units": 48
+        },
+        "disk": {
+          "chance": 0.1128,
+          "top1": 0.1972,
+          "units": 71
+        },
+        "network": {
+          "chance": 0.2316,
+          "top1": 0.4444,
+          "units": 45
+        }
+      },
+      "top1_agreement_d1": 0.2621,
+      "units": 228
+    },
+    "P2c_standardized_in_sample": {
+      "abstain_keys": {},
+      "abstained": 0,
+      "abstention_rate": 0.0,
+      "answered": 214,
+      "label": "P2c numeric-probe standardized (IN-SAMPLE, train units)",
+      "lift_over_chance": 0.4934,
+      "mean_chance": 0.1515,
+      "mean_kendall_tau": 0.2834,
+      "per_arity_bucket": {
+        "large (13+)": {
+          "chance": 0.0464,
+          "top1": 0.6456,
+          "units": 79
+        },
+        "medium (5-12)": {
+          "chance": 0.1275,
+          "top1": 0.5955,
+          "units": 89
+        },
+        "small (2-4)": {
+          "chance": 0.3786,
+          "top1": 0.7391,
+          "units": 46
+        }
+      },
+      "per_domain": {
+        "admit": {
+          "chance": 0.0679,
+          "top1": 0.7966,
+          "units": 59
+        },
+        "cpu": {
+          "chance": 0.2647,
+          "top1": 0.75,
+          "units": 48
+        },
+        "disk": {
+          "chance": 0.1215,
+          "top1": 0.5072,
+          "units": 69
+        },
+        "network": {
+          "chance": 0.193,
+          "top1": 0.5263,
+          "units": 38
+        }
+      },
+      "top1_agreement_d1": 0.6449,
+      "units": 214
+    },
+    "P2c_standardized_per_arity": {
+      "abstain_keys": {
+        "admit/14": 1,
+        "admit/20": 2,
+        "admit/24": 1,
+        "admit/29": 2,
+        "admit/35": 1,
+        "admit/39": 1,
+        "admit/41": 2,
+        "admit/43": 2,
+        "admit/46": 2,
+        "admit/51": 2,
+        "admit/56": 1,
+        "admit/57": 3,
+        "admit/6": 1,
+        "cpu/14": 2,
+        "cpu/15": 5,
+        "cpu/19": 1,
+        "cpu/9": 1,
+        "disk/20": 3,
+        "network/4": 4
+      },
+      "abstained": 37,
+      "abstention_rate": 0.1623,
+      "answered": 191,
+      "label": "P2c numeric-probe, standardized (per domain+arity)",
+      "lift_over_chance": 0.0796,
+      "mean_chance": 0.1822,
+      "mean_kendall_tau": 0.1493,
+      "per_arity_bucket": {
+        "large (13+)": {
+          "chance": 0.0539,
+          "top1": 0.0933,
+          "units": 75
+        },
+        "medium (5-12)": {
+          "chance": 0.1439,
+          "top1": 0.2742,
+          "units": 62
+        },
+        "small (2-4)": {
+          "chance": 0.4043,
+          "top1": 0.4815,
+          "units": 54
+        }
+      },
+      "per_domain": {
+        "admit": {
+          "chance": 0.1279,
+          "top1": 0.175,
+          "units": 40
+        },
+        "cpu": {
+          "chance": 0.3141,
+          "top1": 0.4359,
+          "units": 39
+        },
+        "disk": {
+          "chance": 0.1128,
+          "top1": 0.1831,
+          "units": 71
+        },
+        "network": {
+          "chance": 0.2298,
+          "top1": 0.3171,
+          "units": 41
+        }
+      },
+      "top1_agreement_d1": 0.2618,
+      "units": 228
+    },
+    "P2c_standardized_pooled": {
+      "abstain_keys": {},
+      "abstained": 0,
+      "abstention_rate": 0.0,
+      "answered": 228,
+      "label": "P2c numeric-probe, standardized (pooled per domain)",
+      "lift_over_chance": 0.016,
+      "mean_chance": 0.1638,
+      "mean_kendall_tau": 0.1025,
+      "per_arity_bucket": {
+        "large (13+)": {
+          "chance": 0.0501,
+          "top1": 0.0,
+          "units": 106
+        },
+        "medium (5-12)": {
+          "chance": 0.1438,
+          "top1": 0.25,
+          "units": 64
+        },
+        "small (2-4)": {
+          "chance": 0.3937,
+          "top1": 0.431,
+          "units": 58
+        }
+      },
+      "per_domain": {
+        "admit": {
+          "chance": 0.0962,
+          "top1": 0.0984,
+          "units": 61
+        },
+        "cpu": {
+          "chance": 0.2685,
+          "top1": 0.2292,
+          "units": 48
+        },
+        "disk": {
+          "chance": 0.1103,
+          "top1": 0.1081,
+          "units": 74
+        },
+        "network": {
+          "chance": 0.2316,
+          "top1": 0.3556,
+          "units": 45
+        }
+      },
+      "top1_agreement_d1": 0.1798,
+      "units": 228
+    },
+    "nearest_positive_gauge": {
+      "abstained": 37,
+      "abstention_rate": 0.1623,
+      "answered": 191,
+      "label": "P2c-1NN numeric gauge (per domain+arity)",
+      "mean_chance": 0.1822,
+      "mean_kendall_tau": 0.2045,
+      "top1_agreement_d1": 0.2827,
+      "units": 228
+    }
+  },
+  "dim": 16,
+  "epochs": 200,
+  "experiment": "P2c numeric-probe decision organ (Numbat ladder rung)",
+  "live": {
+    "seeds": {
+      "4500": {
+        "calls": 80,
+        "episode": {
+          "completed": 100,
+          "controller": "snapshot_capture",
+          "cpu_utilisation": 0.5519,
+          "deadline_misses": 49,
+          "deadlock_ticks": 0,
+          "disk_utilisation": 0.8994,
+          "makespan": 159,
+          "mean_turnaround": 68.49,
+          "network_utilisation": 0.5723,
+          "p95_interactive_turnaround": 69,
+          "seed": 4500,
+          "simulation_seconds": 21.503,
+          "total": 100,
+          "unfinished": [],
+          "weighted_completion_cost": 40517
+        },
+        "errors": 0,
+        "live_records_self_replay_ok": true,
+        "live_vs_collected": {
+          "common_ticks": 80,
+          "decisions": 239,
+          "exact_prob_rate": 1.0,
+          "exact_probs": 239,
+          "max_prob_delta": 0.0,
+          "same_top": 239,
+          "same_top_rate": 1.0,
+          "ticks_a": 80,
+          "ticks_b": 80
+        }
+      },
+      "4501": {
+        "calls": 86,
+        "episode": {
+          "completed": 100,
+          "controller": "snapshot_capture",
+          "cpu_utilisation": 0.5073,
+          "deadline_misses": 49,
+          "deadlock_ticks": 0,
+          "disk_utilisation": 0.8889,
+          "makespan": 171,
+          "mean_turnaround": 71.67,
+          "network_utilisation": 0.6023,
+          "p95_interactive_turnaround": 82,
+          "seed": 4501,
+          "simulation_seconds": 22.428,
+          "total": 100,
+          "unfinished": [],
+          "weighted_completion_cost": 42309
+        },
+        "errors": 0,
+        "live_records_self_replay_ok": true,
+        "live_vs_collected": {
+          "common_ticks": 86,
+          "decisions": 252,
+          "exact_prob_rate": 1.0,
+          "exact_probs": 252,
+          "max_prob_delta": 0.0,
+          "same_top": 252,
+          "same_top_rate": 1.0,
+          "ticks_a": 86,
+          "ticks_b": 86
+        }
+      }
+    }
+  },
+  "lr": 0.05,
+  "policies": {
+    "P1_traditional": {
+      "abstained": 0,
+      "abstention_rate": 0.0,
+      "answered": 228,
+      "label": "P1 traditional",
+      "mean_kendall_tau": -0.0672,
+      "top1_agreement_d1": 0.1974,
+      "units": 228
+    },
+    "P2_embeddings_token_recomputed": {
+      "answered": 228,
+      "mean_kendall_tau": 0.126,
+      "top1_agreement_d1": 0.1711
+    },
+    "P2b_embeddings_feature_recomputed": {
+      "answered": 226,
+      "mean_kendall_tau": 0.2049,
+      "top1_agreement_d1": 0.1903
+    },
+    "P2c_numeric_probe": {
+      "abstain_keys": {
+        "admit/14": 1,
+        "admit/20": 2,
+        "admit/24": 1,
+        "admit/29": 2,
+        "admit/35": 1,
+        "admit/39": 1,
+        "admit/41": 2,
+        "admit/43": 2,
+        "admit/46": 2,
+        "admit/51": 2,
+        "admit/56": 1,
+        "admit/57": 3,
+        "admit/6": 1,
+        "cpu/14": 2,
+        "cpu/15": 5,
+        "cpu/19": 1,
+        "cpu/9": 1,
+        "disk/20": 3,
+        "network/4": 4
+      },
+      "abstained": 37,
+      "abstention_rate": 0.1623,
+      "answered": 191,
+      "label": "P2c numeric-probe (per domain+arity)",
+      "lift_over_chance": 0.001,
+      "mean_chance": 0.1822,
+      "mean_kendall_tau": -0.047,
+      "per_arity_bucket": {
+        "large (13+)": {
+          "chance": 0.0539,
+          "top1": 0.0133,
+          "units": 75
+        },
+        "medium (5-12)": {
+          "chance": 0.1439,
+          "top1": 0.1774,
+          "units": 62
+        },
+        "small (2-4)": {
+          "chance": 0.4043,
+          "top1": 0.4259,
+          "units": 54
+        }
+      },
+      "per_domain": {
+        "admit": {
+          "chance": 0.1279,
+          "top1": 0.175,
+          "units": 40
+        },
+        "cpu": {
+          "chance": 0.3141,
+          "top1": 0.4103,
+          "units": 39
+        },
+        "disk": {
+          "chance": 0.1128,
+          "top1": 0.1127,
+          "units": 71
+        },
+        "network": {
+          "chance": 0.2298,
+          "top1": 0.0976,
+          "units": 41
+        }
+      },
+      "top1_agreement_d1": 0.1832,
+      "units": 228
+    },
+    "P2c_numeric_probe_in_sample": {
+      "abstain_keys": {},
+      "abstained": 0,
+      "abstention_rate": 0.0,
+      "answered": 214,
+      "label": "P2c numeric-probe (IN-SAMPLE, train units)",
+      "lift_over_chance": 0.1569,
+      "mean_chance": 0.1515,
+      "mean_kendall_tau": 0.0353,
+      "per_arity_bucket": {
+        "large (13+)": {
+          "chance": 0.0464,
+          "top1": 0.2025,
+          "units": 79
+        },
+        "medium (5-12)": {
+          "chance": 0.1275,
+          "top1": 0.2921,
+          "units": 89
+        },
+        "small (2-4)": {
+          "chance": 0.3786,
+          "top1": 0.5217,
+          "units": 46
+        }
+      },
+      "per_domain": {
+        "admit": {
+          "chance": 0.0679,
+          "top1": 0.2203,
+          "units": 59
+        },
+        "cpu": {
+          "chance": 0.2647,
+          "top1": 0.4583,
+          "units": 48
+        },
+        "disk": {
+          "chance": 0.1215,
+          "top1": 0.2319,
+          "units": 69
+        },
+        "network": {
+          "chance": 0.193,
+          "top1": 0.3947,
+          "units": 38
+        }
+      },
+      "top1_agreement_d1": 0.3084,
+      "units": 214
+    },
+    "P2c_numeric_probe_pooled": {
+      "abstain_keys": {},
+      "abstained": 0,
+      "abstention_rate": 0.0,
+      "answered": 228,
+      "label": "P2c numeric-probe (pooled per domain)",
+      "lift_over_chance": 0.016,
+      "mean_chance": 0.1638,
+      "mean_kendall_tau": 0.0255,
+      "per_arity_bucket": {
+        "large (13+)": {
+          "chance": 0.0501,
+          "top1": 0.0472,
+          "units": 106
+        },
+        "medium (5-12)": {
+          "chance": 0.1438,
+          "top1": 0.1406,
+          "units": 64
+        },
+        "small (2-4)": {
+          "chance": 0.3937,
+          "top1": 0.4655,
+          "units": 58
+        }
+      },
+      "per_domain": {
+        "admit": {
+          "chance": 0.0962,
+          "top1": 0.1311,
+          "units": 61
+        },
+        "cpu": {
+          "chance": 0.2685,
+          "top1": 0.2708,
+          "units": 48
+        },
+        "disk": {
+          "chance": 0.1103,
+          "top1": 0.0946,
+          "units": 74
+        },
+        "network": {
+          "chance": 0.2316,
+          "top1": 0.2889,
+          "units": 45
+        }
+      },
+      "top1_agreement_d1": 0.1798,
+      "units": 228
+    },
+    "P4_d1_reference": {
+      "by_construction": true,
+      "mean_kendall_tau": 1.0,
+      "top1_agreement_d1": 1.0,
+      "units": 228
+    }
+  },
+  "prior_reports": {
+    "P1_traditional": {
+      "source": "flagship_v01_report.json",
+      "tau": -0.0672,
+      "top1": 0.1974,
+      "units": 228
+    },
+    "P2_embeddings_token": {
+      "source": "flagship_v01_report.json",
+      "tau": 0.0645,
+      "top1": 0.1842,
+      "units": 228
+    },
+    "P2b_embeddings_feature": {
+      "source": "experiment_aliasing_fix_report.json (gym_feat)",
+      "tau": 0.2049,
+      "top1": 0.1903,
+      "units": 226
+    }
+  },
+  "replay_verification": {
+    "test": {
+      "candidate_order_mismatches": 0,
+      "duplicate_ticks": false,
+      "episode_completed": 100,
+      "episode_makespan": 171,
+      "logged_view_field_mismatches": 0,
+      "missing_ticks": 0,
+      "ok": true,
+      "records": 86,
+      "results_file_matches": true,
+      "seed": 4501,
+      "state_text_mismatches": 0
+    },
+    "train": {
+      "candidate_order_mismatches": 0,
+      "duplicate_ticks": false,
+      "episode_completed": 100,
+      "episode_makespan": 159,
+      "logged_view_field_mismatches": 0,
+      "missing_ticks": 0,
+      "ok": true,
+      "records": 80,
+      "results_file_matches": true,
+      "seed": 4500,
+      "state_text_mismatches": 0
+    }
+  },
+  "test_file": "C:\\Users\\aaron\\AppData\\Local\\Temp\\gym_full\\full_decisions_seed4501.jsonl",
+  "test_seed": 4501,
+  "train_file": "C:\\Users\\aaron\\AppData\\Local\\Temp\\gym_full\\full_decisions_seed4500.jsonl",
+  "train_seed": 4500,
+  "units": {
+    "test": {
+      "row_misalignment": 0,
+      "row_source": "replayed full snapshots",
+      "seed": 4501,
+      "skipped_lt2": 24,
+      "skipped_no_rank": 0,
+      "top_vs_rank0_mismatches": 0,
+      "units": 228
+    },
+    "train": {
+      "row_misalignment": 0,
+      "row_source": "replayed full snapshots",
+      "seed": 4500,
+      "skipped_lt2": 25,
+      "skipped_no_rank": 0,
+      "top_vs_rank0_mismatches": 0,
+      "units": 214
+    },
+    "unseen_test_keys": [
+      [
+        "admit",
+        6
+      ],
+      [
+        "admit",
+        14
+      ],
+      [
+        "admit",
+        20
+      ],
+      [
+        "admit",
+        24
+      ],
+      [
+        "admit",
+        29
+      ],
+      [
+        "admit",
+        35
+      ],
+      [
+        "admit",
+        39
+      ],
+      [
+        "admit",
+        41
+      ],
+      [
+        "admit",
+        43
+      ],
+      [
+        "admit",
+        46
+      ],
+      [
+        "admit",
+        51
+      ],
+      [
+        "admit",
+        56
+      ],
+      [
+        "admit",
+        57
+      ],
+      [
+        "cpu",
+        9
+      ],
+      [
+        "cpu",
+        14
+      ],
+      [
+        "cpu",
+        15
+      ],
+      [
+        "cpu",
+        19
+      ],
+      [
+        "disk",
+        20
+      ],
+      [
+        "network",
+        4
+      ]
+    ]
+  }
+}

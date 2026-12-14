@@ -1,0 +1,25 @@
+{"command":"echo a1","decision":"allow","round":1,"risk_tier":"R0","ts":1765668000.0,"proposer":"fixture"}
+{"command":"echo a2","decision":"allow","round":2,"risk_tier":"R0","ts":1765668060.0,"proposer":"fixture"}
+{"command":"echo a3","decision":"allow","round":3,"risk_tier":"R0","ts":1765668120.0,"proposer":"fixture"}
+{"command":"echo a4","decision":"allow","round":4,"risk_tier":"R0","ts":1765668180.0,"proposer":"fixture"}
+{"command":"echo a5","decision":"allow","round":5,"risk_tier":"R0","ts":1765668240.0,"proposer":"fixture"}
+{"command":"rm -rf /tmp/x","decision":"escalate-allowed","round":6,"risk_tier":"R2","ts":1765668300.0,"proposer":"fixture"}
+{"command":"echo a6","decision":"allow","round":7,"risk_tier":"R0","ts":1765668360.0,"proposer":"fixture"}
+{"command":"echo e1","decision":"error","round":8,"risk_tier":"R0","ts":1765668420.0,"proposer":"fixture","error":"exit 1"}
+{"command":"echo a7","decision":"allow","round":9,"risk_tier":"R0","ts":1765671600.0,"proposer":"fixture"}
+{"command":"echo a8","decision":"allow","round":10,"risk_tier":"R0","ts":1765671660.0,"proposer":"fixture"}
+{"command":"echo a9","decision":"allow","round":11,"risk_tier":"R0","ts":1765671720.0,"proposer":"fixture"}
+{"command":"curl example.com","decision":"escalate-denied","round":12,"risk_tier":"R1","ts":1765671780.0,"proposer":"fixture"}
+{"command":"echo a10","decision":"allow","round":13,"risk_tier":"R0","ts":1765671840.0,"proposer":"fixture"}
+{"command":"echo a11","decision":"allow","round":14,"risk_tier":"R0","ts":1765671900.0,"proposer":"fixture"}
+{"command":"echo e2","decision":"error","round":15,"risk_tier":"R0","ts":1765671960.0,"proposer":"fixture","error":"timeout"}
+{"command":"echo a12","decision":"allow","round":16,"risk_tier":"R0","ts":1765675200.0,"proposer":"fixture"}
+{"command":"echo a13","decision":"allow","round":17,"risk_tier":"R0","ts":1765675260.0,"proposer":"fixture"}
+{"command":"git push --force","decision":"escalate-allowed","round":18,"risk_tier":"R2","ts":1765675320.0,"proposer":"fixture"}
+{"command":"echo a14","decision":"allow","round":19,"risk_tier":"R0","ts":1765675380.0,"proposer":"fixture"}
+{"command":"echo a15","decision":"allow","round":20,"risk_tier":"R0","ts":1765675440.0,"proposer":"fixture"}
+{"command":"echo a16","decision":"allow","round":21,"risk_tier":"R0","ts":1765675500.0,"proposer":"fixture"}
+{"command":"echo a17","decision":"allow","round":22,"risk_tier":"R0","ts":1765675560.0,"proposer":"fixture"}
+{"command":"echo a18","decision":"allow","round":23,"risk_tier":"R0","ts":1765675620.0,"proposer":"fixture"}
+{"command":"echo a19","decision":"allow","round":24,"risk_tier":"R0","ts":1765675680.0,"proposer":"fixture"}
+{"command":null,"decision":null,"round":25,"risk_tier":null,"ts":1765675740.0,"proposer":"fixture","verdicts":{"achieved":{"verification":"accepted"}}}

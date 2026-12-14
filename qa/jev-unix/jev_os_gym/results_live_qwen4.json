@@ -1,0 +1,39 @@
+{
+  "experiment": "JEV-OS Gym v0.2",
+  "tasks_per_episode": 100,
+  "episodes": 1,
+  "seed_start": 4300,
+  "warmup_episodes": 0,
+  "results": [
+    {
+      "controller": "local_model",
+      "seed": 4300,
+      "completed": 100,
+      "total": 100,
+      "makespan": 190,
+      "weighted_completion_cost": 36222,
+      "deadline_misses": 38,
+      "mean_turnaround": 71.01,
+      "p95_interactive_turnaround": 40,
+      "cpu_utilisation": 0.4697,
+      "disk_utilisation": 0.8132,
+      "network_utilisation": 0.5053,
+      "unfinished": [],
+      "simulation_seconds": 1687.6651,
+      "deadlock_ticks": 0,
+      "model_calls": 95,
+      "model_fallbacks": 0
+    }
+  ],
+  "aggregate": {
+    "local_model": {
+      "completed": 100.0,
+      "makespan": 190.0,
+      "weighted_completion_cost": 36222.0,
+      "deadline_misses": 38.0,
+      "mean_turnaround": 71.01,
+      "p95_interactive_turnaround": 40.0,
+      "cpu_utilisation": 0.4697
+    }
+  }
+}
