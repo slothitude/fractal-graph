@@ -1,0 +1,506 @@
+{
+  "core_policies": {
+    "P1_traditional": {
+      "cost": {
+        "mean_wall_seconds": 0.3355,
+        "total_d1_calls": 0
+      },
+      "deadline_misses": 39.5,
+      "decisions_per_sec": 1978.66,
+      "ece": null,
+      "escalation_rate": 0.0,
+      "families": [
+        "standard-100"
+      ],
+      "jain_fairness": 0.713,
+      "label": "P1 traditional",
+      "mean_turnaround": 60.81,
+      "n_episodes": 4,
+      "organ_census": null,
+      "p50_interactive": 20.5,
+      "p95_interactive": 84.0,
+      "policy": "P1_traditional",
+      "seeds": [
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "source_files": [
+        "results_live_baseline_seed4400.json",
+        "results_live_baseline_seed4401.json",
+        "results_live_baseline_seed4402.json",
+        "results_live_baseline_seed4403.json"
+      ]
+    },
+    "P4_d1_2B": {
+      "cost": {
+        "mean_wall_seconds": 3.9605,
+        "total_d1_calls": 0
+      },
+      "deadline_misses": 32.0,
+      "decisions_per_sec": 194.54,
+      "ece": null,
+      "escalation_rate": null,
+      "families": [
+        "standard-100"
+      ],
+      "jain_fairness": 0.6839,
+      "label": "P4 d1-2B (reference; LEGACY = proven jev_cold fallback)",
+      "mean_turnaround": 61.383,
+      "n_episodes": 4,
+      "organ_census": null,
+      "p50_interactive": 15.5,
+      "p95_interactive": 25.0,
+      "policy": "P4_d1_2B",
+      "seeds": [
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "source_files": [
+        "results_live_d12b_derived_seed4400.json",
+        "results_live_d12b_derived_seed4401.json",
+        "results_live_d12b_derived_seed4402.json",
+        "results_live_d12b_derived_seed4403.json"
+      ]
+    },
+    "jev_cold": {
+      "cost": {
+        "mean_wall_seconds": 0.4637,
+        "total_d1_calls": 0
+      },
+      "deadline_misses": 32.0,
+      "decisions_per_sec": 1618.85,
+      "ece": null,
+      "escalation_rate": 0.0,
+      "families": [
+        "standard-100"
+      ],
+      "jain_fairness": 0.6839,
+      "label": "jev_cold (heuristic)",
+      "mean_turnaround": 61.383,
+      "n_episodes": 4,
+      "organ_census": null,
+      "p50_interactive": 15.5,
+      "p95_interactive": 25.0,
+      "policy": "jev_cold",
+      "seeds": [
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "source_files": [
+        "results_live_baseline_seed4400.json",
+        "results_live_baseline_seed4401.json",
+        "results_live_baseline_seed4402.json",
+        "results_live_baseline_seed4403.json"
+      ]
+    },
+    "jev_warm": {
+      "cost": {
+        "mean_wall_seconds": 0.8746,
+        "total_d1_calls": 0
+      },
+      "deadline_misses": 32.5,
+      "decisions_per_sec": 838.38,
+      "ece": null,
+      "escalation_rate": 0.0,
+      "families": [
+        "standard-100"
+      ],
+      "jain_fairness": 0.689,
+      "label": "jev_warm (heuristic)",
+      "mean_turnaround": 61.765,
+      "n_episodes": 4,
+      "organ_census": null,
+      "p50_interactive": 18.5,
+      "p95_interactive": 35.75,
+      "policy": "jev_warm",
+      "seeds": [
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "source_files": [
+        "results_live_baseline_seed4400.json",
+        "results_live_baseline_seed4401.json",
+        "results_live_baseline_seed4402.json",
+        "results_live_baseline_seed4403.json"
+      ]
+    }
+  },
+  "deltas": {
+    "P1_traditional": {
+      "bootstrap_ci": {
+        "ci_high": 61.5,
+        "ci_low": 56.5,
+        "level": 0.95,
+        "mean": 59.0,
+        "resamples": 10000,
+        "seed": 0
+      },
+      "metric": "p95_interactive_turnaround vs P4_d1_2B",
+      "per_seed_delta": {
+        "4400": 57.0,
+        "4401": 62.0,
+        "4402": 61.0,
+        "4403": 56.0
+      },
+      "sign_test": {
+        "losses": 0,
+        "n": 4,
+        "p_two_sided": 0.125,
+        "ties": 0,
+        "wins": 4
+      }
+    },
+    "jev_cold": {
+      "bootstrap_ci": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "level": 0.95,
+        "mean": 0.0,
+        "resamples": 10000,
+        "seed": 0
+      },
+      "metric": "p95_interactive_turnaround vs P4_d1_2B",
+      "per_seed_delta": {
+        "4400": 0.0,
+        "4401": 0.0,
+        "4402": 0.0,
+        "4403": 0.0
+      },
+      "sign_test": {
+        "losses": 0,
+        "n": 0,
+        "p_two_sided": null,
+        "ties": 4,
+        "wins": 0
+      }
+    },
+    "jev_warm": {
+      "bootstrap_ci": {
+        "ci_high": 16.5,
+        "ci_low": 5.0,
+        "level": 0.95,
+        "mean": 10.75,
+        "resamples": 10000,
+        "seed": 0
+      },
+      "metric": "p95_interactive_turnaround vs P4_d1_2B",
+      "per_seed_delta": {
+        "4400": 16.0,
+        "4401": 4.0,
+        "4402": 17.0,
+        "4403": 6.0
+      },
+      "sign_test": {
+        "losses": 0,
+        "n": 4,
+        "p_two_sided": 0.125,
+        "ties": 0,
+        "wins": 4
+      }
+    }
+  },
+  "excluded_rows": [
+    {
+      "mean_turnaround": 56.78,
+      "p95_interactive": 74.0,
+      "policy": "P1_traditional",
+      "policy_seed_set": [
+        4100,
+        4101,
+        4102,
+        4103,
+        4104,
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "seed": 4100,
+      "source_file": "results_v2.json"
+    },
+    {
+      "mean_turnaround": 58.01,
+      "p95_interactive": 77.0,
+      "policy": "P1_traditional",
+      "policy_seed_set": [
+        4100,
+        4101,
+        4102,
+        4103,
+        4104,
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "seed": 4101,
+      "source_file": "results_v2.json"
+    },
+    {
+      "mean_turnaround": 58.41,
+      "p95_interactive": 84.0,
+      "policy": "P1_traditional",
+      "policy_seed_set": [
+        4100,
+        4101,
+        4102,
+        4103,
+        4104,
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "seed": 4102,
+      "source_file": "results_v2.json"
+    },
+    {
+      "mean_turnaround": 62.82,
+      "p95_interactive": 93.0,
+      "policy": "P1_traditional",
+      "policy_seed_set": [
+        4100,
+        4101,
+        4102,
+        4103,
+        4104,
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "seed": 4103,
+      "source_file": "results_v2.json"
+    },
+    {
+      "mean_turnaround": 62.48,
+      "p95_interactive": 90.0,
+      "policy": "P1_traditional",
+      "policy_seed_set": [
+        4100,
+        4101,
+        4102,
+        4103,
+        4104,
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "seed": 4104,
+      "source_file": "results_v2.json"
+    },
+    {
+      "mean_turnaround": 58.52,
+      "p95_interactive": 20.0,
+      "policy": "jev_cold",
+      "policy_seed_set": [
+        4100,
+        4101,
+        4102,
+        4103,
+        4104,
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "seed": 4100,
+      "source_file": "results_v2.json"
+    },
+    {
+      "mean_turnaround": 58.29,
+      "p95_interactive": 25.0,
+      "policy": "jev_cold",
+      "policy_seed_set": [
+        4100,
+        4101,
+        4102,
+        4103,
+        4104,
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "seed": 4101,
+      "source_file": "results_v2.json"
+    },
+    {
+      "mean_turnaround": 61.13,
+      "p95_interactive": 19.0,
+      "policy": "jev_cold",
+      "policy_seed_set": [
+        4100,
+        4101,
+        4102,
+        4103,
+        4104,
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "seed": 4102,
+      "source_file": "results_v2.json"
+    },
+    {
+      "mean_turnaround": 61.98,
+      "p95_interactive": 20.0,
+      "policy": "jev_cold",
+      "policy_seed_set": [
+        4100,
+        4101,
+        4102,
+        4103,
+        4104,
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "seed": 4103,
+      "source_file": "results_v2.json"
+    },
+    {
+      "mean_turnaround": 60.48,
+      "p95_interactive": 22.0,
+      "policy": "jev_cold",
+      "policy_seed_set": [
+        4100,
+        4101,
+        4102,
+        4103,
+        4104,
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "seed": 4104,
+      "source_file": "results_v2.json"
+    },
+    {
+      "mean_turnaround": 57.86,
+      "p95_interactive": 21.0,
+      "policy": "jev_warm",
+      "policy_seed_set": [
+        4100,
+        4101,
+        4102,
+        4103,
+        4104,
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "seed": 4100,
+      "source_file": "results_v2.json"
+    },
+    {
+      "mean_turnaround": 58.25,
+      "p95_interactive": 25.0,
+      "policy": "jev_warm",
+      "policy_seed_set": [
+        4100,
+        4101,
+        4102,
+        4103,
+        4104,
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "seed": 4101,
+      "source_file": "results_v2.json"
+    },
+    {
+      "mean_turnaround": 61.34,
+      "p95_interactive": 26.0,
+      "policy": "jev_warm",
+      "policy_seed_set": [
+        4100,
+        4101,
+        4102,
+        4103,
+        4104,
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "seed": 4102,
+      "source_file": "results_v2.json"
+    },
+    {
+      "mean_turnaround": 62.21,
+      "p95_interactive": 28.0,
+      "policy": "jev_warm",
+      "policy_seed_set": [
+        4100,
+        4101,
+        4102,
+        4103,
+        4104,
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "seed": 4103,
+      "source_file": "results_v2.json"
+    },
+    {
+      "mean_turnaround": 60.86,
+      "p95_interactive": 26.0,
+      "policy": "jev_warm",
+      "policy_seed_set": [
+        4100,
+        4101,
+        4102,
+        4103,
+        4104,
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "seed": 4104,
+      "source_file": "results_v2.json"
+    }
+  ],
+  "experiment": "SPEC-32 flagship 4-policy comparison (shared-seed core)",
+  "notes": [
+    "Canon-imprecision correction (SPEC-32 \u00a72 gap 2, fixed by M1): the earlier claim 'p95 interactive 21-31 vs baseline ~70' compared unshared seed families \u2014 the d1 rows ran seeds 4400-4403 while the baseline rows ran 4100-4104 \u2014 and '~70' was imprecise: traditional's measured p95 interactive on its own family is 74-93 (aggregate 83.6) and qwen4's is 40 (mean turnaround 71.01, the probable source of '~70'). Every core-table row below now shares seeds 4400-4403.",
+    "EXCLUDED rows ran a seed family outside the shared core (4100, 4101, 4102, 4103, 4104); no core cell cites them.",
+    "M1 provenance: the traditional/jev_cold/jev_warm rows on seeds 4400-4403 are SPEC-32 M1 shared-seed runs (run_m1_baselines.py, the results_v2 recipe \u2014 warmup 3, decision interval 2 \u2014 shifted to the d1 seed family; raw ledgers in ledger_m1/). New files only; no existing evidence file was touched.",
+    "P4 provenance (REWRITTEN after the 2026-12-15 live re-run): the P4_d1_2B row's stored fields come from results_live_d12b_derived_seed*.json (M0 derived files; stored evidence verbatim, decision_stats recomputed from the raw ledgers by metrics.recompute_from_ledger after the stored p95/mean verified to the decimal; originals untouched). This row is now PROVEN to be the fail-closed jev_cold fallback trajectory, NOT live d1: its full-episode decision streams matched jev_cold byte-identically, while the instrumented live d1 re-run disagreed with jev_cold on 71 of 75 same-tick decisions (94.7% different; ticks 0-38, seed 4400). Its p95/p50/mean numbers are therefore jev_cold's; the row stays in the core only as the d1 arm's fail-closed baseline and its live-d1 census cell is n/a.",
+    "EVIDENCE FINDING (2026-12-15, M1): the stored P4_d1_2B episode files (results_live_d12b_typed.json, _seed4401/_4402/_4403) have decision streams byte-identical to the M1 jev_cold ledgers (only the controller-name field differs; verified per seed 4400-4403). JevTypedController silently falls back to the cold heuristic when a d1 call fails and the plain gym ledger records no fallback flag, so these rows are indistinguishable from a total-fallback run; matching by answer would require d1 to reproduce the heuristic ranking on ~1500 domain decisions, which the decision-granularity flagship data (P1 top1 19.74% vs d1) makes implausible. The p95 21-31 'live d1' episode row is therefore UNVERIFIED as live d1 behaviour and pending a live re-run (owner gate 1); until then read it as the fail-closed jev_cold fallback trajectory.",
+    "LIVE RE-RUN (2026-12-15, run_m1_liverun.py \u2014 jev_typed with organ_status on every decision record; recipe = the M1 v2 recipe, warmup 3, decision interval 2): d1-2B answered LIVE at the :8180 endpoint \u2014 census 71 answered / 4 fallback / 75 total domain decisions = 94.7% live (>= the 90% LIVE bar), fallbacks all timeout during endpoint stalls; warm d1 latency p50 92ms, p90 296ms. The run was then STOPPED by the pace cap (~25 min into seed 4400 at episode tick 39): llama-swap evicted/unloaded d1-2B mid-run twice and each reload stalled 4-8+ min, projecting >1h per seed. VERDICT: LIVE on the census, but NO complete live episode exists, so the p95 21-31 episode headline stays RETIRED \u2014 no live-d1 p95/p50 has been measured. A complete live row needs a batch session on a quiet endpoint (owner gate 1); when results_live_d12b_liverun_seed*.json land complete, the live-d1 row renders here with its census automatically. Partial evidence: ledger_liverun/jev_typed_seed4400_PARTIAL_ABORTED_pacecap.jsonl."
+  ],
+  "reference_rows": [
+    {
+      "mean_turnaround": 71.01,
+      "p95_interactive": 40.0,
+      "policy": "REF_qwen4",
+      "seed": 4300,
+      "source_file": "results_live_qwen4.json"
+    }
+  ],
+  "shared_seeds": [
+    4400,
+    4401,
+    4402,
+    4403
+  ]
+}

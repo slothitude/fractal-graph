@@ -1,0 +1,1077 @@
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 1, "kind": "interactive", "memory": 3, "release": 0, "task": "T000"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 1, "release": 0, "task": "T001"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 2, "release": 0, "task": "T002"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 2, "release": 0, "task": "T003"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 2, "release": 0, "task": "T004"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 3, "release": 0, "task": "T005"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 3, "release": 15, "task": "T006"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 1, "kind": "interactive", "memory": 3, "release": 17, "task": "T007"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 1, "release": 23, "task": "T008"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 1, "kind": "interactive", "memory": 1, "release": 14, "task": "T009"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 3, "release": 17, "task": "T010"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 3, "release": 4, "task": "T011"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 1, "release": 8, "task": "T012"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 1, "release": 18, "task": "T013"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 1, "release": 16, "task": "T014"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 1, "release": 24, "task": "T015"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 1, "release": 15, "task": "T016"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 2, "release": 22, "task": "T017"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 2, "release": 7, "task": "T018"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 3, "release": 18, "task": "T019"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 4, "kind": "network", "memory": 2, "release": 12, "task": "T020"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 2, "kind": "network", "memory": 2, "release": 12, "task": "T021"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 2, "kind": "network", "memory": 2, "release": 13, "task": "T022"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 2, "kind": "network", "memory": 3, "release": 5, "task": "T023"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 5, "kind": "network", "memory": 3, "release": 7, "task": "T024"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 3, "kind": "network", "memory": 3, "release": 1, "task": "T025"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 3, "kind": "network", "memory": 3, "release": 17, "task": "T026"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 3, "kind": "network", "memory": 3, "release": 2, "task": "T027"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 4, "kind": "network", "memory": 2, "release": 5, "task": "T028"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 4, "kind": "network", "memory": 3, "release": 14, "task": "T029"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 4, "kind": "network", "memory": 1, "release": 6, "task": "T030"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 2, "kind": "network", "memory": 2, "release": 13, "task": "T031"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 2, "kind": "network", "memory": 3, "release": 16, "task": "T032"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 4, "kind": "network", "memory": 1, "release": 8, "task": "T033"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 2, "kind": "network", "memory": 1, "release": 12, "task": "T034"}
+{"cpu": 8, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 5, "release": 5, "task": "T035"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 3, "kind": "compile", "memory": 4, "release": 5, "task": "T036"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 3, "release": 8, "task": "T037"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 3, "release": 6, "task": "T038"}
+{"cpu": 8, "dependencies": [], "event": "task_created", "io": 3, "kind": "compile", "memory": 4, "release": 0, "task": "T039"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 4, "release": 6, "task": "T040"}
+{"cpu": 7, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 4, "release": 4, "task": "T041"}
+{"cpu": 8, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 4, "release": 5, "task": "T042"}
+{"cpu": 6, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 3, "release": 4, "task": "T043"}
+{"cpu": 6, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 5, "release": 6, "task": "T044"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 5, "release": 2, "task": "T045"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 4, "release": 8, "task": "T046"}
+{"cpu": 6, "dependencies": [], "event": "task_created", "io": 3, "kind": "compile", "memory": 4, "release": 6, "task": "T047"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 5, "release": 0, "task": "T048"}
+{"cpu": 8, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 3, "release": 7, "task": "T049"}
+{"cpu": 8, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 5, "release": 8, "task": "T050"}
+{"cpu": 7, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 5, "release": 3, "task": "T051"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 3, "kind": "compile", "memory": 3, "release": 4, "task": "T052"}
+{"cpu": 6, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 4, "release": 0, "task": "T053"}
+{"cpu": 7, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 3, "release": 0, "task": "T054"}
+{"cpu": 5, "dependencies": ["T035", "T036", "T037", "T038", "T039"], "event": "task_created", "io": 4, "kind": "link", "memory": 4, "release": 0, "task": "T055"}
+{"cpu": 4, "dependencies": ["T040", "T041", "T042", "T043", "T044"], "event": "task_created", "io": 2, "kind": "link", "memory": 4, "release": 0, "task": "T056"}
+{"cpu": 4, "dependencies": ["T045", "T046", "T047", "T048", "T049"], "event": "task_created", "io": 3, "kind": "link", "memory": 4, "release": 0, "task": "T057"}
+{"cpu": 5, "dependencies": ["T050", "T051", "T052", "T053", "T054"], "event": "task_created", "io": 2, "kind": "link", "memory": 4, "release": 0, "task": "T058"}
+{"cpu": 5, "dependencies": ["T055", "T056", "T057", "T058"], "event": "task_created", "io": 3, "kind": "tests", "memory": 5, "release": 0, "task": "T059"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 7, "kind": "index", "memory": 5, "release": 12, "task": "T060"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 7, "kind": "index", "memory": 3, "release": 9, "task": "T061"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 7, "kind": "index", "memory": 5, "release": 12, "task": "T062"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 6, "kind": "index", "memory": 3, "release": 2, "task": "T063"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 4, "kind": "index", "memory": 4, "release": 2, "task": "T064"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 8, "kind": "index", "memory": 3, "release": 3, "task": "T065"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 7, "kind": "index", "memory": 5, "release": 15, "task": "T066"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 7, "kind": "index", "memory": 4, "release": 3, "task": "T067"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 4, "kind": "index", "memory": 5, "release": 14, "task": "T068"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 8, "kind": "index", "memory": 3, "release": 2, "task": "T069"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 6, "kind": "index", "memory": 5, "release": 2, "task": "T070"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 4, "kind": "index", "memory": 5, "release": 4, "task": "T071"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 8, "kind": "index", "memory": 4, "release": 6, "task": "T072"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 7, "kind": "index", "memory": 3, "release": 2, "task": "T073"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 6, "kind": "index", "memory": 5, "release": 2, "task": "T074"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 8, "kind": "backup", "memory": 3, "release": 1, "task": "T075"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 7, "kind": "backup", "memory": 2, "release": 7, "task": "T076"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 10, "kind": "backup", "memory": 4, "release": 10, "task": "T077"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 8, "kind": "backup", "memory": 4, "release": 4, "task": "T078"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 6, "kind": "backup", "memory": 3, "release": 8, "task": "T079"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 10, "kind": "backup", "memory": 2, "release": 5, "task": "T080"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 6, "kind": "backup", "memory": 3, "release": 4, "task": "T081"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 6, "kind": "backup", "memory": 2, "release": 1, "task": "T082"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 8, "kind": "backup", "memory": 3, "release": 9, "task": "T083"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 7, "kind": "backup", "memory": 2, "release": 2, "task": "T084"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 7, "kind": "backup", "memory": 4, "release": 2, "task": "T085"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 8, "kind": "backup", "memory": 2, "release": 10, "task": "T086"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 6, "kind": "backup", "memory": 2, "release": 1, "task": "T087"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 6, "kind": "backup", "memory": 2, "release": 9, "task": "T088"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 6, "kind": "backup", "memory": 3, "release": 5, "task": "T089"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 4, "kind": "maintenance", "memory": 1, "release": 25, "task": "T090"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 2, "kind": "maintenance", "memory": 2, "release": 21, "task": "T091"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 1, "kind": "maintenance", "memory": 3, "release": 14, "task": "T092"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 4, "kind": "maintenance", "memory": 2, "release": 20, "task": "T093"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 4, "kind": "maintenance", "memory": 1, "release": 14, "task": "T094"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 2, "kind": "maintenance", "memory": 3, "release": 29, "task": "T095"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 3, "kind": "maintenance", "memory": 3, "release": 11, "task": "T096"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 4, "kind": "maintenance", "memory": 3, "release": 16, "task": "T097"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 2, "kind": "maintenance", "memory": 2, "release": 8, "task": "T098"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 4, "kind": "maintenance", "memory": 1, "release": 22, "task": "T099"}
+{"deadline": 12, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T000", "tick": 0}
+{"deadline": 15, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T001", "tick": 0}
+{"deadline": 15, "event": "arrival", "kind": "interactive", "memory": 2, "priority": 10.0, "task": "T002", "tick": 0}
+{"deadline": 13, "event": "arrival", "kind": "interactive", "memory": 2, "priority": 10.0, "task": "T003", "tick": 0}
+{"deadline": 15, "event": "arrival", "kind": "interactive", "memory": 2, "priority": 10.0, "task": "T004", "tick": 0}
+{"deadline": 10, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T005", "tick": 0}
+{"deadline": 90, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T039", "tick": 0}
+{"deadline": 86, "event": "arrival", "kind": "compile", "memory": 5, "priority": 6.5, "task": "T048", "tick": 0}
+{"deadline": 94, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T053", "tick": 0}
+{"deadline": 92, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T054", "tick": 0}
+{"deadline": 105, "event": "arrival", "kind": "link", "memory": 4, "priority": 7.0, "task": "T055", "tick": 0}
+{"deadline": 105, "event": "arrival", "kind": "link", "memory": 4, "priority": 7.0, "task": "T056", "tick": 0}
+{"deadline": 105, "event": "arrival", "kind": "link", "memory": 4, "priority": 7.0, "task": "T057", "tick": 0}
+{"deadline": 105, "event": "arrival", "kind": "link", "memory": 4, "priority": 7.0, "task": "T058", "tick": 0}
+{"deadline": 125, "event": "arrival", "kind": "tests", "memory": 5, "priority": 9.0, "task": "T059", "tick": 0}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 3, "task": "T005", "tick": 0}
+{"controller": "jev_cold", "event": "admission", "memory": 1, "memory_used": 4, "task": "T001", "tick": 0}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 7, "task": "T000", "tick": 0}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 9, "task": "T004", "tick": 0}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 11, "task": "T003", "tick": 0}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 13, "task": "T002", "tick": 0}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 16, "task": "T054", "tick": 0}
+{"controller": "jev_cold", "event": "admission", "memory": 4, "memory_used": 20, "task": "T053", "tick": 0}
+{"controller": "jev_cold", "event": "admission", "memory": 4, "memory_used": 24, "task": "T039", "tick": 0}
+{"controller": "jev_cold", "event": "admission", "memory": 5, "memory_used": 29, "task": "T048", "tick": 0}
+{"candidates": 10, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T005", "T001", "T000", "T004"], "tick": 0}
+{"candidates": 10, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T000", "T001", "T002", "T003"], "tick": 0}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 0}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 0}
+{"deadline": 17, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T025", "tick": 1}
+{"deadline": 180, "event": "arrival", "kind": "backup", "memory": 3, "priority": 2.0, "task": "T075", "tick": 1}
+{"deadline": 177, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T082", "tick": 1}
+{"deadline": 168, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T087", "tick": 1}
+{"candidates": 10, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 1}
+{"candidates": 10, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T000", "T001", "T002", "T003"], "tick": 1}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 1}
+{"candidates": 1, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T003"], "tick": 1}
+{"deadline": 19, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T027", "tick": 2}
+{"deadline": 92, "event": "arrival", "kind": "compile", "memory": 5, "priority": 6.5, "task": "T045", "tick": 2}
+{"deadline": 128, "event": "arrival", "kind": "index", "memory": 3, "priority": 4.5, "task": "T063", "tick": 2}
+{"deadline": 113, "event": "arrival", "kind": "index", "memory": 4, "priority": 4.5, "task": "T064", "tick": 2}
+{"deadline": 126, "event": "arrival", "kind": "index", "memory": 3, "priority": 4.5, "task": "T069", "tick": 2}
+{"deadline": 110, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T070", "tick": 2}
+{"deadline": 116, "event": "arrival", "kind": "index", "memory": 3, "priority": 4.5, "task": "T073", "tick": 2}
+{"deadline": 130, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T074", "tick": 2}
+{"deadline": 158, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T084", "tick": 2}
+{"deadline": 169, "event": "arrival", "kind": "backup", "memory": 4, "priority": 2.0, "task": "T085", "tick": 2}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 32, "task": "T025", "tick": 2}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 35, "task": "T027", "tick": 2}
+{"controller": "jev_cold", "event": "admission", "memory": 5, "memory_used": 40, "task": "T045", "tick": 2}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 43, "task": "T063", "tick": 2}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 46, "task": "T073", "tick": 2}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 49, "task": "T069", "tick": 2}
+{"controller": "jev_cold", "event": "admission", "memory": 4, "memory_used": 53, "task": "T064", "tick": 2}
+{"controller": "jev_cold", "event": "admission", "memory": 5, "memory_used": 58, "task": "T070", "tick": 2}
+{"controller": "jev_cold", "event": "admission", "memory": 5, "memory_used": 63, "task": "T074", "tick": 2}
+{"candidates": 14, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T025", "T027", "T045", "T063"], "tick": 2}
+{"candidates": 9, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T005", "T004", "T000", "T001"], "tick": 2}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 2}
+{"deadline": 13, "event": "completion", "kind": "interactive", "on_time": true, "task": "T003", "tick": 2, "turnaround": 2}
+{"candidates": 1, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T003"], "tick": 2}
+{"deadline": 89, "event": "arrival", "kind": "compile", "memory": 5, "priority": 6.5, "task": "T051", "tick": 3}
+{"deadline": 118, "event": "arrival", "kind": "index", "memory": 3, "priority": 4.5, "task": "T065", "tick": 3}
+{"deadline": 130, "event": "arrival", "kind": "index", "memory": 4, "priority": 4.5, "task": "T067", "tick": 3}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 63, "task": "T087", "tick": 3}
+{"candidates": 14, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T087"], "tick": 3}
+{"candidates": 8, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T005", "T004", "T001", "T002"], "tick": 3}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 3}
+{"deadline": 12, "event": "completion", "kind": "interactive", "on_time": true, "task": "T000", "tick": 3, "turnaround": 3}
+{"candidates": 1, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T000"], "tick": 3}
+{"deadline": 13, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T011", "tick": 4}
+{"deadline": 80, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T041", "tick": 4}
+{"deadline": 88, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T043", "tick": 4}
+{"deadline": 83, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T052", "tick": 4}
+{"deadline": 122, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T071", "tick": 4}
+{"deadline": 169, "event": "arrival", "kind": "backup", "memory": 4, "priority": 2.0, "task": "T078", "tick": 4}
+{"deadline": 176, "event": "arrival", "kind": "backup", "memory": 3, "priority": 2.0, "task": "T081", "tick": 4}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 63, "task": "T011", "tick": 4}
+{"candidates": 14, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T011"], "tick": 4}
+{"candidates": 18, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T005", "T004", "T001", "T002"], "tick": 4}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 4}
+{"candidates": 3, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T001"], "tick": 4}
+{"deadline": 21, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T023", "tick": 5}
+{"deadline": 23, "event": "arrival", "kind": "network", "memory": 2, "priority": 8.5, "task": "T028", "tick": 5}
+{"deadline": 80, "event": "arrival", "kind": "compile", "memory": 5, "priority": 6.5, "task": "T035", "tick": 5}
+{"deadline": 80, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T036", "tick": 5}
+{"deadline": 83, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T042", "tick": 5}
+{"deadline": 155, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T080", "tick": 5}
+{"deadline": 173, "event": "arrival", "kind": "backup", "memory": 3, "priority": 2.0, "task": "T089", "tick": 5}
+{"candidates": 14, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 5}
+{"candidates": 15, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T004", "T025", "T027", "T048"], "tick": 5}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 5}
+{"candidates": 5, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T001"], "tick": 5}
+{"deadline": 22, "event": "arrival", "kind": "network", "memory": 1, "priority": 8.5, "task": "T030", "tick": 6}
+{"deadline": 86, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T038", "tick": 6}
+{"deadline": 85, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T040", "tick": 6}
+{"deadline": 95, "event": "arrival", "kind": "compile", "memory": 5, "priority": 6.5, "task": "T044", "tick": 6}
+{"deadline": 80, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T047", "tick": 6}
+{"deadline": 117, "event": "arrival", "kind": "index", "memory": 4, "priority": 4.5, "task": "T072", "tick": 6}
+{"controller": "jev_cold", "event": "admission", "memory": 1, "memory_used": 64, "task": "T030", "tick": 6}
+{"candidates": 26, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T030"], "tick": 6}
+{"candidates": 14, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T011", "T027", "T048", "T053"], "tick": 6}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 6}
+{"candidates": 5, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T005"], "tick": 6}
+{"deadline": 21, "event": "arrival", "kind": "interactive", "memory": 2, "priority": 10.0, "task": "T018", "tick": 7}
+{"deadline": 19, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T024", "tick": 7}
+{"deadline": 93, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T049", "tick": 7}
+{"deadline": 180, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T076", "tick": 7}
+{"candidates": 26, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 7}
+{"candidates": 14, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T011", "T027", "T048", "T053"], "tick": 7}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 7}
+{"candidates": 5, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T005"], "tick": 7}
+{"deadline": 23, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T012", "tick": 8}
+{"deadline": 27, "event": "arrival", "kind": "network", "memory": 1, "priority": 8.5, "task": "T033", "tick": 8}
+{"deadline": 87, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T037", "tick": 8}
+{"deadline": 85, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T046", "tick": 8}
+{"deadline": 91, "event": "arrival", "kind": "compile", "memory": 5, "priority": 6.5, "task": "T050", "tick": 8}
+{"deadline": 174, "event": "arrival", "kind": "backup", "memory": 3, "priority": 2.0, "task": "T079", "tick": 8}
+{"deadline": 74, "event": "arrival", "kind": "maintenance", "memory": 2, "priority": 3.0, "task": "T098", "tick": 8}
+{"candidates": 36, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 8}
+{"candidates": 13, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T030", "T048", "T053", "T054"], "tick": 8}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 8}
+{"deadline": 10, "event": "completion", "kind": "interactive", "on_time": true, "task": "T005", "tick": 8, "turnaround": 8}
+{"candidates": 7, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T005"], "tick": 8}
+{"deadline": 122, "event": "arrival", "kind": "index", "memory": 3, "priority": 4.5, "task": "T061", "tick": 9}
+{"deadline": 171, "event": "arrival", "kind": "backup", "memory": 3, "priority": 2.0, "task": "T083", "tick": 9}
+{"deadline": 162, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T088", "tick": 9}
+{"controller": "jev_cold", "event": "admission", "memory": 1, "memory_used": 62, "task": "T012", "tick": 9}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 64, "task": "T018", "tick": 9}
+{"candidates": 36, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T012", "T018"], "tick": 9}
+{"candidates": 13, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T030", "T048", "T053", "T054"], "tick": 9}
+{"candidates": 1, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T048"], "tick": 9}
+{"candidates": 6, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T011"], "tick": 9}
+{"deadline": 163, "event": "arrival", "kind": "backup", "memory": 4, "priority": 2.0, "task": "T077", "tick": 10}
+{"deadline": 167, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T086", "tick": 10}
+{"candidates": 39, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 10}
+{"candidates": 13, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T012", "T018", "T053", "T054"], "tick": 10}
+{"deadline": 86, "event": "completion", "kind": "compile", "on_time": true, "task": "T048", "tick": 10, "turnaround": 10}
+{"candidates": 1, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T048"], "tick": 10}
+{"deadline": 13, "event": "completion", "kind": "interactive", "on_time": true, "task": "T011", "tick": 10, "turnaround": 6}
+{"candidates": 7, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T011"], "tick": 10}
+{"deadline": 51, "event": "arrival", "kind": "maintenance", "memory": 3, "priority": 3.0, "task": "T096", "tick": 11}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 59, "task": "T024", "tick": 11}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 61, "task": "T028", "tick": 11}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 64, "task": "T023", "tick": 11}
+{"candidates": 39, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T024", "T028", "T023"], "tick": 11}
+{"candidates": 13, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T012", "T018", "T053", "T054"], "tick": 11}
+{"deadline": 94, "event": "completion", "kind": "compile", "on_time": true, "task": "T053", "tick": 11, "turnaround": 11}
+{"candidates": 1, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T053"], "tick": 11}
+{"deadline": 15, "event": "completion", "kind": "interactive", "on_time": true, "task": "T001", "tick": 11, "turnaround": 11}
+{"candidates": 6, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T001"], "tick": 11}
+{"deadline": 25, "event": "arrival", "kind": "network", "memory": 2, "priority": 8.5, "task": "T020", "tick": 12}
+{"deadline": 32, "event": "arrival", "kind": "network", "memory": 2, "priority": 8.5, "task": "T021", "tick": 12}
+{"deadline": 29, "event": "arrival", "kind": "network", "memory": 1, "priority": 8.5, "task": "T034", "tick": 12}
+{"deadline": 113, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T060", "tick": 12}
+{"deadline": 126, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T062", "tick": 12}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 61, "task": "T020", "tick": 12}
+{"controller": "jev_cold", "event": "admission", "memory": 1, "memory_used": 62, "task": "T033", "tick": 12}
+{"controller": "jev_cold", "event": "admission", "memory": 1, "memory_used": 63, "task": "T034", "tick": 12}
+{"candidates": 42, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T020", "T033", "T034"], "tick": 12}
+{"candidates": 14, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T024", "T012", "T028", "T023"], "tick": 12}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 12}
+{"candidates": 6, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T004"], "tick": 12}
+{"deadline": 33, "event": "arrival", "kind": "network", "memory": 2, "priority": 8.5, "task": "T022", "tick": 13}
+{"deadline": 28, "event": "arrival", "kind": "network", "memory": 2, "priority": 8.5, "task": "T031", "tick": 13}
+{"candidates": 42, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 13}
+{"candidates": 13, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T024", "T012", "T028", "T054"], "tick": 13}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 13}
+{"candidates": 6, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T004"], "tick": 13}
+{"deadline": 28, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T009", "tick": 14}
+{"deadline": 27, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T029", "tick": 14}
+{"deadline": 113, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T068", "tick": 14}
+{"deadline": 66, "event": "arrival", "kind": "maintenance", "memory": 3, "priority": 3.0, "task": "T092", "tick": 14}
+{"deadline": 78, "event": "arrival", "kind": "maintenance", "memory": 1, "priority": 3.0, "task": "T094", "tick": 14}
+{"controller": "jev_cold", "event": "admission", "memory": 1, "memory_used": 64, "task": "T009", "tick": 14}
+{"candidates": 46, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T009"], "tick": 14}
+{"candidates": 15, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T024", "T012", "T020", "T033"], "tick": 14}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 14}
+{"deadline": 15, "event": "completion", "kind": "interactive", "on_time": true, "task": "T004", "tick": 14, "turnaround": 14}
+{"candidates": 8, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T004"], "tick": 14}
+{"deadline": 24, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T006", "tick": 15}
+{"deadline": 24, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T016", "tick": 15}
+{"deadline": 116, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T066", "tick": 15}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 64, "task": "T031", "tick": 15}
+{"candidates": 46, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T031"], "tick": 15}
+{"candidates": 13, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T020", "T033", "T034", "T054"], "tick": 15}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 15}
+{"candidates": 7, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T002"], "tick": 15}
+{"deadline": 31, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T014", "tick": 16}
+{"deadline": 32, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T032", "tick": 16}
+{"deadline": 60, "event": "arrival", "kind": "maintenance", "memory": 3, "priority": 3.0, "task": "T097", "tick": 16}
+{"candidates": 50, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 16}
+{"candidates": 15, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T009", "T020", "T033", "T031"], "tick": 16}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 16}
+{"deadline": 15, "event": "completion", "kind": "interactive", "on_time": false, "task": "T002", "tick": 16, "turnaround": 16}
+{"candidates": 9, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T002"], "tick": 16}
+{"deadline": 28, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T007", "tick": 17}
+{"deadline": 28, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T010", "tick": 17}
+{"deadline": 32, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T026", "tick": 17}
+{"controller": "jev_cold", "event": "admission", "memory": 1, "memory_used": 63, "task": "T016", "tick": 17}
+{"controller": "jev_cold", "event": "admission", "memory": 1, "memory_used": 64, "task": "T014", "tick": 17}
+{"candidates": 50, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T016", "T014"], "tick": 17}
+{"candidates": 13, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T009", "T031", "T034", "T054"], "tick": 17}
+{"deadline": 92, "event": "completion", "kind": "compile", "on_time": true, "task": "T054", "tick": 17, "turnaround": 17}
+{"candidates": 1, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T054"], "tick": 17}
+{"candidates": 8, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T025"], "tick": 17}
+{"deadline": 32, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T013", "tick": 18}
+{"deadline": 30, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T019", "tick": 18}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 64, "task": "T006", "tick": 18}
+{"candidates": 53, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T006"], "tick": 18}
+{"candidates": 14, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T016", "T014", "T009", "T031"], "tick": 18}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 18}
+{"candidates": 10, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T025"], "tick": 18}
+{"candidates": 53, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 19}
+{"candidates": 12, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T016", "T014", "T034", "T039"], "tick": 19}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 19}
+{"deadline": 17, "event": "completion", "kind": "network", "on_time": false, "task": "T025", "tick": 19, "turnaround": 18}
+{"candidates": 10, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T025"], "tick": 19}
+{"deadline": 65, "event": "arrival", "kind": "maintenance", "memory": 2, "priority": 3.0, "task": "T093", "tick": 20}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 64, "task": "T010", "tick": 20}
+{"candidates": 53, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T010"], "tick": 20}
+{"candidates": 12, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T006", "T016", "T014", "T039"], "tick": 20}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 20}
+{"candidates": 12, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T018"], "tick": 20}
+{"deadline": 72, "event": "arrival", "kind": "maintenance", "memory": 2, "priority": 3.0, "task": "T091", "tick": 21}
+{"candidates": 53, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 21}
+{"candidates": 12, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T006", "T016", "T014", "T039"], "tick": 21}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 21}
+{"candidates": 12, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T018"], "tick": 21}
+{"deadline": 31, "event": "arrival", "kind": "interactive", "memory": 2, "priority": 10.0, "task": "T017", "tick": 22}
+{"deadline": 87, "event": "arrival", "kind": "maintenance", "memory": 1, "priority": 3.0, "task": "T099", "tick": 22}
+{"candidates": 55, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 22}
+{"candidates": 12, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T006", "T016", "T010", "T039"], "tick": 22}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 22}
+{"deadline": 21, "event": "completion", "kind": "interactive", "on_time": false, "task": "T018", "tick": 22, "turnaround": 15}
+{"candidates": 13, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T018"], "tick": 22}
+{"deadline": 35, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T008", "tick": 23}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 64, "task": "T017", "tick": 23}
+{"candidates": 55, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T017"], "tick": 23}
+{"candidates": 11, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T006", "T010", "T039", "T045"], "tick": 23}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 23}
+{"candidates": 12, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T027"], "tick": 23}
+{"deadline": 32, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T015", "tick": 24}
+{"candidates": 56, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 24}
+{"candidates": 12, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T006", "T010", "T017", "T039"], "tick": 24}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 24}
+{"candidates": 13, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T012"], "tick": 24}
+{"deadline": 75, "event": "arrival", "kind": "maintenance", "memory": 1, "priority": 3.0, "task": "T090", "tick": 25}
+{"candidates": 56, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 25}
+{"candidates": 10, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T017", "T039", "T045", "T063"], "tick": 25}
+{"candidates": 0, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": [], "tick": 25}
+{"candidates": 13, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T012"], "tick": 25}
+{"candidates": 57, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 26}
+{"candidates": 10, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T017", "T039", "T045", "T063"], "tick": 26}
+{"candidates": 2, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T039", "T063"], "tick": 26}
+{"deadline": 23, "event": "completion", "kind": "interactive", "on_time": false, "task": "T012", "tick": 26, "turnaround": 18}
+{"candidates": 15, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T012"], "tick": 26}
+{"controller": "jev_cold", "event": "admission", "memory": 1, "memory_used": 64, "task": "T015", "tick": 27}
+{"candidates": 57, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T015"], "tick": 27}
+{"candidates": 8, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T017", "T045", "T064", "T070"], "tick": 27}
+{"candidates": 2, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T039", "T063"], "tick": 27}
+{"candidates": 14, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T006"], "tick": 27}
+{"candidates": 56, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 28}
+{"candidates": 8, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T015", "T045", "T064", "T070"], "tick": 28}
+{"deadline": 90, "event": "completion", "kind": "compile", "on_time": true, "task": "T039", "tick": 28, "turnaround": 28}
+{"candidates": 2, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T039", "T063"], "tick": 28}
+{"candidates": 15, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T006"], "tick": 28}
+{"deadline": 72, "event": "arrival", "kind": "maintenance", "memory": 3, "priority": 3.0, "task": "T095", "tick": 29}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 63, "task": "T007", "tick": 29}
+{"controller": "jev_cold", "event": "admission", "memory": 1, "memory_used": 64, "task": "T013", "tick": 29}
+{"candidates": 56, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T007", "T013"], "tick": 29}
+{"candidates": 7, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T015", "T064", "T070", "T074"], "tick": 29}
+{"candidates": 1, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T063"], "tick": 29}
+{"deadline": 24, "event": "completion", "kind": "interactive", "on_time": false, "task": "T006", "tick": 29, "turnaround": 14}
+{"candidates": 15, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T006"], "tick": 29}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 64, "task": "T019", "tick": 30}
+{"candidates": 55, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T019"], "tick": 30}
+{"candidates": 9, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T007", "T013", "T015", "T064"], "tick": 30}
+{"deadline": 92, "event": "completion", "kind": "compile", "on_time": true, "task": "T045", "tick": 30, "turnaround": 28}
+{"candidates": 2, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T045", "T063"], "tick": 30}
+{"candidates": 14, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T016"], "tick": 30}
+{"controller": "jev_cold", "event": "admission", "memory": 1, "memory_used": 60, "task": "T008", "tick": 31}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 63, "task": "T029", "tick": 31}
+{"controller": "jev_cold", "event": "admission", "memory": 1, "memory_used": 64, "task": "T094", "tick": 31}
+{"candidates": 55, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T008", "T029", "T094"], "tick": 31}
+{"candidates": 7, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T007", "T013", "T070", "T074"], "tick": 31}
+{"deadline": 128, "event": "completion", "kind": "index", "on_time": true, "task": "T063", "tick": 31, "turnaround": 29}
+{"candidates": 1, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T063"], "tick": 31}
+{"deadline": 24, "event": "completion", "kind": "interactive", "on_time": false, "task": "T016", "tick": 31, "turnaround": 16}
+{"candidates": 14, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T016"], "tick": 31}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 62, "task": "T021", "tick": 32}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 64, "task": "T022", "tick": 32}
+{"candidates": 51, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T021", "T022"], "tick": 32}
+{"candidates": 9, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T007", "T019", "T008", "T029"], "tick": 32}
+{"candidates": 2, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T064", "T070"], "tick": 32}
+{"deadline": 28, "event": "completion", "kind": "interactive", "on_time": false, "task": "T009", "tick": 32, "turnaround": 18}
+{"candidates": 15, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T009"], "tick": 32}
+{"controller": "jev_cold", "event": "admission", "memory": 1, "memory_used": 64, "task": "T099", "tick": 33}
+{"candidates": 51, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T099"], "tick": 33}
+{"candidates": 9, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T007", "T019", "T008", "T029"], "tick": 33}
+{"candidates": 2, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T064", "T070"], "tick": 33}
+{"candidates": 14, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T010"], "tick": 33}
+{"candidates": 48, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 34}
+{"candidates": 10, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T019", "T008", "T021", "T022"], "tick": 34}
+{"candidates": 2, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T064", "T070"], "tick": 34}
+{"deadline": 28, "event": "completion", "kind": "interactive", "on_time": false, "task": "T007", "tick": 34, "turnaround": 17}
+{"candidates": 16, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T007"], "tick": 34}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 64, "task": "T032", "tick": 35}
+{"candidates": 48, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T032"], "tick": 35}
+{"candidates": 9, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T019", "T008", "T021", "T074"], "tick": 35}
+{"deadline": 113, "event": "completion", "kind": "index", "on_time": true, "task": "T064", "tick": 35, "turnaround": 33}
+{"candidates": 2, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T064", "T070"], "tick": 35}
+{"candidates": 15, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T010"], "tick": 35}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 63, "task": "T026", "tick": 36}
+{"controller": "jev_cold", "event": "admission", "memory": 1, "memory_used": 64, "task": "T090", "tick": 36}
+{"candidates": 47, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T026", "T090"], "tick": 36}
+{"candidates": 9, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T008", "T021", "T032", "T074"], "tick": 36}
+{"candidates": 1, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T070"], "tick": 36}
+{"deadline": 28, "event": "completion", "kind": "interactive", "on_time": false, "task": "T010", "tick": 36, "turnaround": 19}
+{"candidates": 17, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T010"], "tick": 36}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 64, "task": "T043", "tick": 37}
+{"candidates": 47, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T043"], "tick": 37}
+{"candidates": 6, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T032", "T073", "T069", "T094"], "tick": 37}
+{"deadline": 110, "event": "completion", "kind": "index", "on_time": true, "task": "T070", "tick": 37, "turnaround": 35}
+{"candidates": 1, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T070"], "tick": 37}
+{"candidates": 16, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T013"], "tick": 37}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 62, "task": "T052", "tick": 38}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 64, "task": "T098", "tick": 38}
+{"candidates": 44, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T052", "T098"], "tick": 38}
+{"candidates": 7, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T026", "T043", "T073", "T069"], "tick": 38}
+{"candidates": 2, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T074", "T094"], "tick": 38}
+{"deadline": 32, "event": "completion", "kind": "interactive", "on_time": false, "task": "T013", "tick": 38, "turnaround": 20}
+{"candidates": 19, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T013"], "tick": 38}
+{"candidates": 44, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 39}
+{"candidates": 7, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T026", "T043", "T073", "T069"], "tick": 39}
+{"candidates": 2, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T074", "T094"], "tick": 39}
+{"candidates": 18, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T014"], "tick": 39}
+{"candidates": 42, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 40}
+{"candidates": 8, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T043", "T052", "T073", "T069"], "tick": 40}
+{"candidates": 2, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T074", "T094"], "tick": 40}
+{"candidates": 19, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T014"], "tick": 40}
+{"candidates": 42, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 41}
+{"candidates": 6, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T043", "T052", "T098", "T087"], "tick": 41}
+{"deadline": 78, "event": "completion", "kind": "maintenance", "on_time": true, "task": "T094", "tick": 41, "turnaround": 27}
+{"candidates": 2, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T074", "T094"], "tick": 41}
+{"deadline": 31, "event": "completion", "kind": "interactive", "on_time": false, "task": "T014", "tick": 41, "turnaround": 25}
+{"candidates": 19, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T014"], "tick": 41}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 64, "task": "T096", "tick": 42}
+{"candidates": 42, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T096"], "tick": 42}
+{"candidates": 5, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T043", "T052", "T098", "T099"], "tick": 42}
+{"candidates": 4, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T074", "T073"], "tick": 42}
+{"candidates": 18, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T019"], "tick": 42}
+{"candidates": 42, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 43}
+{"candidates": 5, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T043", "T052", "T098", "T099"], "tick": 43}
+{"deadline": 130, "event": "completion", "kind": "index", "on_time": true, "task": "T074", "tick": 43, "turnaround": 41}
+{"candidates": 4, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T074", "T073"], "tick": 43}
+{"candidates": 18, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T019"], "tick": 43}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 62, "task": "T038", "tick": 44}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 64, "task": "T093", "tick": 44}
+{"candidates": 41, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T038", "T093"], "tick": 44}
+{"candidates": 4, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T096", "T052", "T099", "T090"], "tick": 44}
+{"candidates": 5, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T043", "T073"], "tick": 44}
+{"deadline": 30, "event": "completion", "kind": "interactive", "on_time": false, "task": "T019", "tick": 44, "turnaround": 26}
+{"candidates": 18, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T019"], "tick": 44}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 64, "task": "T049", "tick": 45}
+{"candidates": 41, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T049"], "tick": 45}
+{"candidates": 3, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T096", "T099", "T090"], "tick": 45}
+{"deadline": 88, "event": "completion", "kind": "compile", "on_time": true, "task": "T043", "tick": 45, "turnaround": 41}
+{"candidates": 5, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T043", "T073"], "tick": 45}
+{"candidates": 17, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T017"], "tick": 45}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 64, "task": "T037", "tick": 46}
+{"candidates": 38, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T037"], "tick": 46}
+{"candidates": 4, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T038", "T049", "T093", "T090"], "tick": 46}
+{"candidates": 7, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T096", "T052"], "tick": 46}
+{"deadline": 31, "event": "completion", "kind": "interactive", "on_time": false, "task": "T017", "tick": 46, "turnaround": 24}
+{"candidates": 17, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T017"], "tick": 46}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 64, "task": "T082", "tick": 47}
+{"candidates": 38, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T082"], "tick": 47}
+{"candidates": 4, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T038", "T049", "T093", "T090"], "tick": 47}
+{"candidates": 7, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T096", "T052"], "tick": 47}
+{"candidates": 16, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T008"], "tick": 47}
+{"candidates": 36, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 48}
+{"candidates": 5, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T038", "T049", "T037", "T093"], "tick": 48}
+{"deadline": 51, "event": "completion", "kind": "maintenance", "on_time": true, "task": "T096", "tick": 48, "turnaround": 37}
+{"deadline": 83, "event": "completion", "kind": "compile", "on_time": true, "task": "T052", "tick": 48, "turnaround": 44}
+{"candidates": 8, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T096", "T052"], "tick": 48}
+{"candidates": 16, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T008"], "tick": 48}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 61, "task": "T097", "tick": 49}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 64, "task": "T065", "tick": 49}
+{"candidates": 36, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T097", "T065"], "tick": 49}
+{"candidates": 5, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T038", "T049", "T037", "T093"], "tick": 49}
+{"candidates": 6, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T073", "T069"], "tick": 49}
+{"deadline": 35, "event": "completion", "kind": "interactive", "on_time": false, "task": "T008", "tick": 49, "turnaround": 26}
+{"candidates": 16, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T008"], "tick": 49}
+{"candidates": 34, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 50}
+{"candidates": 6, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T097", "T038", "T049", "T037"], "tick": 50}
+{"candidates": 7, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T073", "T069"], "tick": 50}
+{"candidates": 15, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T027"], "tick": 50}
+{"candidates": 34, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 51}
+{"candidates": 5, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T097", "T049", "T037", "T065"], "tick": 51}
+{"deadline": 116, "event": "completion", "kind": "index", "on_time": true, "task": "T073", "tick": 51, "turnaround": 49}
+{"candidates": 7, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T073", "T069"], "tick": 51}
+{"deadline": 19, "event": "completion", "kind": "network", "on_time": false, "task": "T027", "tick": 51, "turnaround": 49}
+{"candidates": 15, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T027"], "tick": 51}
+{"controller": "jev_cold", "event": "admission", "memory": 4, "memory_used": 61, "task": "T041", "tick": 52}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 64, "task": "T092", "tick": 52}
+{"candidates": 34, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T041", "T092"], "tick": 52}
+{"candidates": 5, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T097", "T037", "T049", "T065"], "tick": 52}
+{"deadline": 86, "event": "completion", "kind": "compile", "on_time": true, "task": "T038", "tick": 52, "turnaround": 46}
+{"candidates": 7, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T038", "T093"], "tick": 52}
+{"candidates": 14, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T015"], "tick": 52}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 64, "task": "T061", "tick": 53}
+{"candidates": 34, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T061"], "tick": 53}
+{"candidates": 3, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T049", "T065", "T082"], "tick": 53}
+{"candidates": 6, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T093", "T069"], "tick": 53}
+{"candidates": 14, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T015"], "tick": 53}
+{"candidates": 31, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 54}
+{"candidates": 4, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T041", "T092", "T061", "T082"], "tick": 54}
+{"candidates": 10, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T097", "T049"], "tick": 54}
+{"deadline": 32, "event": "completion", "kind": "interactive", "on_time": false, "task": "T015", "tick": 54, "turnaround": 30}
+{"candidates": 14, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T015"], "tick": 54}
+{"candidates": 31, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 55}
+{"candidates": 4, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T041", "T092", "T061", "T082"], "tick": 55}
+{"deadline": 93, "event": "completion", "kind": "compile", "on_time": true, "task": "T049", "tick": 55, "turnaround": 48}
+{"candidates": 10, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T097", "T049"], "tick": 55}
+{"candidates": 13, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T023"], "tick": 55}
+{"controller": "jev_cold", "event": "admission", "memory": 4, "memory_used": 64, "task": "T047", "tick": 56}
+{"candidates": 31, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T047"], "tick": 56}
+{"candidates": 2, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T041", "T061"], "tick": 56}
+{"candidates": 11, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T097", "T037"], "tick": 56}
+{"deadline": 21, "event": "completion", "kind": "network", "on_time": false, "task": "T023", "tick": 56, "turnaround": 51}
+{"candidates": 13, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T023"], "tick": 56}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 63, "task": "T091", "tick": 57}
+{"candidates": 31, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T091"], "tick": 57}
+{"candidates": 2, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T041", "T061"], "tick": 57}
+{"deadline": 60, "event": "completion", "kind": "maintenance", "on_time": true, "task": "T097", "tick": 57, "turnaround": 41}
+{"deadline": 87, "event": "completion", "kind": "compile", "on_time": true, "task": "T037", "tick": 57, "turnaround": 49}
+{"candidates": 11, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T097", "T037"], "tick": 57}
+{"candidates": 12, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T028"], "tick": 57}
+{"controller": "jev_cold", "event": "admission", "memory": 5, "memory_used": 62, "task": "T035", "tick": 58}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 64, "task": "T084", "tick": 58}
+{"candidates": 29, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T035", "T084"], "tick": 58}
+{"candidates": 3, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T047", "T041", "T091"], "tick": 58}
+{"deadline": 66, "event": "completion", "kind": "maintenance", "on_time": true, "task": "T092", "tick": 58, "turnaround": 44}
+{"candidates": 10, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T092", "T093"], "tick": 58}
+{"candidates": 12, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T028"], "tick": 58}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 64, "task": "T095", "tick": 59}
+{"candidates": 29, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T095"], "tick": 59}
+{"candidates": 3, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T047", "T041", "T091"], "tick": 59}
+{"deadline": 65, "event": "completion", "kind": "maintenance", "on_time": true, "task": "T093", "tick": 59, "turnaround": 39}
+{"candidates": 9, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T093", "T069"], "tick": 59}
+{"candidates": 12, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T028"], "tick": 59}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 64, "task": "T080", "tick": 60}
+{"candidates": 26, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T080"], "tick": 60}
+{"candidates": 6, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T035", "T047", "T041", "T095"], "tick": 60}
+{"candidates": 8, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T098", "T069"], "tick": 60}
+{"deadline": 23, "event": "completion", "kind": "network", "on_time": false, "task": "T028", "tick": 60, "turnaround": 55}
+{"candidates": 12, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T028"], "tick": 60}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 64, "task": "T076", "tick": 61}
+{"candidates": 26, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T076"], "tick": 61}
+{"candidates": 5, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T035", "T047", "T095", "T091"], "tick": 61}
+{"deadline": 74, "event": "completion", "kind": "maintenance", "on_time": true, "task": "T098", "tick": 61, "turnaround": 53}
+{"candidates": 8, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T098", "T069"], "tick": 61}
+{"candidates": 11, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T030"], "tick": 61}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 64, "task": "T088", "tick": 62}
+{"candidates": 24, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T088"], "tick": 62}
+{"candidates": 6, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T035", "T047", "T095", "T084"], "tick": 62}
+{"deadline": 80, "event": "completion", "kind": "compile", "on_time": true, "task": "T041", "tick": 62, "turnaround": 58}
+{"deadline": 126, "event": "completion", "kind": "index", "on_time": true, "task": "T069", "tick": 62, "turnaround": 60}
+{"candidates": 9, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T041", "T069"], "tick": 62}
+{"candidates": 11, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T030"], "tick": 62}
+{"controller": "jev_cold", "event": "admission", "memory": 4, "memory_used": 61, "task": "T036", "tick": 63}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 64, "task": "T075", "tick": 63}
+{"candidates": 24, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T036", "T075"], "tick": 63}
+{"candidates": 4, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T035", "T047", "T080", "T076"], "tick": 63}
+{"candidates": 7, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T091", "T090"], "tick": 63}
+{"candidates": 11, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T030"], "tick": 63}
+{"candidates": 21, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 64}
+{"candidates": 6, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T036", "T035", "T075", "T080"], "tick": 64}
+{"deadline": 72, "event": "completion", "kind": "maintenance", "on_time": true, "task": "T091", "tick": 64, "turnaround": 43}
+{"candidates": 10, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T047", "T091"], "tick": 64}
+{"deadline": 22, "event": "completion", "kind": "network", "on_time": false, "task": "T030", "tick": 64, "turnaround": 58}
+{"candidates": 11, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T030"], "tick": 64}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 64, "task": "T081", "tick": 65}
+{"candidates": 21, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T081"], "tick": 65}
+{"candidates": 5, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T036", "T035", "T080", "T076"], "tick": 65}
+{"candidates": 9, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T047", "T095"], "tick": 65}
+{"candidates": 10, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T021"], "tick": 65}
+{"candidates": 20, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 66}
+{"candidates": 5, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T036", "T035", "T081", "T076"], "tick": 66}
+{"deadline": 80, "event": "completion", "kind": "compile", "on_time": true, "task": "T047", "tick": 66, "turnaround": 60}
+{"deadline": 72, "event": "completion", "kind": "maintenance", "on_time": true, "task": "T095", "tick": 66, "turnaround": 37}
+{"candidates": 11, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T047", "T095"], "tick": 66}
+{"deadline": 32, "event": "completion", "kind": "network", "on_time": false, "task": "T021", "tick": 66, "turnaround": 54}
+{"candidates": 10, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T021"], "tick": 66}
+{"controller": "jev_cold", "event": "admission", "memory": 4, "memory_used": 59, "task": "T042", "tick": 67}
+{"controller": "jev_cold", "event": "admission", "memory": 4, "memory_used": 63, "task": "T040", "tick": 67}
+{"candidates": 20, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T042", "T040"], "tick": 67}
+{"candidates": 4, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T036", "T035", "T081", "T088"], "tick": 67}
+{"candidates": 9, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T090", "T065"], "tick": 67}
+{"candidates": 9, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T034"], "tick": 67}
+{"candidates": 18, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 68}
+{"candidates": 4, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T042", "T040", "T081", "T088"], "tick": 68}
+{"candidates": 12, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T036", "T035"], "tick": 68}
+{"deadline": 29, "event": "completion", "kind": "network", "on_time": false, "task": "T034", "tick": 68, "turnaround": 56}
+{"candidates": 9, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T034"], "tick": 68}
+{"controller": "jev_cold", "event": "admission", "memory": 2, "memory_used": 64, "task": "T086", "tick": 69}
+{"candidates": 18, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T086"], "tick": 69}
+{"candidates": 3, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T042", "T040", "T088"], "tick": 69}
+{"deadline": 80, "event": "completion", "kind": "compile", "on_time": true, "task": "T035", "tick": 69, "turnaround": 64}
+{"candidates": 12, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T036", "T035"], "tick": 69}
+{"candidates": 8, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T022"], "tick": 69}
+{"controller": "jev_cold", "event": "admission", "memory": 4, "memory_used": 63, "task": "T046", "tick": 70}
+{"candidates": 17, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T046"], "tick": 70}
+{"candidates": 3, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T042", "T040", "T086"], "tick": 70}
+{"deadline": 80, "event": "completion", "kind": "compile", "on_time": true, "task": "T036", "tick": 70, "turnaround": 65}
+{"candidates": 13, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T036", "T090"], "tick": 70}
+{"deadline": 33, "event": "completion", "kind": "network", "on_time": false, "task": "T022", "tick": 70, "turnaround": 57}
+{"candidates": 8, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T022"], "tick": 70}
+{"controller": "jev_cold", "event": "admission", "memory": 5, "memory_used": 62, "task": "T051", "tick": 71}
+{"candidates": 17, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T051"], "tick": 71}
+{"candidates": 2, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T042", "T040"], "tick": 71}
+{"deadline": 75, "event": "completion", "kind": "maintenance", "on_time": true, "task": "T090", "tick": 71, "turnaround": 46}
+{"candidates": 12, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T090", "T065"], "tick": 71}
+{"candidates": 7, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T031"], "tick": 71}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 64, "task": "T089", "tick": 72}
+{"candidates": 16, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T089"], "tick": 72}
+{"candidates": 3, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T042", "T046", "T051"], "tick": 72}
+{"candidates": 13, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T040", "T065"], "tick": 72}
+{"deadline": 28, "event": "completion", "kind": "network", "on_time": false, "task": "T031", "tick": 72, "turnaround": 59}
+{"candidates": 7, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T031"], "tick": 72}
+{"candidates": 16, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 73}
+{"candidates": 3, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T042", "T046", "T051"], "tick": 73}
+{"deadline": 85, "event": "completion", "kind": "compile", "on_time": true, "task": "T040", "tick": 73, "turnaround": 67}
+{"candidates": 13, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T040", "T065"], "tick": 73}
+{"candidates": 6, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T033"], "tick": 73}
+{"controller": "jev_cold", "event": "admission", "memory": 5, "memory_used": 63, "task": "T050", "tick": 74}
+{"candidates": 15, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T050"], "tick": 74}
+{"candidates": 4, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T042", "T046", "T051", "T089"], "tick": 74}
+{"candidates": 12, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T099", "T065"], "tick": 74}
+{"candidates": 6, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T033"], "tick": 74}
+{"candidates": 15, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 75}
+{"candidates": 4, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T042", "T046", "T051", "T089"], "tick": 75}
+{"candidates": 12, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T099", "T065"], "tick": 75}
+{"candidates": 6, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T033"], "tick": 75}
+{"candidates": 14, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 76}
+{"candidates": 4, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T046", "T050", "T051", "T089"], "tick": 76}
+{"candidates": 13, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T042", "T099"], "tick": 76}
+{"deadline": 27, "event": "completion", "kind": "network", "on_time": false, "task": "T033", "tick": 76, "turnaround": 68}
+{"candidates": 6, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T033"], "tick": 76}
+{"candidates": 14, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 77}
+{"candidates": 2, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T050", "T051"], "tick": 77}
+{"deadline": 83, "event": "completion", "kind": "compile", "on_time": true, "task": "T042", "tick": 77, "turnaround": 72}
+{"deadline": 87, "event": "completion", "kind": "maintenance", "on_time": true, "task": "T099", "tick": 77, "turnaround": 55}
+{"candidates": 13, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T042", "T099"], "tick": 77}
+{"candidates": 5, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T024"], "tick": 77}
+{"controller": "jev_cold", "event": "admission", "memory": 5, "memory_used": 62, "task": "T044", "tick": 78}
+{"candidates": 14, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T044"], "tick": 78}
+{"candidates": 2, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T050", "T051"], "tick": 78}
+{"deadline": 85, "event": "completion", "kind": "compile", "on_time": true, "task": "T046", "tick": 78, "turnaround": 70}
+{"candidates": 13, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T046", "T065"], "tick": 78}
+{"candidates": 5, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T032"], "tick": 78}
+{"controller": "jev_cold", "event": "admission", "memory": 4, "memory_used": 62, "task": "T055", "tick": 79}
+{"candidates": 14, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T055"], "tick": 79}
+{"candidates": 1, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T050"], "tick": 79}
+{"deadline": 118, "event": "completion", "kind": "index", "on_time": true, "task": "T065", "tick": 79, "turnaround": 76}
+{"candidates": 12, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T065", "T061"], "tick": 79}
+{"deadline": 32, "event": "completion", "kind": "network", "on_time": false, "task": "T032", "tick": 79, "turnaround": 63}
+{"candidates": 5, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T032"], "tick": 79}
+{"controller": "jev_cold", "event": "admission", "memory": 4, "memory_used": 60, "task": "T057", "tick": 80}
+{"controller": "jev_cold", "event": "admission", "memory": 4, "memory_used": 64, "task": "T067", "tick": 80}
+{"candidates": 13, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T057", "T067"], "tick": 80}
+{"candidates": 3, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T050", "T044", "T055"], "tick": 80}
+{"deadline": 89, "event": "completion", "kind": "compile", "on_time": true, "task": "T051", "tick": 80, "turnaround": 77}
+{"candidates": 12, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T051", "T061"], "tick": 80}
+{"candidates": 4, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T024"], "tick": 80}
+{"controller": "jev_cold", "event": "admission", "memory": 4, "memory_used": 63, "task": "T072", "tick": 81}
+{"candidates": 13, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T072"], "tick": 81}
+{"candidates": 3, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T050", "T044", "T055"], "tick": 81}
+{"candidates": 11, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T061", "T082"], "tick": 81}
+{"candidates": 4, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T024"], "tick": 81}
+{"candidates": 10, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 82}
+{"candidates": 6, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T050", "T044", "T055", "T057"], "tick": 82}
+{"candidates": 11, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T061", "T082"], "tick": 82}
+{"candidates": 4, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T024"], "tick": 82}
+{"candidates": 10, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 83}
+{"candidates": 6, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T050", "T044", "T055", "T057"], "tick": 83}
+{"candidates": 11, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T061", "T082"], "tick": 83}
+{"deadline": 19, "event": "completion", "kind": "network", "on_time": false, "task": "T024", "tick": 83, "turnaround": 76}
+{"candidates": 4, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T024"], "tick": 83}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 63, "task": "T079", "tick": 84}
+{"candidates": 10, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T079"], "tick": 84}
+{"candidates": 5, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T044", "T055", "T057", "T067"], "tick": 84}
+{"deadline": 91, "event": "completion", "kind": "compile", "on_time": true, "task": "T050", "tick": 84, "turnaround": 76}
+{"candidates": 12, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T050", "T061"], "tick": 84}
+{"candidates": 3, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T026"], "tick": 84}
+{"controller": "jev_cold", "event": "admission", "memory": 5, "memory_used": 63, "task": "T071", "tick": 85}
+{"candidates": 10, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T071"], "tick": 85}
+{"candidates": 4, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T044", "T057", "T067", "T072"], "tick": 85}
+{"deadline": 122, "event": "completion", "kind": "index", "on_time": true, "task": "T061", "tick": 85, "turnaround": 76}
+{"candidates": 11, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T061", "T082"], "tick": 85}
+{"candidates": 3, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T026"], "tick": 85}
+{"controller": "jev_cold", "event": "admission", "memory": 4, "memory_used": 64, "task": "T058", "tick": 86}
+{"candidates": 9, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T058"], "tick": 86}
+{"candidates": 4, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T071", "T067", "T072", "T079"], "tick": 86}
+{"deadline": 95, "event": "completion", "kind": "compile", "on_time": true, "task": "T044", "tick": 86, "turnaround": 80}
+{"candidates": 13, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T044", "T055"], "tick": 86}
+{"deadline": 32, "event": "completion", "kind": "network", "on_time": false, "task": "T026", "tick": 86, "turnaround": 69}
+{"candidates": 3, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T026"], "tick": 86}
+{"controller": "jev_cold", "event": "admission", "memory": 5, "memory_used": 61, "task": "T068", "tick": 87}
+{"controller": "jev_cold", "event": "admission", "memory": 3, "memory_used": 64, "task": "T083", "tick": 87}
+{"candidates": 9, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T068", "T083"], "tick": 87}
+{"candidates": 2, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T071", "T079"], "tick": 87}
+{"candidates": 12, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T055", "T057"], "tick": 87}
+{"candidates": 2, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T020"], "tick": 87}
+{"candidates": 7, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 88}
+{"candidates": 4, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T058", "T071", "T068", "T083"], "tick": 88}
+{"candidates": 15, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T055", "T057"], "tick": 88}
+{"candidates": 2, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T020"], "tick": 88}
+{"candidates": 7, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 89}
+{"candidates": 2, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T058", "T068"], "tick": 89}
+{"deadline": 105, "event": "completion", "kind": "link", "on_time": true, "task": "T055", "tick": 89, "turnaround": 89}
+{"deadline": 105, "event": "completion", "kind": "link", "on_time": true, "task": "T057", "tick": 89, "turnaround": 89}
+{"candidates": 15, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T055", "T057"], "tick": 89}
+{"candidates": 2, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T020"], "tick": 89}
+{"controller": "jev_cold", "event": "admission", "memory": 4, "memory_used": 60, "task": "T056", "tick": 90}
+{"controller": "jev_cold", "event": "admission", "memory": 4, "memory_used": 64, "task": "T085", "tick": 90}
+{"candidates": 7, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T056", "T085"], "tick": 90}
+{"candidates": 2, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T058", "T068"], "tick": 90}
+{"candidates": 15, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T071", "T067"], "tick": 90}
+{"deadline": 25, "event": "completion", "kind": "network", "on_time": false, "task": "T020", "tick": 90, "turnaround": 78}
+{"candidates": 2, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T020"], "tick": 90}
+{"candidates": 7, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 91}
+{"candidates": 1, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T058"], "tick": 91}
+{"candidates": 15, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T071", "T067"], "tick": 91}
+{"candidates": 1, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T029"], "tick": 91}
+{"candidates": 5, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 92}
+{"candidates": 3, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T056", "T058", "T085"], "tick": 92}
+{"candidates": 16, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T071", "T068"], "tick": 92}
+{"candidates": 1, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T029"], "tick": 92}
+{"candidates": 5, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 93}
+{"candidates": 1, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T056"], "tick": 93}
+{"deadline": 122, "event": "completion", "kind": "index", "on_time": true, "task": "T071", "tick": 93, "turnaround": 89}
+{"candidates": 16, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T071", "T068"], "tick": 93}
+{"candidates": 1, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T029"], "tick": 93}
+{"controller": "jev_cold", "event": "admission", "memory": 5, "memory_used": 62, "task": "T060", "tick": 94}
+{"candidates": 5, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T060"], "tick": 94}
+{"candidates": 1, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T056"], "tick": 94}
+{"candidates": 17, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T058", "T072"], "tick": 94}
+{"deadline": 27, "event": "completion", "kind": "network", "on_time": false, "task": "T029", "tick": 94, "turnaround": 80}
+{"candidates": 1, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": ["T029"], "tick": 94}
+{"controller": "jev_cold", "event": "admission", "memory": 5, "memory_used": 64, "task": "T066", "tick": 95}
+{"candidates": 5, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T066"], "tick": 95}
+{"candidates": 1, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T056"], "tick": 95}
+{"deadline": 105, "event": "completion", "kind": "link", "on_time": true, "task": "T058", "tick": 95, "turnaround": 95}
+{"candidates": 17, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T058", "T072"], "tick": 95}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 95}
+{"controller": "jev_cold", "event": "admission", "memory": 4, "memory_used": 64, "task": "T078", "tick": 96}
+{"candidates": 3, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T078"], "tick": 96}
+{"candidates": 2, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T060", "T066"], "tick": 96}
+{"candidates": 17, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T056", "T068"], "tick": 96}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 96}
+{"candidates": 3, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 97}
+{"candidates": 2, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T060", "T066"], "tick": 97}
+{"deadline": 105, "event": "completion", "kind": "link", "on_time": true, "task": "T056", "tick": 97, "turnaround": 97}
+{"deadline": 113, "event": "completion", "kind": "index", "on_time": true, "task": "T068", "tick": 97, "turnaround": 83}
+{"candidates": 17, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T056", "T068"], "tick": 97}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 97}
+{"controller": "jev_cold", "event": "admission", "memory": 5, "memory_used": 60, "task": "T059", "tick": 98}
+{"controller": "jev_cold", "event": "admission", "memory": 4, "memory_used": 64, "task": "T077", "tick": 98}
+{"candidates": 3, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T059", "T077"], "tick": 98}
+{"candidates": 2, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T066", "T078"], "tick": 98}
+{"candidates": 16, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T060", "T072"], "tick": 98}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 98}
+{"candidates": 3, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 99}
+{"candidates": 1, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T066"], "tick": 99}
+{"candidates": 16, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T060", "T072"], "tick": 99}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 99}
+{"candidates": 1, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 100}
+{"candidates": 2, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T059", "T077"], "tick": 100}
+{"candidates": 18, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T060", "T066"], "tick": 100}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 100}
+{"candidates": 1, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 101}
+{"candidates": 1, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T059"], "tick": 101}
+{"candidates": 18, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T060", "T066"], "tick": 101}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 101}
+{"candidates": 1, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 102}
+{"candidates": 1, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T059"], "tick": 102}
+{"candidates": 19, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T060", "T066"], "tick": 102}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 102}
+{"candidates": 1, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 103}
+{"candidates": 1, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T059"], "tick": 103}
+{"candidates": 19, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T060", "T066"], "tick": 103}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 103}
+{"candidates": 1, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 104}
+{"candidates": 1, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T059"], "tick": 104}
+{"deadline": 113, "event": "completion", "kind": "index", "on_time": true, "task": "T060", "tick": 104, "turnaround": 92}
+{"candidates": 19, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T060", "T066"], "tick": 104}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 104}
+{"controller": "jev_cold", "event": "admission", "memory": 5, "memory_used": 64, "task": "T062", "tick": 105}
+{"candidates": 1, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": ["T062"], "tick": 105}
+{"candidates": 1, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T062"], "tick": 105}
+{"candidates": 18, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T066", "T072"], "tick": 105}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 105}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 106}
+{"candidates": 1, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T062"], "tick": 106}
+{"deadline": 116, "event": "completion", "kind": "index", "on_time": true, "task": "T066", "tick": 106, "turnaround": 91}
+{"candidates": 19, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T059", "T066"], "tick": 106}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 106}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 107}
+{"candidates": 1, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": ["T062"], "tick": 107}
+{"candidates": 18, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T059", "T072"], "tick": 107}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 107}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 108}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 108}
+{"deadline": 125, "event": "completion", "kind": "tests", "on_time": true, "task": "T059", "tick": 108, "turnaround": 108}
+{"candidates": 19, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T059", "T072"], "tick": 108}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 108}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 109}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 109}
+{"deadline": 117, "event": "completion", "kind": "index", "on_time": true, "task": "T072", "tick": 109, "turnaround": 103}
+{"candidates": 18, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T072", "T062"], "tick": 109}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 109}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 110}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 110}
+{"candidates": 17, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T062", "T067"], "tick": 110}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 110}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 111}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 111}
+{"candidates": 17, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T062", "T067"], "tick": 111}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 111}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 112}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 112}
+{"candidates": 17, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T062", "T067"], "tick": 112}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 112}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 113}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 113}
+{"candidates": 17, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T062", "T067"], "tick": 113}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 113}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 114}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 114}
+{"deadline": 130, "event": "completion", "kind": "index", "on_time": true, "task": "T067", "tick": 114, "turnaround": 111}
+{"candidates": 17, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T062", "T067"], "tick": 114}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 114}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 115}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 115}
+{"deadline": 126, "event": "completion", "kind": "index", "on_time": true, "task": "T062", "tick": 115, "turnaround": 103}
+{"candidates": 16, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T062", "T082"], "tick": 115}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 115}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 116}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 116}
+{"deadline": 177, "event": "completion", "kind": "backup", "on_time": true, "task": "T082", "tick": 116, "turnaround": 115}
+{"candidates": 15, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T082", "T087"], "tick": 116}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 116}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 117}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 117}
+{"candidates": 14, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T087", "T081"], "tick": 117}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 117}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 118}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 118}
+{"candidates": 14, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T087", "T081"], "tick": 118}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 118}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 119}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 119}
+{"candidates": 14, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T087", "T081"], "tick": 119}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 119}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 120}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 120}
+{"candidates": 14, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T087", "T081"], "tick": 120}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 120}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 121}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 121}
+{"deadline": 168, "event": "completion", "kind": "backup", "on_time": true, "task": "T087", "tick": 121, "turnaround": 120}
+{"candidates": 14, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T087", "T081"], "tick": 121}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 121}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 122}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 122}
+{"deadline": 176, "event": "completion", "kind": "backup", "on_time": true, "task": "T081", "tick": 122, "turnaround": 118}
+{"candidates": 13, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T081", "T089"], "tick": 122}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 122}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 123}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 123}
+{"candidates": 12, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T089", "T079"], "tick": 123}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 123}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 124}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 124}
+{"candidates": 12, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T089", "T079"], "tick": 124}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 124}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 125}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 125}
+{"candidates": 12, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T089", "T079"], "tick": 125}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 125}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 126}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 126}
+{"candidates": 12, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T089", "T079"], "tick": 126}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 126}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 127}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 127}
+{"deadline": 173, "event": "completion", "kind": "backup", "on_time": true, "task": "T089", "tick": 127, "turnaround": 122}
+{"candidates": 12, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T089", "T079"], "tick": 127}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 127}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 128}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 128}
+{"deadline": 174, "event": "completion", "kind": "backup", "on_time": true, "task": "T079", "tick": 128, "turnaround": 120}
+{"candidates": 11, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T079", "T088"], "tick": 128}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 128}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 129}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 129}
+{"candidates": 10, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T088", "T084"], "tick": 129}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 129}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 130}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 130}
+{"candidates": 10, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T080", "T088"], "tick": 130}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 130}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 131}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 131}
+{"candidates": 10, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T080", "T088"], "tick": 131}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 131}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 132}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 132}
+{"candidates": 10, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T080", "T088"], "tick": 132}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 132}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 133}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 133}
+{"deadline": 162, "event": "completion", "kind": "backup", "on_time": true, "task": "T088", "tick": 133, "turnaround": 124}
+{"candidates": 10, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T080", "T088"], "tick": 133}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 133}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 134}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 134}
+{"candidates": 9, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T080", "T084"], "tick": 134}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 134}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 135}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 135}
+{"candidates": 9, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T080", "T084"], "tick": 135}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 135}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 136}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 136}
+{"candidates": 9, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T080", "T084"], "tick": 136}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 136}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 137}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 137}
+{"candidates": 9, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T080", "T084"], "tick": 137}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 137}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 138}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 138}
+{"candidates": 9, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T080", "T077"], "tick": 138}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 138}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 139}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 139}
+{"deadline": 155, "event": "completion", "kind": "backup", "on_time": true, "task": "T080", "tick": 139, "turnaround": 134}
+{"candidates": 9, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T080", "T077"], "tick": 139}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 139}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 140}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 140}
+{"candidates": 8, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T084", "T077"], "tick": 140}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 140}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 141}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 141}
+{"deadline": 158, "event": "completion", "kind": "backup", "on_time": true, "task": "T084", "tick": 141, "turnaround": 139}
+{"candidates": 8, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T084", "T077"], "tick": 141}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 141}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 142}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 142}
+{"candidates": 7, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T077", "T086"], "tick": 142}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 142}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 143}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 143}
+{"candidates": 7, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T077", "T086"], "tick": 143}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 143}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 144}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 144}
+{"candidates": 7, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T077", "T086"], "tick": 144}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 144}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 145}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 145}
+{"candidates": 7, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T077", "T086"], "tick": 145}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 145}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 146}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 146}
+{"candidates": 7, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T077", "T078"], "tick": 146}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 146}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 147}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 147}
+{"deadline": 163, "event": "completion", "kind": "backup", "on_time": true, "task": "T077", "tick": 147, "turnaround": 137}
+{"candidates": 7, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T077", "T078"], "tick": 147}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 147}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 148}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 148}
+{"candidates": 6, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T085", "T086"], "tick": 148}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 148}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 149}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 149}
+{"candidates": 6, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T085", "T086"], "tick": 149}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 149}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 150}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 150}
+{"candidates": 6, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T078", "T083"], "tick": 150}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 150}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 151}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 151}
+{"candidates": 6, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T078", "T083"], "tick": 151}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 151}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 152}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 152}
+{"candidates": 6, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T086", "T085"], "tick": 152}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 152}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 153}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 153}
+{"deadline": 167, "event": "completion", "kind": "backup", "on_time": true, "task": "T086", "tick": 153, "turnaround": 143}
+{"candidates": 6, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T086", "T085"], "tick": 153}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 153}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 154}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 154}
+{"candidates": 5, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T078", "T083"], "tick": 154}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 154}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 155}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 155}
+{"candidates": 5, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T078", "T083"], "tick": 155}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 155}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 156}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 156}
+{"candidates": 5, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T085", "T078"], "tick": 156}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 156}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 157}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 157}
+{"deadline": 169, "event": "completion", "kind": "backup", "on_time": true, "task": "T078", "tick": 157, "turnaround": 153}
+{"candidates": 5, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T085", "T078"], "tick": 157}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 157}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 158}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 158}
+{"deadline": 169, "event": "completion", "kind": "backup", "on_time": true, "task": "T085", "tick": 158, "turnaround": 156}
+{"candidates": 4, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T085", "T083"], "tick": 158}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 158}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 159}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 159}
+{"candidates": 3, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T083", "T075"], "tick": 159}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 159}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 160}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 160}
+{"candidates": 3, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T083", "T075"], "tick": 160}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 160}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 161}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 161}
+{"deadline": 171, "event": "completion", "kind": "backup", "on_time": true, "task": "T083", "tick": 161, "turnaround": 152}
+{"candidates": 3, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T083", "T075"], "tick": 161}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 161}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 162}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 162}
+{"candidates": 2, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T076", "T075"], "tick": 162}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 162}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 163}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 163}
+{"candidates": 2, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T076", "T075"], "tick": 163}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 163}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 164}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 164}
+{"candidates": 2, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T076", "T075"], "tick": 164}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 164}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 165}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 165}
+{"candidates": 2, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T076", "T075"], "tick": 165}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 165}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 166}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 166}
+{"deadline": 180, "event": "completion", "kind": "backup", "on_time": true, "task": "T075", "tick": 166, "turnaround": 165}
+{"candidates": 2, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T075", "T076"], "tick": 166}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 166}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 167}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 167}
+{"candidates": 1, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T076"], "tick": 167}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 167}
+{"candidates": 0, "controller": "jev_cold", "domain": "admit", "event": "decision", "selected": [], "tick": 168}
+{"candidates": 0, "controller": "jev_cold", "domain": "cpu", "event": "decision", "selected": [], "tick": 168}
+{"deadline": 180, "event": "completion", "kind": "backup", "on_time": true, "task": "T076", "tick": 168, "turnaround": 161}
+{"candidates": 1, "controller": "jev_cold", "domain": "disk", "event": "decision", "selected": ["T076"], "tick": 168}
+{"candidates": 0, "controller": "jev_cold", "domain": "network", "event": "decision", "selected": [], "tick": 168}
+{"completed": 100, "controller": "jev_cold", "cpu_utilisation": 0.5296, "deadline_misses": 29, "deadlock_ticks": 0, "disk_utilisation": 0.8402, "event": "episode_summary", "makespan": 169, "mean_turnaround": 62.6, "network_utilisation": 0.5562, "p95_interactive_turnaround": 26, "seed": 4402, "simulation_seconds": 0.6919, "total": 100, "unfinished": [], "weighted_completion_cost": 33155}

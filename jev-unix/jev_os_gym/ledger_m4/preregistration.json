@@ -1,0 +1,20 @@
+{
+  "created_ts": 1797278866.111736,
+  "decision_interval": 4,
+  "endpoint": "http://192.168.0.33:8180",
+  "forecast_ledger": "C:\\Users\\aaron\\qa\\jev-unix\\jev_os_gym\\forecast_ledger.jsonl",
+  "gym_ledger_dir": "C:\\Users\\aaron\\qa\\jev-unix\\jev_os_gym\\ledger_m4",
+  "honesty_note": "the v1 predictor's basis is the full 100-task shipped baseline; a bounded-horizon outcome scores a large MAPE by construction \u2014 recorded as measured, never hidden",
+  "horizon_reason": "d1-2B runs ttl -1 on the shared llama-swap endpoint: one reload per call after idle (observed 15s-4.6min), so the live episodes are bounded exactly like universality's E1 adapter (live_run.py --max-ticks 24). The flagship's full 100-task sweep stays untouched Milestone-1 evidence.",
+  "max_ticks": 24,
+  "organ": "d1-2B via /v1/systemone (the gym's jev_typed controller, LIVE)",
+  "pair_floor": 3,
+  "seeds": [
+    4600,
+    4601,
+    4602,
+    4603
+  ],
+  "spec": "SPEC-34 M4",
+  "tasks_per_episode": 100
+}

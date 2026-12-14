@@ -1,0 +1,1 @@
+{"breaches":["crate_b"],"crates":{"crate_a":[0.0,0.0,0.0],"crate_b":[2.0608,0.0,0.0608],"crate_c":[-1.0,0.0,1.0]},"last_move":{"crate":"crate_b","speed":0.5,"tier":"safe"},"obstacle":{"at":[2.0,0.0,0.0],"radius":1.2},"ok":true,"sun_energy":0.925,"tick":3.0}

@@ -1,0 +1,185 @@
+{
+  "calibration": {
+    "count": 4,
+    "mean_mape": 80.838,
+    "per_metric": {
+      "completed": 84.75,
+      "deadline_misses": 94.5946,
+      "makespan": 85.8824,
+      "p95_interactive_turnaround": 58.125
+    }
+  },
+  "decision_interval": 4,
+  "episodes": [
+    {
+      "error": {
+        "count": 4,
+        "mean_mape": 82.5449,
+        "per_metric": {
+          "completed": 87.0,
+          "deadline_misses": 97.2973,
+          "makespan": 85.8824,
+          "p95_interactive_turnaround": 60.0
+        },
+        "skipped": []
+      },
+      "forecast_id": "0e754c8562eb4687808f357978ab513e",
+      "gym_ledger": "C:\\Users\\aaron\\qa\\jev-unix\\jev_os_gym\\ledger_m4\\jev_typed_seed4600.jsonl",
+      "organ_census": {
+        "d1_answered": 17,
+        "d1_post_calls": 17,
+        "degrade_retries": 0,
+        "fallback": 0,
+        "fallback_by_reason": {},
+        "total_decisions": 17
+      },
+      "outcome": {
+        "completed": 13,
+        "deadline_misses": 1,
+        "makespan": 24,
+        "p95_interactive_turnaround": 16
+      },
+      "prediction": {
+        "completed": 100.0,
+        "deadline_misses": 37.0,
+        "makespan": 170.0,
+        "p95_interactive_turnaround": 40.0
+      },
+      "seed": 4600,
+      "wall_s": 1.8
+    },
+    {
+      "error": {
+        "count": 4,
+        "mean_mape": 85.2442,
+        "per_metric": {
+          "completed": 83.0,
+          "deadline_misses": 94.5946,
+          "makespan": 85.8824,
+          "p95_interactive_turnaround": 77.5
+        },
+        "skipped": []
+      },
+      "forecast_id": "cc3b5021cd514b719c1fc2f63f3193ac",
+      "gym_ledger": "C:\\Users\\aaron\\qa\\jev-unix\\jev_os_gym\\ledger_m4\\jev_typed_seed4601.jsonl",
+      "organ_census": {
+        "d1_answered": 20,
+        "d1_post_calls": 20,
+        "degrade_retries": 0,
+        "fallback": 0,
+        "fallback_by_reason": {},
+        "total_decisions": 20
+      },
+      "outcome": {
+        "completed": 17,
+        "deadline_misses": 2,
+        "makespan": 24,
+        "p95_interactive_turnaround": 9
+      },
+      "prediction": {
+        "completed": 100.0,
+        "deadline_misses": 37.0,
+        "makespan": 170.0,
+        "p95_interactive_turnaround": 40.0
+      },
+      "seed": 4601,
+      "wall_s": 2.6
+    },
+    {
+      "error": {
+        "count": 4,
+        "mean_mape": 79.4942,
+        "per_metric": {
+          "completed": 85.0,
+          "deadline_misses": 94.5946,
+          "makespan": 85.8824,
+          "p95_interactive_turnaround": 52.5
+        },
+        "skipped": []
+      },
+      "forecast_id": "e1335d668e92412f8622893894aa885c",
+      "gym_ledger": "C:\\Users\\aaron\\qa\\jev-unix\\jev_os_gym\\ledger_m4\\jev_typed_seed4602.jsonl",
+      "organ_census": {
+        "d1_answered": 20,
+        "d1_post_calls": 20,
+        "degrade_retries": 0,
+        "fallback": 0,
+        "fallback_by_reason": {},
+        "total_decisions": 20
+      },
+      "outcome": {
+        "completed": 15,
+        "deadline_misses": 2,
+        "makespan": 24,
+        "p95_interactive_turnaround": 19
+      },
+      "prediction": {
+        "completed": 100.0,
+        "deadline_misses": 37.0,
+        "makespan": 170.0,
+        "p95_interactive_turnaround": 40.0
+      },
+      "seed": 4602,
+      "wall_s": 2.4
+    },
+    {
+      "error": {
+        "count": 4,
+        "mean_mape": 76.0686,
+        "per_metric": {
+          "completed": 84.0,
+          "deadline_misses": 91.8919,
+          "makespan": 85.8824,
+          "p95_interactive_turnaround": 42.5
+        },
+        "skipped": []
+      },
+      "forecast_id": "949d85306fc44143af40e9d951719294",
+      "gym_ledger": "C:\\Users\\aaron\\qa\\jev-unix\\jev_os_gym\\ledger_m4\\jev_typed_seed4603.jsonl",
+      "organ_census": {
+        "d1_answered": 20,
+        "d1_post_calls": 20,
+        "degrade_retries": 0,
+        "fallback": 0,
+        "fallback_by_reason": {},
+        "total_decisions": 20
+      },
+      "outcome": {
+        "completed": 16,
+        "deadline_misses": 3,
+        "makespan": 24,
+        "p95_interactive_turnaround": 23
+      },
+      "prediction": {
+        "completed": 100.0,
+        "deadline_misses": 37.0,
+        "makespan": 170.0,
+        "p95_interactive_turnaround": 40.0
+      },
+      "seed": 4603,
+      "wall_s": 2.3
+    }
+  ],
+  "forecast_ledger": "C:\\Users\\aaron\\qa\\jev-unix\\jev_os_gym\\forecast_ledger.jsonl",
+  "live_gate": {
+    "base_url": "http://192.168.0.33:8180",
+    "detail": "models: bridge-gpt, claude-fable-5, claude-haiku-4-5, claude-opus-5, claude-qwen4-35b, d1-2B, d1-omni, glm-ocr, inkling2, lfm3, lfm3-omni, minicpm5, nomic-embed, qwen35-4b, qwen38, qwen4, qwen4-fast, rerank, tiel-coder",
+    "health_ok": true,
+    "model": "d1-2B",
+    "model_listed": true
+  },
+  "max_ticks": 24,
+  "organ": "d1-2B via http://192.168.0.33:8180/v1/systemone",
+  "pair_floor": 3,
+  "pair_floor_met": true,
+  "pending": 0,
+  "preregistration": "C:\\Users\\aaron\\qa\\jev-unix\\jev_os_gym\\ledger_m4\\preregistration.json",
+  "spec": "SPEC-34 M4",
+  "warm_up": {
+    "answers": [
+      "warm"
+    ],
+    "latency_s": 1.9,
+    "ok": true
+  }
+}

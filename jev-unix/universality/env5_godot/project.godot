@@ -1,0 +1,11 @@
+; Engine configuration file.
+; Minimal on purpose (SPEC-33 M4): this project has no main scene -- every
+; entry is a headless --script run of res://world.gd, the fifth environment.
+
+config_version=5
+
+[application]
+
+config/name="E5 universality world"
+config/description="SPEC-33 M4 simulated-physical fixture: crates with headings, a light that drains, one obstacle. Executes authorized moves, reports the post-tick state. Never gates."
+config/features=PackedStringArray("4.7")

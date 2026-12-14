@@ -1,0 +1,64 @@
+{
+  "_source": "SPEC-36 §3.1 (fleet_registry.py seeds) + §3.4 (HOST_CAPACITY) — the DECLARED source of truth for what each host runs; GET /nodes projects this file and never re-declares it (SPEC-35 §3.2). Mirrored from qa/fleet/fleet_registry.py 2026-12-15.",
+  "_honesty": "v1 static inventory: remote telemetry is owner-gated (SPEC-35 §5.2), so every non-local host ships UNREACHABLE. Everything under capacity/organs is a DECLARATION, never a measurement — consumers must render it as declared (grey when unreachable), never as live zeros.",
+  "local_host": "rog",
+  "hosts": [
+    {
+      "name": "rog",
+      "remote": false,
+      "capacity": {
+        "class": "cpu-only",
+        "note": "Z1 Extreme 8c/16t, CPU-only",
+        "fits": ["d1-2B", "green-chicken", "the watchdog", "sensors"]
+      },
+      "organs": [
+        {"name": "observe-rog", "kind": "sensor", "tier": "R0",
+         "serves": "fleet_snapshot: pure-read rows"},
+        {"name": "d1-rog", "kind": "decider", "tier": "R0",
+         "serves": "d1-2B on 127.0.0.1:8081/v1/systemone"},
+        {"name": "restart_d1_rog", "kind": "actuator", "tier": "R1"},
+        {"name": "restart_green_chicken_rog", "kind": "actuator", "tier": "R1"},
+        {"name": "cleanup_tmp_gym", "kind": "actuator", "tier": "R1"},
+        {"name": "telegram-owner", "kind": "escalation", "tier": "R0"}
+      ]
+    },
+    {
+      "name": "lappy",
+      "remote": true,
+      "unreachable_reason": "remote telemetry is owner-gated (SPEC-35 §5.2) — v1 ships local-only; v2 would SSH probe (sudo nvidia-smi per the GPU observation law)",
+      "capacity": {
+        "class": "gpu-6gb",
+        "note": "RTX 3060 Laptop 6GB + 40GB RAM",
+        "fits": ["llama-swap :8180 (qwen35-4b decider)", "minion-c",
+                 "GPU jobs via the gpu-manager queue law"]
+      },
+      "organs": [
+        {"name": "llama-lappy", "kind": "decider", "tier": "R0",
+         "serves": "qwen35-4b on llama-swap :8180 (think OFF per owner law)"},
+        {"name": "minion-c-lappy", "kind": "executor", "tier": "R2"}
+      ]
+    },
+    {
+      "name": "ryan",
+      "remote": true,
+      "unreachable_reason": "remote telemetry is owner-gated (SPEC-35 §5.2) — v1 ships local-only; v2 would SSH probe (sudo nvidia-smi per the GPU observation law)",
+      "capacity": {
+        "class": "idle",
+        "note": "16GB, 468GB NVMe — spare worker",
+        "fits": []
+      },
+      "organs": []
+    },
+    {
+      "name": "pi",
+      "remote": true,
+      "unreachable_reason": "remote telemetry is owner-gated (SPEC-35 §5.2) — v1 ships local-only; v2 would SSH probe (sudo nvidia-smi per the GPU observation law)",
+      "capacity": {
+        "class": "offline",
+        "note": "VISION-7 control node — deferred, not a SPEC-36 dependency",
+        "fits": []
+      },
+      "organs": []
+    }
+  ]
+}

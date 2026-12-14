@@ -1,0 +1,26 @@
+# numbat-os build artifacts + the vendored binary blobs
+# (the DLLs are a convenience copy of the owner-staged tdjson build —
+#  never committed: TELEGRAM.md §4 keeps binary blobs out of the tree;
+#  vendor/jsonc is reproducible from vendor/build_jsonc.sh — see
+#  vendor/README.md — so its binaries stay untracked too)
+vendor/tdjson/
+vendor/jsonc/src/
+vendor/jsonc/build/
+vendor/jsonc/include/
+vendor/jsonc/lib/
+selftest
+test_telegram
+test_telegramd
+test_tgdclient
+numbat
+numbat_stub
+numbat-telegramd
+telegramd_stub
+tdjson_smoke
+*.o
+*.obj
+*.exe
+tgtd-test-*/
+tgdc-test-*/
+tg-daemon-state/
+tdlib/

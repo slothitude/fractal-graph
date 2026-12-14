@@ -1,0 +1,69 @@
+{
+  "experiment": "JEV-OS Gym v0.2",
+  "tasks_per_episode": 100,
+  "episodes": 1,
+  "seed_start": 4400,
+  "warmup_episodes": 0,
+  "results": [
+    {
+      "controller": "jev_typed",
+      "seed": 4400,
+      "completed": 100,
+      "total": 100,
+      "makespan": 178,
+      "weighted_completion_cost": 31175,
+      "deadline_misses": 35,
+      "mean_turnaround": 61.55,
+      "p95_interactive_turnaround": 22,
+      "cpu_utilisation": 0.4775,
+      "disk_utilisation": 0.8118,
+      "network_utilisation": 0.5112,
+      "unfinished": [],
+      "simulation_seconds": 5.5678,
+      "deadlock_ticks": 0,
+      "decision_stats": {
+        "tasks_completed": 100,
+        "turnaround": {
+          "n": 100,
+          "mean": 61.55,
+          "p50": 53.0,
+          "p95": 152.0
+        },
+        "turnaround_interactive": {
+          "n": 20,
+          "mean": 15.25,
+          "p50": 15.0,
+          "p95": 22.0
+        },
+        "jain_fairness": 0.6663,
+        "decisions": 712,
+        "decisions_per_sec": 127.8782,
+        "escalated_decisions": null,
+        "escalation_rate": null,
+        "ece": null,
+        "cost": {
+          "d1_calls": 0,
+          "degrade_retries": null,
+          "wall_seconds": 5.5678,
+          "ensemble_consults": 0
+        }
+      },
+      "derived": true,
+      "derived_from_ledger": "C:/Users/aaron/AppData/Local/Temp/gym_typed/jev_typed_seed4400.jsonl",
+      "recompute_verified": true
+    }
+  ],
+  "aggregate": {
+    "jev_typed": {
+      "completed": 100.0,
+      "makespan": 178.0,
+      "weighted_completion_cost": 31175.0,
+      "deadline_misses": 35.0,
+      "mean_turnaround": 61.55,
+      "p95_interactive_turnaround": 22.0,
+      "cpu_utilisation": 0.4775
+    }
+  },
+  "derived": true,
+  "derived_note": "SPEC-32 M0 derived file: stored fields are the cited evidence file verbatim; decision_stats recomputed by metrics.recompute_from_ledger from the raw ledger after the stored p95/mean numbers verified to the decimal. The original file is untouched."
+}

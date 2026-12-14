@@ -1,0 +1,23 @@
+{
+  "dxt_version": "0.1",
+  "name": "gpt-bridge",
+  "display_name": "GPT Bridge",
+  "version": "1.2.0",
+  "publisher": {
+    "name": "aaron"
+  },
+  "description": "House consultants: ask_chatgpt / ask_claude / ask_deepseek through the logged-in Chrome sessions. v1.1: fresh-process asks (multi-call safe), submission verification, UTF-8 answers.",
+  "author": {
+    "name": "aaron"
+  },
+  "server": {
+    "type": "python",
+    "entry_point": "mcp_server.py",
+    "mcp_config": {
+      "command": "C:/Users/aaron/qa/gpt-bridge/.venv/Scripts/python.exe",
+      "args": [
+        "C:/Users/aaron/qa/gpt-bridge/mcp_server.py"
+      ]
+    }
+  }
+}

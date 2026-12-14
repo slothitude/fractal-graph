@@ -1,0 +1,184 @@
+{
+  "experiment": "JEV-OS Gym v0.2",
+  "spec": "SPEC-32 M1 shared-seed baselines (family [4400, 4401, 4402, 4403])",
+  "tasks_per_episode": 100,
+  "episodes": 1,
+  "seed_start": 4403,
+  "warmup_episodes": 3,
+  "shared_seed_family": [
+    4400,
+    4401,
+    4402,
+    4403
+  ],
+  "ledger_dir": "ledger_m1",
+  "results": [
+    {
+      "controller": "traditional",
+      "seed": 4403,
+      "completed": 100,
+      "total": 100,
+      "makespan": 173,
+      "weighted_completion_cost": 34122,
+      "deadline_misses": 41,
+      "mean_turnaround": 63.4,
+      "p95_interactive_turnaround": 87,
+      "cpu_utilisation": 0.4928,
+      "disk_utilisation": 0.8468,
+      "network_utilisation": 0.6301,
+      "unfinished": [],
+      "simulation_seconds": 0.3433,
+      "deadlock_ticks": 0,
+      "policy": "P1_traditional",
+      "workload_family": "standard-100",
+      "decision_stats": {
+        "tasks_completed": 100,
+        "turnaround": {
+          "n": 100,
+          "mean": 63.4,
+          "p50": 60.0,
+          "p95": 148.0
+        },
+        "turnaround_interactive": {
+          "n": 20,
+          "mean": 32.6,
+          "p50": 17.0,
+          "p95": 87.0
+        },
+        "jain_fairness": 0.7024,
+        "decisions": 692,
+        "decisions_per_sec": 2015.7297,
+        "escalated_decisions": 0,
+        "escalation_rate": 0.0,
+        "ece": null,
+        "cost": {
+          "d1_calls": 0,
+          "degrade_retries": null,
+          "wall_seconds": 0.3433,
+          "ensemble_consults": 0
+        }
+      }
+    },
+    {
+      "controller": "jev_cold",
+      "seed": 4403,
+      "completed": 100,
+      "total": 100,
+      "makespan": 178,
+      "weighted_completion_cost": 34183,
+      "deadline_misses": 32,
+      "mean_turnaround": 64.49,
+      "p95_interactive_turnaround": 31,
+      "cpu_utilisation": 0.4789,
+      "disk_utilisation": 0.823,
+      "network_utilisation": 0.6124,
+      "unfinished": [],
+      "simulation_seconds": 0.4699,
+      "deadlock_ticks": 0,
+      "policy": "jev_cold",
+      "workload_family": "standard-100",
+      "decision_stats": {
+        "tasks_completed": 100,
+        "turnaround": {
+          "n": 100,
+          "mean": 64.49,
+          "p50": 55.0,
+          "p95": 153.0
+        },
+        "turnaround_interactive": {
+          "n": 20,
+          "mean": 18.5,
+          "p50": 18.0,
+          "p95": 31.0
+        },
+        "jain_fairness": 0.6904,
+        "decisions": 712,
+        "decisions_per_sec": 1515.216,
+        "escalated_decisions": 0,
+        "escalation_rate": 0.0,
+        "ece": null,
+        "cost": {
+          "d1_calls": 0,
+          "degrade_retries": null,
+          "wall_seconds": 0.4699,
+          "ensemble_consults": 0
+        }
+      }
+    },
+    {
+      "controller": "jev_warm",
+      "seed": 4403,
+      "completed": 100,
+      "total": 100,
+      "makespan": 178,
+      "weighted_completion_cost": 34632,
+      "deadline_misses": 33,
+      "mean_turnaround": 64.82,
+      "p95_interactive_turnaround": 37,
+      "cpu_utilisation": 0.4789,
+      "disk_utilisation": 0.823,
+      "network_utilisation": 0.6124,
+      "unfinished": [],
+      "simulation_seconds": 1.1263,
+      "deadlock_ticks": 0,
+      "policy": "jev_warm",
+      "workload_family": "standard-100",
+      "decision_stats": {
+        "tasks_completed": 100,
+        "turnaround": {
+          "n": 100,
+          "mean": 64.82,
+          "p50": 57.0,
+          "p95": 153.0
+        },
+        "turnaround_interactive": {
+          "n": 20,
+          "mean": 22.3,
+          "p50": 21.0,
+          "p95": 37.0
+        },
+        "jain_fairness": 0.6953,
+        "decisions": 712,
+        "decisions_per_sec": 632.1584,
+        "escalated_decisions": 0,
+        "escalation_rate": 0.0,
+        "ece": null,
+        "cost": {
+          "d1_calls": 0,
+          "degrade_retries": null,
+          "wall_seconds": 1.1263,
+          "ensemble_consults": 0
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "traditional": {
+      "completed": 100.0,
+      "makespan": 173.0,
+      "weighted_completion_cost": 34122.0,
+      "deadline_misses": 41.0,
+      "mean_turnaround": 63.4,
+      "p95_interactive_turnaround": 87.0,
+      "cpu_utilisation": 0.4928
+    },
+    "jev_cold": {
+      "completed": 100.0,
+      "makespan": 178.0,
+      "weighted_completion_cost": 34183.0,
+      "deadline_misses": 32.0,
+      "mean_turnaround": 64.49,
+      "p95_interactive_turnaround": 31.0,
+      "cpu_utilisation": 0.4789
+    },
+    "jev_warm": {
+      "completed": 100.0,
+      "makespan": 178.0,
+      "weighted_completion_cost": 34632.0,
+      "deadline_misses": 33.0,
+      "mean_turnaround": 64.82,
+      "p95_interactive_turnaround": 37.0,
+      "cpu_utilisation": 0.4789
+    }
+  }
+}

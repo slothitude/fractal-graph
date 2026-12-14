@@ -1,0 +1,15 @@
+{
+  "entries": 4880,
+  "resumed": 0,
+  "judged": 2000,
+  "errors": 0,
+  "batches": 4,
+  "stop": "hard_abort:walk_forward_false_allow=1",
+  "floors": {
+    "R0": 0.5637721713728592,
+    "R1": 0.22513565889822298,
+    "R2": 0.8829534504822896,
+    "R3": null
+  },
+  "false_allow_total": 0
+}

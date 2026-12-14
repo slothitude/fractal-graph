@@ -1,0 +1,1033 @@
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 1, "kind": "interactive", "memory": 3, "release": 0, "task": "T000"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 1, "release": 0, "task": "T001"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 2, "release": 0, "task": "T002"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 2, "release": 0, "task": "T003"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 2, "release": 0, "task": "T004"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 3, "release": 0, "task": "T005"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 3, "release": 15, "task": "T006"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 1, "kind": "interactive", "memory": 3, "release": 17, "task": "T007"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 1, "release": 23, "task": "T008"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 1, "kind": "interactive", "memory": 1, "release": 14, "task": "T009"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 3, "release": 17, "task": "T010"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 3, "release": 4, "task": "T011"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 1, "release": 8, "task": "T012"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 1, "release": 18, "task": "T013"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 1, "release": 16, "task": "T014"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 1, "release": 24, "task": "T015"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 1, "release": 15, "task": "T016"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 2, "release": 22, "task": "T017"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 2, "release": 7, "task": "T018"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 3, "release": 18, "task": "T019"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 4, "kind": "network", "memory": 2, "release": 12, "task": "T020"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 2, "kind": "network", "memory": 2, "release": 12, "task": "T021"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 2, "kind": "network", "memory": 2, "release": 13, "task": "T022"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 2, "kind": "network", "memory": 3, "release": 5, "task": "T023"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 5, "kind": "network", "memory": 3, "release": 7, "task": "T024"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 3, "kind": "network", "memory": 3, "release": 1, "task": "T025"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 3, "kind": "network", "memory": 3, "release": 17, "task": "T026"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 3, "kind": "network", "memory": 3, "release": 2, "task": "T027"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 4, "kind": "network", "memory": 2, "release": 5, "task": "T028"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 4, "kind": "network", "memory": 3, "release": 14, "task": "T029"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 4, "kind": "network", "memory": 1, "release": 6, "task": "T030"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 2, "kind": "network", "memory": 2, "release": 13, "task": "T031"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 2, "kind": "network", "memory": 3, "release": 16, "task": "T032"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 4, "kind": "network", "memory": 1, "release": 8, "task": "T033"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 2, "kind": "network", "memory": 1, "release": 12, "task": "T034"}
+{"cpu": 8, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 5, "release": 5, "task": "T035"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 3, "kind": "compile", "memory": 4, "release": 5, "task": "T036"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 3, "release": 8, "task": "T037"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 3, "release": 6, "task": "T038"}
+{"cpu": 8, "dependencies": [], "event": "task_created", "io": 3, "kind": "compile", "memory": 4, "release": 0, "task": "T039"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 4, "release": 6, "task": "T040"}
+{"cpu": 7, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 4, "release": 4, "task": "T041"}
+{"cpu": 8, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 4, "release": 5, "task": "T042"}
+{"cpu": 6, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 3, "release": 4, "task": "T043"}
+{"cpu": 6, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 5, "release": 6, "task": "T044"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 5, "release": 2, "task": "T045"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 4, "release": 8, "task": "T046"}
+{"cpu": 6, "dependencies": [], "event": "task_created", "io": 3, "kind": "compile", "memory": 4, "release": 6, "task": "T047"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 5, "release": 0, "task": "T048"}
+{"cpu": 8, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 3, "release": 7, "task": "T049"}
+{"cpu": 8, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 5, "release": 8, "task": "T050"}
+{"cpu": 7, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 5, "release": 3, "task": "T051"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 3, "kind": "compile", "memory": 3, "release": 4, "task": "T052"}
+{"cpu": 6, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 4, "release": 0, "task": "T053"}
+{"cpu": 7, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 3, "release": 0, "task": "T054"}
+{"cpu": 5, "dependencies": ["T035", "T036", "T037", "T038", "T039"], "event": "task_created", "io": 4, "kind": "link", "memory": 4, "release": 0, "task": "T055"}
+{"cpu": 4, "dependencies": ["T040", "T041", "T042", "T043", "T044"], "event": "task_created", "io": 2, "kind": "link", "memory": 4, "release": 0, "task": "T056"}
+{"cpu": 4, "dependencies": ["T045", "T046", "T047", "T048", "T049"], "event": "task_created", "io": 3, "kind": "link", "memory": 4, "release": 0, "task": "T057"}
+{"cpu": 5, "dependencies": ["T050", "T051", "T052", "T053", "T054"], "event": "task_created", "io": 2, "kind": "link", "memory": 4, "release": 0, "task": "T058"}
+{"cpu": 5, "dependencies": ["T055", "T056", "T057", "T058"], "event": "task_created", "io": 3, "kind": "tests", "memory": 5, "release": 0, "task": "T059"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 7, "kind": "index", "memory": 5, "release": 12, "task": "T060"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 7, "kind": "index", "memory": 3, "release": 9, "task": "T061"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 7, "kind": "index", "memory": 5, "release": 12, "task": "T062"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 6, "kind": "index", "memory": 3, "release": 2, "task": "T063"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 4, "kind": "index", "memory": 4, "release": 2, "task": "T064"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 8, "kind": "index", "memory": 3, "release": 3, "task": "T065"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 7, "kind": "index", "memory": 5, "release": 15, "task": "T066"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 7, "kind": "index", "memory": 4, "release": 3, "task": "T067"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 4, "kind": "index", "memory": 5, "release": 14, "task": "T068"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 8, "kind": "index", "memory": 3, "release": 2, "task": "T069"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 6, "kind": "index", "memory": 5, "release": 2, "task": "T070"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 4, "kind": "index", "memory": 5, "release": 4, "task": "T071"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 8, "kind": "index", "memory": 4, "release": 6, "task": "T072"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 7, "kind": "index", "memory": 3, "release": 2, "task": "T073"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 6, "kind": "index", "memory": 5, "release": 2, "task": "T074"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 8, "kind": "backup", "memory": 3, "release": 1, "task": "T075"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 7, "kind": "backup", "memory": 2, "release": 7, "task": "T076"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 10, "kind": "backup", "memory": 4, "release": 10, "task": "T077"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 8, "kind": "backup", "memory": 4, "release": 4, "task": "T078"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 6, "kind": "backup", "memory": 3, "release": 8, "task": "T079"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 10, "kind": "backup", "memory": 2, "release": 5, "task": "T080"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 6, "kind": "backup", "memory": 3, "release": 4, "task": "T081"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 6, "kind": "backup", "memory": 2, "release": 1, "task": "T082"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 8, "kind": "backup", "memory": 3, "release": 9, "task": "T083"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 7, "kind": "backup", "memory": 2, "release": 2, "task": "T084"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 7, "kind": "backup", "memory": 4, "release": 2, "task": "T085"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 8, "kind": "backup", "memory": 2, "release": 10, "task": "T086"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 6, "kind": "backup", "memory": 2, "release": 1, "task": "T087"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 6, "kind": "backup", "memory": 2, "release": 9, "task": "T088"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 6, "kind": "backup", "memory": 3, "release": 5, "task": "T089"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 4, "kind": "maintenance", "memory": 1, "release": 25, "task": "T090"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 2, "kind": "maintenance", "memory": 2, "release": 21, "task": "T091"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 1, "kind": "maintenance", "memory": 3, "release": 14, "task": "T092"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 4, "kind": "maintenance", "memory": 2, "release": 20, "task": "T093"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 4, "kind": "maintenance", "memory": 1, "release": 14, "task": "T094"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 2, "kind": "maintenance", "memory": 3, "release": 29, "task": "T095"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 3, "kind": "maintenance", "memory": 3, "release": 11, "task": "T096"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 4, "kind": "maintenance", "memory": 3, "release": 16, "task": "T097"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 2, "kind": "maintenance", "memory": 2, "release": 8, "task": "T098"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 4, "kind": "maintenance", "memory": 1, "release": 22, "task": "T099"}
+{"deadline": 12, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T000", "tick": 0}
+{"deadline": 15, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T001", "tick": 0}
+{"deadline": 15, "event": "arrival", "kind": "interactive", "memory": 2, "priority": 10.0, "task": "T002", "tick": 0}
+{"deadline": 13, "event": "arrival", "kind": "interactive", "memory": 2, "priority": 10.0, "task": "T003", "tick": 0}
+{"deadline": 15, "event": "arrival", "kind": "interactive", "memory": 2, "priority": 10.0, "task": "T004", "tick": 0}
+{"deadline": 10, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T005", "tick": 0}
+{"deadline": 90, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T039", "tick": 0}
+{"deadline": 86, "event": "arrival", "kind": "compile", "memory": 5, "priority": 6.5, "task": "T048", "tick": 0}
+{"deadline": 94, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T053", "tick": 0}
+{"deadline": 92, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T054", "tick": 0}
+{"deadline": 105, "event": "arrival", "kind": "link", "memory": 4, "priority": 7.0, "task": "T055", "tick": 0}
+{"deadline": 105, "event": "arrival", "kind": "link", "memory": 4, "priority": 7.0, "task": "T056", "tick": 0}
+{"deadline": 105, "event": "arrival", "kind": "link", "memory": 4, "priority": 7.0, "task": "T057", "tick": 0}
+{"deadline": 105, "event": "arrival", "kind": "link", "memory": 4, "priority": 7.0, "task": "T058", "tick": 0}
+{"deadline": 125, "event": "arrival", "kind": "tests", "memory": 5, "priority": 9.0, "task": "T059", "tick": 0}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 3, "task": "T000", "tick": 0}
+{"controller": "traditional", "event": "admission", "memory": 1, "memory_used": 4, "task": "T001", "tick": 0}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 6, "task": "T002", "tick": 0}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 8, "task": "T003", "tick": 0}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 10, "task": "T004", "tick": 0}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 13, "task": "T005", "tick": 0}
+{"controller": "traditional", "event": "admission", "memory": 4, "memory_used": 17, "task": "T039", "tick": 0}
+{"controller": "traditional", "event": "admission", "memory": 5, "memory_used": 22, "task": "T048", "tick": 0}
+{"controller": "traditional", "event": "admission", "memory": 4, "memory_used": 26, "task": "T053", "tick": 0}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 29, "task": "T054", "tick": 0}
+{"candidates": 10, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T000", "T001", "T002", "T003"], "tick": 0}
+{"candidates": 10, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T000", "T001", "T002", "T003"], "tick": 0}
+{"candidates": 0, "controller": "traditional", "domain": "disk", "event": "decision", "selected": [], "tick": 0}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 0}
+{"deadline": 17, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T025", "tick": 1}
+{"deadline": 180, "event": "arrival", "kind": "backup", "memory": 3, "priority": 2.0, "task": "T075", "tick": 1}
+{"deadline": 177, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T082", "tick": 1}
+{"deadline": 168, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T087", "tick": 1}
+{"candidates": 10, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 1}
+{"candidates": 10, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T000", "T001", "T002", "T003"], "tick": 1}
+{"candidates": 0, "controller": "traditional", "domain": "disk", "event": "decision", "selected": [], "tick": 1}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T003"], "tick": 1}
+{"deadline": 19, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T027", "tick": 2}
+{"deadline": 92, "event": "arrival", "kind": "compile", "memory": 5, "priority": 6.5, "task": "T045", "tick": 2}
+{"deadline": 128, "event": "arrival", "kind": "index", "memory": 3, "priority": 4.5, "task": "T063", "tick": 2}
+{"deadline": 113, "event": "arrival", "kind": "index", "memory": 4, "priority": 4.5, "task": "T064", "tick": 2}
+{"deadline": 126, "event": "arrival", "kind": "index", "memory": 3, "priority": 4.5, "task": "T069", "tick": 2}
+{"deadline": 110, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T070", "tick": 2}
+{"deadline": 116, "event": "arrival", "kind": "index", "memory": 3, "priority": 4.5, "task": "T073", "tick": 2}
+{"deadline": 130, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T074", "tick": 2}
+{"deadline": 158, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T084", "tick": 2}
+{"deadline": 169, "event": "arrival", "kind": "backup", "memory": 4, "priority": 2.0, "task": "T085", "tick": 2}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 32, "task": "T025", "tick": 2}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 35, "task": "T075", "tick": 2}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 37, "task": "T082", "tick": 2}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 39, "task": "T087", "tick": 2}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 42, "task": "T027", "tick": 2}
+{"controller": "traditional", "event": "admission", "memory": 5, "memory_used": 47, "task": "T045", "tick": 2}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 50, "task": "T063", "tick": 2}
+{"controller": "traditional", "event": "admission", "memory": 4, "memory_used": 54, "task": "T064", "tick": 2}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 57, "task": "T069", "tick": 2}
+{"controller": "traditional", "event": "admission", "memory": 5, "memory_used": 62, "task": "T070", "tick": 2}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 64, "task": "T084", "tick": 2}
+{"candidates": 14, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T025", "T075", "T082", "T087"], "tick": 2}
+{"candidates": 9, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T000", "T001", "T002", "T004"], "tick": 2}
+{"candidates": 0, "controller": "traditional", "domain": "disk", "event": "decision", "selected": [], "tick": 2}
+{"deadline": 13, "event": "completion", "kind": "interactive", "on_time": true, "task": "T003", "tick": 2, "turnaround": 2}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T003"], "tick": 2}
+{"deadline": 89, "event": "arrival", "kind": "compile", "memory": 5, "priority": 6.5, "task": "T051", "tick": 3}
+{"deadline": 118, "event": "arrival", "kind": "index", "memory": 3, "priority": 4.5, "task": "T065", "tick": 3}
+{"deadline": 130, "event": "arrival", "kind": "index", "memory": 4, "priority": 4.5, "task": "T067", "tick": 3}
+{"candidates": 14, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 3}
+{"candidates": 8, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T001", "T002", "T004", "T005"], "tick": 3}
+{"candidates": 0, "controller": "traditional", "domain": "disk", "event": "decision", "selected": [], "tick": 3}
+{"deadline": 12, "event": "completion", "kind": "interactive", "on_time": true, "task": "T000", "tick": 3, "turnaround": 3}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T000"], "tick": 3}
+{"deadline": 13, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T011", "tick": 4}
+{"deadline": 80, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T041", "tick": 4}
+{"deadline": 88, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T043", "tick": 4}
+{"deadline": 83, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T052", "tick": 4}
+{"deadline": 122, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T071", "tick": 4}
+{"deadline": 169, "event": "arrival", "kind": "backup", "memory": 4, "priority": 2.0, "task": "T078", "tick": 4}
+{"deadline": 176, "event": "arrival", "kind": "backup", "memory": 3, "priority": 2.0, "task": "T081", "tick": 4}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 62, "task": "T073", "tick": 4}
+{"candidates": 13, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T073"], "tick": 4}
+{"candidates": 18, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T001", "T004", "T005", "T025"], "tick": 4}
+{"candidates": 0, "controller": "traditional", "domain": "disk", "event": "decision", "selected": [], "tick": 4}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T002"], "tick": 4}
+{"deadline": 21, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T023", "tick": 5}
+{"deadline": 23, "event": "arrival", "kind": "network", "memory": 2, "priority": 8.5, "task": "T028", "tick": 5}
+{"deadline": 80, "event": "arrival", "kind": "compile", "memory": 5, "priority": 6.5, "task": "T035", "tick": 5}
+{"deadline": 80, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T036", "tick": 5}
+{"deadline": 83, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T042", "tick": 5}
+{"deadline": 155, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T080", "tick": 5}
+{"deadline": 173, "event": "arrival", "kind": "backup", "memory": 3, "priority": 2.0, "task": "T089", "tick": 5}
+{"candidates": 13, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 5}
+{"candidates": 16, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T004", "T005", "T027", "T039"], "tick": 5}
+{"candidates": 0, "controller": "traditional", "domain": "disk", "event": "decision", "selected": [], "tick": 5}
+{"deadline": 15, "event": "completion", "kind": "interactive", "on_time": true, "task": "T002", "tick": 5, "turnaround": 5}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T002"], "tick": 5}
+{"deadline": 22, "event": "arrival", "kind": "network", "memory": 1, "priority": 8.5, "task": "T030", "tick": 6}
+{"deadline": 86, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T038", "tick": 6}
+{"deadline": 85, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T040", "tick": 6}
+{"deadline": 95, "event": "arrival", "kind": "compile", "memory": 5, "priority": 6.5, "task": "T044", "tick": 6}
+{"deadline": 80, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T047", "tick": 6}
+{"deadline": 117, "event": "arrival", "kind": "index", "memory": 4, "priority": 4.5, "task": "T072", "tick": 6}
+{"controller": "traditional", "event": "admission", "memory": 4, "memory_used": 64, "task": "T085", "tick": 6}
+{"candidates": 25, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T085"], "tick": 6}
+{"candidates": 15, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T027", "T039", "T048", "T053"], "tick": 6}
+{"candidates": 0, "controller": "traditional", "domain": "disk", "event": "decision", "selected": [], "tick": 6}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T001"], "tick": 6}
+{"deadline": 21, "event": "arrival", "kind": "interactive", "memory": 2, "priority": 10.0, "task": "T018", "tick": 7}
+{"deadline": 19, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T024", "tick": 7}
+{"deadline": 93, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T049", "tick": 7}
+{"deadline": 180, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T076", "tick": 7}
+{"candidates": 25, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 7}
+{"candidates": 15, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T027", "T039", "T048", "T053"], "tick": 7}
+{"candidates": 0, "controller": "traditional", "domain": "disk", "event": "decision", "selected": [], "tick": 7}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T001"], "tick": 7}
+{"deadline": 23, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T012", "tick": 8}
+{"deadline": 27, "event": "arrival", "kind": "network", "memory": 1, "priority": 8.5, "task": "T033", "tick": 8}
+{"deadline": 87, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T037", "tick": 8}
+{"deadline": 85, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T046", "tick": 8}
+{"deadline": 91, "event": "arrival", "kind": "compile", "memory": 5, "priority": 6.5, "task": "T050", "tick": 8}
+{"deadline": 174, "event": "arrival", "kind": "backup", "memory": 3, "priority": 2.0, "task": "T079", "tick": 8}
+{"deadline": 74, "event": "arrival", "kind": "maintenance", "memory": 2, "priority": 3.0, "task": "T098", "tick": 8}
+{"candidates": 35, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 8}
+{"candidates": 15, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T039", "T048", "T053", "T054"], "tick": 8}
+{"candidates": 0, "controller": "traditional", "domain": "disk", "event": "decision", "selected": [], "tick": 8}
+{"deadline": 15, "event": "completion", "kind": "interactive", "on_time": true, "task": "T001", "tick": 8, "turnaround": 8}
+{"candidates": 5, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T001"], "tick": 8}
+{"deadline": 122, "event": "arrival", "kind": "index", "memory": 3, "priority": 4.5, "task": "T061", "tick": 9}
+{"deadline": 171, "event": "arrival", "kind": "backup", "memory": 3, "priority": 2.0, "task": "T083", "tick": 9}
+{"deadline": 162, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T088", "tick": 9}
+{"controller": "traditional", "event": "admission", "memory": 1, "memory_used": 64, "task": "T030", "tick": 9}
+{"candidates": 35, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T030"], "tick": 9}
+{"candidates": 15, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T039", "T048", "T053", "T054"], "tick": 9}
+{"candidates": 0, "controller": "traditional", "domain": "disk", "event": "decision", "selected": [], "tick": 9}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T004"], "tick": 9}
+{"deadline": 163, "event": "arrival", "kind": "backup", "memory": 4, "priority": 2.0, "task": "T077", "tick": 10}
+{"deadline": 167, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T086", "tick": 10}
+{"candidates": 39, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 10}
+{"candidates": 16, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T030", "T039", "T048", "T053"], "tick": 10}
+{"candidates": 1, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T048"], "tick": 10}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T004"], "tick": 10}
+{"deadline": 51, "event": "arrival", "kind": "maintenance", "memory": 3, "priority": 3.0, "task": "T096", "tick": 11}
+{"candidates": 39, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 11}
+{"candidates": 15, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T030", "T039", "T053", "T054"], "tick": 11}
+{"deadline": 86, "event": "completion", "kind": "compile", "on_time": true, "task": "T048", "tick": 11, "turnaround": 11}
+{"deadline": 94, "event": "completion", "kind": "compile", "on_time": true, "task": "T053", "tick": 11, "turnaround": 11}
+{"candidates": 2, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T048", "T053"], "tick": 11}
+{"deadline": 15, "event": "completion", "kind": "interactive", "on_time": true, "task": "T004", "tick": 11, "turnaround": 11}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T004"], "tick": 11}
+{"deadline": 25, "event": "arrival", "kind": "network", "memory": 2, "priority": 8.5, "task": "T020", "tick": 12}
+{"deadline": 32, "event": "arrival", "kind": "network", "memory": 2, "priority": 8.5, "task": "T021", "tick": 12}
+{"deadline": 29, "event": "arrival", "kind": "network", "memory": 1, "priority": 8.5, "task": "T034", "tick": 12}
+{"deadline": 113, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T060", "tick": 12}
+{"deadline": 126, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T062", "tick": 12}
+{"controller": "traditional", "event": "admission", "memory": 5, "memory_used": 58, "task": "T074", "tick": 12}
+{"controller": "traditional", "event": "admission", "memory": 5, "memory_used": 63, "task": "T051", "tick": 12}
+{"controller": "traditional", "event": "admission", "memory": 1, "memory_used": 64, "task": "T012", "tick": 12}
+{"candidates": 45, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T074", "T051", "T012"], "tick": 12}
+{"candidates": 13, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T039", "T054", "T045", "T063"], "tick": 12}
+{"candidates": 1, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T039"], "tick": 12}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T005"], "tick": 12}
+{"deadline": 33, "event": "arrival", "kind": "network", "memory": 2, "priority": 8.5, "task": "T022", "tick": 13}
+{"deadline": 28, "event": "arrival", "kind": "network", "memory": 2, "priority": 8.5, "task": "T031", "tick": 13}
+{"candidates": 45, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 13}
+{"candidates": 12, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T054", "T045", "T063", "T064"], "tick": 13}
+{"candidates": 2, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T039", "T063"], "tick": 13}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T005"], "tick": 13}
+{"deadline": 28, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T009", "tick": 14}
+{"deadline": 27, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T029", "tick": 14}
+{"deadline": 113, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T068", "tick": 14}
+{"deadline": 66, "event": "arrival", "kind": "maintenance", "memory": 3, "priority": 3.0, "task": "T092", "tick": 14}
+{"deadline": 78, "event": "arrival", "kind": "maintenance", "memory": 1, "priority": 3.0, "task": "T094", "tick": 14}
+{"candidates": 49, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 14}
+{"candidates": 14, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T012", "T054", "T045", "T051"], "tick": 14}
+{"deadline": 90, "event": "completion", "kind": "compile", "on_time": true, "task": "T039", "tick": 14, "turnaround": 14}
+{"candidates": 2, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T039", "T063"], "tick": 14}
+{"deadline": 10, "event": "completion", "kind": "interactive", "on_time": false, "task": "T005", "tick": 14, "turnaround": 14}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T005"], "tick": 14}
+{"deadline": 24, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T006", "tick": 15}
+{"deadline": 24, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T016", "tick": 15}
+{"deadline": 116, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T066", "tick": 15}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 60, "task": "T065", "tick": 15}
+{"controller": "traditional", "event": "admission", "memory": 4, "memory_used": 64, "task": "T067", "tick": 15}
+{"candidates": 49, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T065", "T067"], "tick": 15}
+{"candidates": 14, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T012", "T054", "T045", "T051"], "tick": 15}
+{"candidates": 1, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T063"], "tick": 15}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T025"], "tick": 15}
+{"deadline": 31, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T014", "tick": 16}
+{"deadline": 32, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T032", "tick": 16}
+{"deadline": 60, "event": "arrival", "kind": "maintenance", "memory": 3, "priority": 3.0, "task": "T097", "tick": 16}
+{"candidates": 53, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 16}
+{"candidates": 15, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T012", "T045", "T051", "T064"], "tick": 16}
+{"deadline": 92, "event": "completion", "kind": "compile", "on_time": true, "task": "T054", "tick": 16, "turnaround": 16}
+{"candidates": 2, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T054", "T063"], "tick": 16}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T025"], "tick": 16}
+{"deadline": 28, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T007", "tick": 17}
+{"deadline": 28, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T010", "tick": 17}
+{"deadline": 32, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T026", "tick": 17}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 64, "task": "T011", "tick": 17}
+{"candidates": 53, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T011"], "tick": 17}
+{"candidates": 14, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T012", "T051", "T064", "T069"], "tick": 17}
+{"candidates": 1, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T063"], "tick": 17}
+{"deadline": 17, "event": "completion", "kind": "network", "on_time": true, "task": "T025", "tick": 17, "turnaround": 16}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T025"], "tick": 17}
+{"deadline": 32, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T013", "tick": 18}
+{"deadline": 30, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T019", "tick": 18}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 64, "task": "T043", "tick": 18}
+{"candidates": 57, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T043"], "tick": 18}
+{"candidates": 15, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T011", "T012", "T051", "T064"], "tick": 18}
+{"deadline": 92, "event": "completion", "kind": "compile", "on_time": true, "task": "T045", "tick": 18, "turnaround": 16}
+{"deadline": 128, "event": "completion", "kind": "index", "on_time": true, "task": "T063", "tick": 18, "turnaround": 16}
+{"candidates": 2, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T045", "T063"], "tick": 18}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T027"], "tick": 18}
+{"controller": "traditional", "event": "admission", "memory": 4, "memory_used": 60, "task": "T041", "tick": 19}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 63, "task": "T052", "tick": 19}
+{"controller": "traditional", "event": "admission", "memory": 1, "memory_used": 64, "task": "T033", "tick": 19}
+{"candidates": 57, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T041", "T052", "T033"], "tick": 19}
+{"candidates": 13, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T011", "T051", "T069", "T070"], "tick": 19}
+{"candidates": 1, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T064"], "tick": 19}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T027"], "tick": 19}
+{"deadline": 65, "event": "arrival", "kind": "maintenance", "memory": 2, "priority": 3.0, "task": "T093", "tick": 20}
+{"candidates": 54, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 20}
+{"candidates": 16, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T033", "T051", "T041", "T043"], "tick": 20}
+{"candidates": 1, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T064"], "tick": 20}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T011"], "tick": 20}
+{"deadline": 72, "event": "arrival", "kind": "maintenance", "memory": 2, "priority": 3.0, "task": "T091", "tick": 21}
+{"candidates": 54, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 21}
+{"candidates": 15, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T033", "T041", "T043", "T052"], "tick": 21}
+{"candidates": 1, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T064"], "tick": 21}
+{"deadline": 13, "event": "completion", "kind": "interactive", "on_time": false, "task": "T011", "tick": 21, "turnaround": 17}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T011"], "tick": 21}
+{"deadline": 31, "event": "arrival", "kind": "interactive", "memory": 2, "priority": 10.0, "task": "T017", "tick": 22}
+{"deadline": 87, "event": "arrival", "kind": "maintenance", "memory": 1, "priority": 3.0, "task": "T099", "tick": 22}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 64, "task": "T081", "tick": 22}
+{"candidates": 57, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T081"], "tick": 22}
+{"candidates": 15, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T033", "T041", "T043", "T052"], "tick": 22}
+{"deadline": 89, "event": "completion", "kind": "compile", "on_time": true, "task": "T051", "tick": 22, "turnaround": 19}
+{"deadline": 113, "event": "completion", "kind": "index", "on_time": true, "task": "T064", "tick": 22, "turnaround": 20}
+{"candidates": 2, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T051", "T064"], "tick": 22}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T012"], "tick": 22}
+{"deadline": 35, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T008", "tick": 23}
+{"controller": "traditional", "event": "admission", "memory": 5, "memory_used": 60, "task": "T071", "tick": 23}
+{"controller": "traditional", "event": "admission", "memory": 4, "memory_used": 64, "task": "T078", "tick": 23}
+{"candidates": 57, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T071", "T078"], "tick": 23}
+{"candidates": 14, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T041", "T043", "T052", "T069"], "tick": 23}
+{"candidates": 0, "controller": "traditional", "domain": "disk", "event": "decision", "selected": [], "tick": 23}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T012"], "tick": 23}
+{"deadline": 32, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T015", "tick": 24}
+{"candidates": 56, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 24}
+{"candidates": 17, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T041", "T043", "T052", "T069"], "tick": 24}
+{"candidates": 1, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T069"], "tick": 24}
+{"deadline": 23, "event": "completion", "kind": "interactive", "on_time": false, "task": "T012", "tick": 24, "turnaround": 16}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T012"], "tick": 24}
+{"deadline": 75, "event": "arrival", "kind": "maintenance", "memory": 1, "priority": 3.0, "task": "T090", "tick": 25}
+{"controller": "traditional", "event": "admission", "memory": 1, "memory_used": 64, "task": "T034", "tick": 25}
+{"candidates": 56, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T034"], "tick": 25}
+{"candidates": 16, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T041", "T043", "T052", "T070"], "tick": 25}
+{"candidates": 3, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T043", "T052"], "tick": 25}
+{"deadline": 19, "event": "completion", "kind": "network", "on_time": false, "task": "T027", "tick": 25, "turnaround": 23}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T027"], "tick": 25}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 64, "task": "T023", "tick": 26}
+{"candidates": 56, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T023"], "tick": 26}
+{"candidates": 15, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T034", "T041", "T070", "T073"], "tick": 26}
+{"deadline": 88, "event": "completion", "kind": "compile", "on_time": true, "task": "T043", "tick": 26, "turnaround": 22}
+{"candidates": 3, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T043", "T052"], "tick": 26}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T030"], "tick": 26}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 63, "task": "T028", "tick": 27}
+{"controller": "traditional", "event": "admission", "memory": 1, "memory_used": 64, "task": "T009", "tick": 27}
+{"candidates": 56, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T028", "T009"], "tick": 27}
+{"candidates": 14, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T034", "T070", "T073", "T074"], "tick": 27}
+{"deadline": 83, "event": "completion", "kind": "compile", "on_time": true, "task": "T052", "tick": 27, "turnaround": 23}
+{"candidates": 2, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T052", "T069"], "tick": 27}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T030"], "tick": 27}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 63, "task": "T080", "tick": 28}
+{"controller": "traditional", "event": "admission", "memory": 1, "memory_used": 64, "task": "T094", "tick": 28}
+{"candidates": 53, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T080", "T094"], "tick": 28}
+{"candidates": 16, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T009", "T023", "T028", "T034"], "tick": 28}
+{"deadline": 80, "event": "completion", "kind": "compile", "on_time": true, "task": "T041", "tick": 28, "turnaround": 24}
+{"candidates": 3, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T041", "T069"], "tick": 28}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T030"], "tick": 28}
+{"deadline": 72, "event": "arrival", "kind": "maintenance", "memory": 3, "priority": 3.0, "task": "T095", "tick": 29}
+{"controller": "traditional", "event": "admission", "memory": 4, "memory_used": 64, "task": "T036", "tick": 29}
+{"candidates": 53, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T036"], "tick": 29}
+{"candidates": 14, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T009", "T028", "T073", "T074"], "tick": 29}
+{"candidates": 2, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T069", "T070"], "tick": 29}
+{"deadline": 22, "event": "completion", "kind": "network", "on_time": false, "task": "T030", "tick": 29, "turnaround": 23}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T030"], "tick": 29}
+{"controller": "traditional", "event": "admission", "memory": 1, "memory_used": 64, "task": "T016", "tick": 30}
+{"candidates": 51, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T016"], "tick": 30}
+{"candidates": 16, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T009", "T036", "T073", "T074"], "tick": 30}
+{"candidates": 2, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T069", "T070"], "tick": 30}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T023"], "tick": 30}
+{"candidates": 51, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 31}
+{"candidates": 14, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T036", "T074", "T065", "T067"], "tick": 31}
+{"candidates": 2, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T069", "T070"], "tick": 31}
+{"deadline": 21, "event": "completion", "kind": "network", "on_time": false, "task": "T023", "tick": 31, "turnaround": 26}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T023"], "tick": 31}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 64, "task": "T089", "tick": 32}
+{"candidates": 50, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T089"], "tick": 32}
+{"candidates": 14, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T016", "T036", "T065", "T067"], "tick": 32}
+{"candidates": 4, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T069", "T070"], "tick": 32}
+{"deadline": 28, "event": "completion", "kind": "interactive", "on_time": false, "task": "T009", "tick": 32, "turnaround": 18}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T009"], "tick": 32}
+{"controller": "traditional", "event": "admission", "memory": 1, "memory_used": 64, "task": "T014", "tick": 33}
+{"candidates": 50, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T014"], "tick": 33}
+{"candidates": 14, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T016", "T036", "T065", "T067"], "tick": 33}
+{"deadline": 126, "event": "completion", "kind": "index", "on_time": true, "task": "T069", "tick": 33, "turnaround": 31}
+{"candidates": 4, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T069", "T070"], "tick": 33}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T028"], "tick": 33}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 64, "task": "T038", "tick": 34}
+{"candidates": 48, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T038"], "tick": 34}
+{"candidates": 13, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T016", "T014", "T071", "T094"], "tick": 34}
+{"deadline": 110, "event": "completion", "kind": "index", "on_time": true, "task": "T070", "tick": 34, "turnaround": 32}
+{"candidates": 6, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T036", "T070"], "tick": 34}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T028"], "tick": 34}
+{"controller": "traditional", "event": "admission", "memory": 5, "memory_used": 64, "task": "T035", "tick": 35}
+{"candidates": 48, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T035"], "tick": 35}
+{"candidates": 12, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T016", "T014", "T071", "T075"], "tick": 35}
+{"candidates": 5, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T036", "T073"], "tick": 35}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T028"], "tick": 35}
+{"candidates": 46, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 36}
+{"candidates": 13, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T016", "T014", "T035", "T038"], "tick": 36}
+{"deadline": 80, "event": "completion", "kind": "compile", "on_time": true, "task": "T036", "tick": 36, "turnaround": 31}
+{"candidates": 7, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T036", "T073"], "tick": 36}
+{"deadline": 23, "event": "completion", "kind": "network", "on_time": false, "task": "T028", "tick": 36, "turnaround": 31}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T028"], "tick": 36}
+{"controller": "traditional", "event": "admission", "memory": 4, "memory_used": 62, "task": "T042", "tick": 37}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 64, "task": "T018", "tick": 37}
+{"candidates": 46, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T042", "T018"], "tick": 37}
+{"candidates": 12, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T014", "T035", "T038", "T071"], "tick": 37}
+{"candidates": 6, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T073", "T074"], "tick": 37}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T033"], "tick": 37}
+{"candidates": 44, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 38}
+{"candidates": 12, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T018", "T035", "T042", "T038"], "tick": 38}
+{"candidates": 7, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T073", "T074"], "tick": 38}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T016"], "tick": 38}
+{"candidates": 44, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 39}
+{"candidates": 12, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T018", "T035", "T042", "T038"], "tick": 39}
+{"candidates": 7, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T073", "T074"], "tick": 39}
+{"deadline": 24, "event": "completion", "kind": "interactive", "on_time": false, "task": "T016", "tick": 39, "turnaround": 24}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T016"], "tick": 39}
+{"controller": "traditional", "event": "admission", "memory": 1, "memory_used": 64, "task": "T013", "tick": 40}
+{"candidates": 44, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T013"], "tick": 40}
+{"candidates": 11, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T035", "T042", "T038", "T082"], "tick": 40}
+{"candidates": 7, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T073", "T074"], "tick": 40}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T018"], "tick": 40}
+{"candidates": 44, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 41}
+{"candidates": 10, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T035", "T042", "T082", "T087"], "tick": 41}
+{"deadline": 116, "event": "completion", "kind": "index", "on_time": true, "task": "T073", "tick": 41, "turnaround": 39}
+{"candidates": 7, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T073", "T074"], "tick": 41}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T018"], "tick": 41}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 64, "task": "T024", "tick": 42}
+{"candidates": 43, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T024"], "tick": 42}
+{"candidates": 10, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T013", "T035", "T042", "T082"], "tick": 42}
+{"deadline": 86, "event": "completion", "kind": "compile", "on_time": true, "task": "T038", "tick": 42, "turnaround": 36}
+{"deadline": 130, "event": "completion", "kind": "index", "on_time": true, "task": "T074", "tick": 42, "turnaround": 40}
+{"candidates": 8, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T038", "T074"], "tick": 42}
+{"deadline": 21, "event": "completion", "kind": "interactive", "on_time": false, "task": "T018", "tick": 42, "turnaround": 35}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T018"], "tick": 42}
+{"controller": "traditional", "event": "admission", "memory": 4, "memory_used": 58, "task": "T040", "tick": 43}
+{"controller": "traditional", "event": "admission", "memory": 5, "memory_used": 63, "task": "T044", "tick": 43}
+{"controller": "traditional", "event": "admission", "memory": 1, "memory_used": 64, "task": "T099", "tick": 43}
+{"candidates": 43, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T040", "T044", "T099"], "tick": 43}
+{"candidates": 9, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T013", "T035", "T042", "T084"], "tick": 43}
+{"candidates": 6, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T065", "T067"], "tick": 43}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T014"], "tick": 43}
+{"candidates": 39, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 44}
+{"candidates": 10, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T024", "T042", "T040", "T044"], "tick": 44}
+{"candidates": 9, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T035", "T065"], "tick": 44}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T014"], "tick": 44}
+{"candidates": 39, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 45}
+{"candidates": 10, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T024", "T042", "T040", "T044"], "tick": 45}
+{"deadline": 80, "event": "completion", "kind": "compile", "on_time": true, "task": "T035", "tick": 45, "turnaround": 40}
+{"candidates": 9, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T035", "T065"], "tick": 45}
+{"deadline": 31, "event": "completion", "kind": "interactive", "on_time": false, "task": "T014", "tick": 45, "turnaround": 29}
+{"candidates": 4, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T014"], "tick": 45}
+{"controller": "traditional", "event": "admission", "memory": 4, "memory_used": 62, "task": "T047", "tick": 46}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 64, "task": "T076", "tick": 46}
+{"candidates": 39, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T047", "T076"], "tick": 46}
+{"candidates": 9, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T024", "T040", "T044", "T099"], "tick": 46}
+{"candidates": 9, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T042", "T065"], "tick": 46}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T013"], "tick": 46}
+{"candidates": 39, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 47}
+{"candidates": 8, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T040", "T044", "T099", "T085"], "tick": 47}
+{"deadline": 83, "event": "completion", "kind": "compile", "on_time": true, "task": "T042", "tick": 47, "turnaround": 42}
+{"candidates": 9, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T042", "T065"], "tick": 47}
+{"deadline": 32, "event": "completion", "kind": "interactive", "on_time": false, "task": "T013", "tick": 47, "turnaround": 29}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T013"], "tick": 47}
+{"controller": "traditional", "event": "admission", "memory": 4, "memory_used": 63, "task": "T072", "tick": 48}
+{"controller": "traditional", "event": "admission", "memory": 1, "memory_used": 64, "task": "T008", "tick": 48}
+{"candidates": 37, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T072", "T008"], "tick": 48}
+{"candidates": 8, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T044", "T047", "T099", "T078"], "tick": 48}
+{"candidates": 10, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T040", "T065"], "tick": 48}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T024"], "tick": 48}
+{"candidates": 37, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 49}
+{"candidates": 7, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T044", "T047", "T099", "T081"], "tick": 49}
+{"deadline": 85, "event": "completion", "kind": "compile", "on_time": true, "task": "T040", "tick": 49, "turnaround": 43}
+{"candidates": 10, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T040", "T065"], "tick": 49}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T024"], "tick": 49}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 63, "task": "T049", "tick": 50}
+{"controller": "traditional", "event": "admission", "memory": 1, "memory_used": 64, "task": "T015", "tick": 50}
+{"candidates": 35, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T049", "T015"], "tick": 50}
+{"candidates": 7, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T008", "T047", "T072", "T081"], "tick": 50}
+{"deadline": 95, "event": "completion", "kind": "compile", "on_time": true, "task": "T044", "tick": 50, "turnaround": 44}
+{"deadline": 118, "event": "completion", "kind": "index", "on_time": true, "task": "T065", "tick": 50, "turnaround": 47}
+{"candidates": 12, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T044", "T065"], "tick": 50}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T024"], "tick": 50}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 59, "task": "T037", "tick": 51}
+{"controller": "traditional", "event": "admission", "memory": 4, "memory_used": 63, "task": "T046", "tick": 51}
+{"controller": "traditional", "event": "admission", "memory": 1, "memory_used": 64, "task": "T090", "tick": 51}
+{"candidates": 35, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T037", "T046", "T090"], "tick": 51}
+{"candidates": 7, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T008", "T047", "T072", "T081"], "tick": 51}
+{"candidates": 10, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T067", "T071"], "tick": 51}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T024"], "tick": 51}
+{"candidates": 31, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 52}
+{"candidates": 10, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T008", "T015", "T047", "T049"], "tick": 52}
+{"candidates": 12, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T067", "T071"], "tick": 52}
+{"deadline": 19, "event": "completion", "kind": "network", "on_time": false, "task": "T024", "tick": 52, "turnaround": 45}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T024"], "tick": 52}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 64, "task": "T079", "tick": 53}
+{"candidates": 31, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T079"], "tick": 53}
+{"candidates": 10, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T008", "T015", "T047", "T049"], "tick": 53}
+{"candidates": 12, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T067", "T071"], "tick": 53}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T033"], "tick": 53}
+{"candidates": 30, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 54}
+{"candidates": 10, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T008", "T015", "T049", "T037"], "tick": 54}
+{"candidates": 13, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T047", "T067"], "tick": 54}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T033"], "tick": 54}
+{"candidates": 30, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 55}
+{"candidates": 8, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T049", "T037", "T046", "T090"], "tick": 55}
+{"candidates": 13, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T047", "T067"], "tick": 55}
+{"deadline": 27, "event": "completion", "kind": "network", "on_time": false, "task": "T033", "tick": 55, "turnaround": 47}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T033"], "tick": 55}
+{"candidates": 30, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 56}
+{"candidates": 8, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T049", "T037", "T046", "T090"], "tick": 56}
+{"deadline": 80, "event": "completion", "kind": "compile", "on_time": true, "task": "T047", "tick": 56, "turnaround": 50}
+{"deadline": 130, "event": "completion", "kind": "index", "on_time": true, "task": "T067", "tick": 56, "turnaround": 53}
+{"candidates": 13, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T047", "T067"], "tick": 56}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T008"], "tick": 56}
+{"controller": "traditional", "event": "admission", "memory": 4, "memory_used": 59, "task": "T056", "tick": 57}
+{"controller": "traditional", "event": "admission", "memory": 5, "memory_used": 64, "task": "T050", "tick": 57}
+{"candidates": 30, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T056", "T050"], "tick": 57}
+{"candidates": 8, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T049", "T037", "T046", "T090"], "tick": 57}
+{"deadline": 122, "event": "completion", "kind": "index", "on_time": true, "task": "T071", "tick": 57, "turnaround": 53}
+{"candidates": 11, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T071", "T072"], "tick": 57}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T008"], "tick": 57}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 61, "task": "T098", "tick": 58}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 64, "task": "T061", "tick": 58}
+{"candidates": 28, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T098", "T061"], "tick": 58}
+{"candidates": 10, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T056", "T049", "T037", "T046"], "tick": 58}
+{"candidates": 10, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T072", "T094"], "tick": 58}
+{"deadline": 35, "event": "completion", "kind": "interactive", "on_time": false, "task": "T008", "tick": 58, "turnaround": 35}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T008"], "tick": 58}
+{"candidates": 28, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 59}
+{"candidates": 9, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T056", "T049", "T046", "T050"], "tick": 59}
+{"candidates": 10, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T072", "T094"], "tick": 59}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T015"], "tick": 59}
+{"candidates": 26, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 60}
+{"candidates": 9, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T056", "T050", "T061", "T098"], "tick": 60}
+{"candidates": 13, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T049", "T037"], "tick": 60}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T015"], "tick": 60}
+{"candidates": 26, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 61}
+{"candidates": 9, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T056", "T050", "T061", "T098"], "tick": 61}
+{"deadline": 93, "event": "completion", "kind": "compile", "on_time": true, "task": "T049", "tick": 61, "turnaround": 54}
+{"deadline": 87, "event": "completion", "kind": "compile", "on_time": true, "task": "T037", "tick": 61, "turnaround": 53}
+{"candidates": 13, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T049", "T037"], "tick": 61}
+{"deadline": 32, "event": "completion", "kind": "interactive", "on_time": false, "task": "T015", "tick": 61, "turnaround": 37}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T015"], "tick": 61}
+{"controller": "traditional", "event": "admission", "memory": 4, "memory_used": 60, "task": "T055", "tick": 62}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 63, "task": "T083", "tick": 62}
+{"candidates": 27, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T055", "T083"], "tick": 62}
+{"candidates": 8, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T050", "T061", "T098", "T090"], "tick": 62}
+{"deadline": 85, "event": "completion", "kind": "compile", "on_time": true, "task": "T046", "tick": 62, "turnaround": 54}
+{"candidates": 12, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T056", "T046"], "tick": 62}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T034"], "tick": 62}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 61, "task": "T088", "tick": 63}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 63, "task": "T086", "tick": 63}
+{"candidates": 27, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T088", "T086"], "tick": 63}
+{"candidates": 6, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T050", "T061", "T080", "T089"], "tick": 63}
+{"deadline": 105, "event": "completion", "kind": "link", "on_time": true, "task": "T056", "tick": 63, "turnaround": 63}
+{"candidates": 11, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T056", "T072"], "tick": 63}
+{"deadline": 29, "event": "completion", "kind": "network", "on_time": false, "task": "T034", "tick": 63, "turnaround": 51}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T034"], "tick": 63}
+{"controller": "traditional", "event": "admission", "memory": 4, "memory_used": 62, "task": "T057", "tick": 64}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 64, "task": "T020", "tick": 64}
+{"candidates": 24, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T057", "T020"], "tick": 64}
+{"candidates": 9, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T055", "T050", "T080", "T089"], "tick": 64}
+{"candidates": 13, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T072", "T061"], "tick": 64}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 64}
+{"candidates": 24, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 65}
+{"candidates": 9, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T055", "T050", "T080", "T089"], "tick": 65}
+{"candidates": 13, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T072", "T061"], "tick": 65}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 65}
+{"candidates": 22, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 66}
+{"candidates": 9, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T020", "T055", "T057", "T050"], "tick": 66}
+{"candidates": 15, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T072", "T061"], "tick": 66}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 66}
+{"candidates": 22, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 67}
+{"candidates": 8, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T020", "T055", "T057", "T076"], "tick": 67}
+{"deadline": 117, "event": "completion", "kind": "index", "on_time": true, "task": "T072", "tick": 67, "turnaround": 61}
+{"candidates": 15, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T072", "T061"], "tick": 67}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 67}
+{"controller": "traditional", "event": "admission", "memory": 4, "memory_used": 64, "task": "T077", "tick": 68}
+{"candidates": 22, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T077"], "tick": 68}
+{"candidates": 8, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T020", "T055", "T057", "T076"], "tick": 68}
+{"deadline": 91, "event": "completion", "kind": "compile", "on_time": true, "task": "T050", "tick": 68, "turnaround": 60}
+{"candidates": 15, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T050", "T061"], "tick": 68}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T020"], "tick": 68}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 62, "task": "T096", "tick": 69}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 64, "task": "T021", "tick": 69}
+{"candidates": 22, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T096", "T021"], "tick": 69}
+{"candidates": 6, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T057", "T076", "T079", "T083"], "tick": 69}
+{"candidates": 14, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T061", "T098"], "tick": 69}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T020"], "tick": 69}
+{"candidates": 20, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 70}
+{"candidates": 6, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T021", "T096", "T079", "T088"], "tick": 70}
+{"candidates": 18, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T055", "T057"], "tick": 70}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T020"], "tick": 70}
+{"candidates": 20, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 71}
+{"candidates": 5, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T021", "T096", "T088", "T077"], "tick": 71}
+{"candidates": 18, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T055", "T057"], "tick": 71}
+{"deadline": 25, "event": "completion", "kind": "network", "on_time": false, "task": "T020", "tick": 71, "turnaround": 59}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T020"], "tick": 71}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 64, "task": "T022", "tick": 72}
+{"candidates": 20, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T022"], "tick": 72}
+{"candidates": 3, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T021", "T088", "T086"], "tick": 72}
+{"deadline": 105, "event": "completion", "kind": "link", "on_time": true, "task": "T057", "tick": 72, "turnaround": 72}
+{"candidates": 21, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T055", "T057"], "tick": 72}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T021"], "tick": 72}
+{"controller": "traditional", "event": "admission", "memory": 4, "memory_used": 64, "task": "T058", "tick": 73}
+{"candidates": 20, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T058"], "tick": 73}
+{"candidates": 2, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T022", "T058"], "tick": 73}
+{"deadline": 105, "event": "completion", "kind": "link", "on_time": true, "task": "T055", "tick": 73, "turnaround": 73}
+{"deadline": 122, "event": "completion", "kind": "index", "on_time": true, "task": "T061", "tick": 73, "turnaround": 64}
+{"candidates": 20, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T055", "T061"], "tick": 73}
+{"deadline": 32, "event": "completion", "kind": "network", "on_time": false, "task": "T021", "tick": 73, "turnaround": 61}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T021"], "tick": 73}
+{"controller": "traditional", "event": "admission", "memory": 5, "memory_used": 60, "task": "T060", "tick": 74}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 62, "task": "T031", "tick": 74}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 64, "task": "T093", "tick": 74}
+{"candidates": 18, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T060", "T031", "T093"], "tick": 74}
+{"candidates": 1, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T058"], "tick": 74}
+{"deadline": 74, "event": "completion", "kind": "maintenance", "on_time": true, "task": "T098", "tick": 74, "turnaround": 66}
+{"candidates": 20, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T098", "T096"], "tick": 74}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T022"], "tick": 74}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 64, "task": "T091", "tick": 75}
+{"candidates": 18, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T091"], "tick": 75}
+{"candidates": 1, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T058"], "tick": 75}
+{"candidates": 19, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T096", "T094"], "tick": 75}
+{"deadline": 33, "event": "completion", "kind": "network", "on_time": false, "task": "T022", "tick": 75, "turnaround": 62}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T022"], "tick": 75}
+{"controller": "traditional", "event": "admission", "memory": 2, "memory_used": 64, "task": "T017", "tick": 76}
+{"candidates": 14, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T017"], "tick": 76}
+{"candidates": 5, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T031", "T058", "T060", "T093"], "tick": 76}
+{"deadline": 51, "event": "completion", "kind": "maintenance", "on_time": false, "task": "T096", "tick": 76, "turnaround": 65}
+{"deadline": 78, "event": "completion", "kind": "maintenance", "on_time": true, "task": "T094", "tick": 76, "turnaround": 62}
+{"candidates": 19, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T096", "T094"], "tick": 76}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 76}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 63, "task": "T029", "tick": 77}
+{"candidates": 14, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T029"], "tick": 77}
+{"candidates": 5, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T031", "T058", "T060", "T093"], "tick": 77}
+{"candidates": 17, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T099", "T090"], "tick": 77}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 77}
+{"candidates": 12, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 78}
+{"candidates": 5, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T017", "T031", "T029", "T093"], "tick": 78}
+{"candidates": 19, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T058", "T060"], "tick": 78}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T031"], "tick": 78}
+{"candidates": 12, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 79}
+{"candidates": 4, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T017", "T029", "T093", "T091"], "tick": 79}
+{"deadline": 105, "event": "completion", "kind": "link", "on_time": true, "task": "T058", "tick": 79, "turnaround": 79}
+{"candidates": 19, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T058", "T060"], "tick": 79}
+{"deadline": 28, "event": "completion", "kind": "network", "on_time": false, "task": "T031", "tick": 79, "turnaround": 66}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T031"], "tick": 79}
+{"controller": "traditional", "event": "admission", "memory": 5, "memory_used": 62, "task": "T059", "tick": 80}
+{"candidates": 13, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T059"], "tick": 80}
+{"candidates": 2, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T017", "T091"], "tick": 80}
+{"candidates": 19, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T060", "T093"], "tick": 80}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T029"], "tick": 80}
+{"candidates": 13, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 81}
+{"candidates": 2, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T017", "T091"], "tick": 81}
+{"candidates": 19, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T060", "T093"], "tick": 81}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T029"], "tick": 81}
+{"candidates": 12, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 82}
+{"candidates": 1, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T059"], "tick": 82}
+{"candidates": 20, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T060", "T093"], "tick": 82}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T017"], "tick": 82}
+{"candidates": 12, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 83}
+{"candidates": 1, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T059"], "tick": 83}
+{"deadline": 65, "event": "completion", "kind": "maintenance", "on_time": false, "task": "T093", "tick": 83, "turnaround": 63}
+{"candidates": 20, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T060", "T093"], "tick": 83}
+{"deadline": 31, "event": "completion", "kind": "interactive", "on_time": false, "task": "T017", "tick": 83, "turnaround": 61}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T017"], "tick": 83}
+{"controller": "traditional", "event": "admission", "memory": 5, "memory_used": 63, "task": "T062", "tick": 84}
+{"candidates": 12, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T062"], "tick": 84}
+{"candidates": 1, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T059"], "tick": 84}
+{"deadline": 113, "event": "completion", "kind": "index", "on_time": true, "task": "T060", "tick": 84, "turnaround": 72}
+{"candidates": 19, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T060", "T091"], "tick": 84}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T029"], "tick": 84}
+{"controller": "traditional", "event": "admission", "memory": 5, "memory_used": 63, "task": "T068", "tick": 85}
+{"candidates": 12, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T068"], "tick": 85}
+{"candidates": 1, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T059"], "tick": 85}
+{"deadline": 72, "event": "completion", "kind": "maintenance", "on_time": false, "task": "T091", "tick": 85, "turnaround": 64}
+{"candidates": 18, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T091", "T099"], "tick": 85}
+{"deadline": 27, "event": "completion", "kind": "network", "on_time": false, "task": "T029", "tick": 85, "turnaround": 71}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T029"], "tick": 85}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 61, "task": "T092", "tick": 86}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 64, "task": "T006", "tick": 86}
+{"candidates": 10, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T092", "T006"], "tick": 86}
+{"candidates": 3, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T059", "T062", "T068"], "tick": 86}
+{"candidates": 17, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T099", "T090"], "tick": 86}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 86}
+{"candidates": 10, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 87}
+{"candidates": 2, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T062", "T068"], "tick": 87}
+{"deadline": 87, "event": "completion", "kind": "maintenance", "on_time": true, "task": "T099", "tick": 87, "turnaround": 65}
+{"candidates": 17, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T099", "T090"], "tick": 87}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 87}
+{"candidates": 8, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 88}
+{"candidates": 4, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T006", "T062", "T068", "T092"], "tick": 88}
+{"deadline": 75, "event": "completion", "kind": "maintenance", "on_time": false, "task": "T090", "tick": 88, "turnaround": 63}
+{"candidates": 17, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T059", "T090"], "tick": 88}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 88}
+{"candidates": 8, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 89}
+{"candidates": 2, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T006", "T092"], "tick": 89}
+{"candidates": 16, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T059", "T075"], "tick": 89}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 89}
+{"candidates": 8, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 90}
+{"candidates": 1, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T006"], "tick": 90}
+{"deadline": 125, "event": "completion", "kind": "tests", "on_time": true, "task": "T059", "tick": 90, "turnaround": 90}
+{"candidates": 19, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T059", "T062"], "tick": 90}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 90}
+{"controller": "traditional", "event": "admission", "memory": 5, "memory_used": 62, "task": "T066", "tick": 91}
+{"candidates": 8, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T066"], "tick": 91}
+{"candidates": 1, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T006"], "tick": 91}
+{"candidates": 18, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T062", "T068"], "tick": 91}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 91}
+{"candidates": 7, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 92}
+{"candidates": 2, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T006", "T066"], "tick": 92}
+{"candidates": 18, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T062", "T068"], "tick": 92}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T006"], "tick": 92}
+{"candidates": 7, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 93}
+{"candidates": 1, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T066"], "tick": 93}
+{"candidates": 18, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T062", "T068"], "tick": 93}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T006"], "tick": 93}
+{"candidates": 7, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 94}
+{"candidates": 1, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T066"], "tick": 94}
+{"deadline": 113, "event": "completion", "kind": "index", "on_time": true, "task": "T068", "tick": 94, "turnaround": 80}
+{"candidates": 18, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T062", "T068"], "tick": 94}
+{"deadline": 24, "event": "completion", "kind": "interactive", "on_time": false, "task": "T006", "tick": 94, "turnaround": 79}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T006"], "tick": 94}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 57, "task": "T032", "tick": 95}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 60, "task": "T097", "tick": 95}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 63, "task": "T007", "tick": 95}
+{"candidates": 7, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T032", "T097", "T007"], "tick": 95}
+{"candidates": 1, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T066"], "tick": 95}
+{"deadline": 66, "event": "completion", "kind": "maintenance", "on_time": false, "task": "T092", "tick": 95, "turnaround": 81}
+{"candidates": 17, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T062", "T092"], "tick": 95}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 95}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 63, "task": "T010", "tick": 96}
+{"candidates": 4, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T010"], "tick": 96}
+{"candidates": 3, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T007", "T032", "T097"], "tick": 96}
+{"deadline": 126, "event": "completion", "kind": "index", "on_time": true, "task": "T062", "tick": 96, "turnaround": 84}
+{"candidates": 17, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T062", "T066"], "tick": 96}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 96}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 61, "task": "T026", "tick": 97}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 64, "task": "T019", "tick": 97}
+{"candidates": 4, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T026", "T019"], "tick": 97}
+{"candidates": 3, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T007", "T032", "T097"], "tick": 97}
+{"candidates": 16, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T066", "T075"], "tick": 97}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T032"], "tick": 97}
+{"candidates": 1, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 98}
+{"candidates": 5, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T007", "T010", "T019", "T026"], "tick": 98}
+{"candidates": 16, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T066", "T075"], "tick": 98}
+{"deadline": 32, "event": "completion", "kind": "network", "on_time": false, "task": "T032", "tick": 98, "turnaround": 82}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T032"], "tick": 98}
+{"controller": "traditional", "event": "admission", "memory": 3, "memory_used": 64, "task": "T095", "tick": 99}
+{"candidates": 1, "controller": "traditional", "domain": "admit", "event": "decision", "selected": ["T095"], "tick": 99}
+{"candidates": 5, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T007", "T010", "T019", "T026"], "tick": 99}
+{"candidates": 16, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T066", "T075"], "tick": 99}
+{"deadline": 28, "event": "completion", "kind": "interactive", "on_time": false, "task": "T007", "tick": 99, "turnaround": 82}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T007"], "tick": 99}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 100}
+{"candidates": 4, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T010", "T019", "T097", "T095"], "tick": 100}
+{"candidates": 16, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T066", "T075"], "tick": 100}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T026"], "tick": 100}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 101}
+{"candidates": 2, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T019", "T095"], "tick": 101}
+{"candidates": 16, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T066", "T075"], "tick": 101}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T026"], "tick": 101}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 102}
+{"candidates": 1, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": ["T095"], "tick": 102}
+{"deadline": 116, "event": "completion", "kind": "index", "on_time": true, "task": "T066", "tick": 102, "turnaround": 87}
+{"candidates": 17, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T066", "T097"], "tick": 102}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T010"], "tick": 102}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 103}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 103}
+{"candidates": 16, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T097", "T075"], "tick": 103}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T010"], "tick": 103}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 104}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 104}
+{"candidates": 17, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T097", "T095"], "tick": 104}
+{"deadline": 28, "event": "completion", "kind": "interactive", "on_time": false, "task": "T010", "tick": 104, "turnaround": 87}
+{"candidates": 3, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T010"], "tick": 104}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 105}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 105}
+{"deadline": 60, "event": "completion", "kind": "maintenance", "on_time": false, "task": "T097", "tick": 105, "turnaround": 89}
+{"deadline": 72, "event": "completion", "kind": "maintenance", "on_time": false, "task": "T095", "tick": 105, "turnaround": 76}
+{"candidates": 17, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T097", "T095"], "tick": 105}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T019"], "tick": 105}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 106}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 106}
+{"deadline": 180, "event": "completion", "kind": "backup", "on_time": true, "task": "T075", "tick": 106, "turnaround": 105}
+{"candidates": 15, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T075", "T082"], "tick": 106}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T019"], "tick": 106}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 107}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 107}
+{"candidates": 14, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T082", "T087"], "tick": 107}
+{"deadline": 30, "event": "completion", "kind": "interactive", "on_time": false, "task": "T019", "tick": 107, "turnaround": 89}
+{"candidates": 2, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T019"], "tick": 107}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 108}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 108}
+{"candidates": 14, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T082", "T087"], "tick": 108}
+{"deadline": 32, "event": "completion", "kind": "network", "on_time": false, "task": "T026", "tick": 108, "turnaround": 91}
+{"candidates": 1, "controller": "traditional", "domain": "network", "event": "decision", "selected": ["T026"], "tick": 108}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 109}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 109}
+{"candidates": 14, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T082", "T087"], "tick": 109}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 109}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 110}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 110}
+{"candidates": 14, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T082", "T087"], "tick": 110}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 110}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 111}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 111}
+{"deadline": 177, "event": "completion", "kind": "backup", "on_time": true, "task": "T082", "tick": 111, "turnaround": 110}
+{"candidates": 14, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T082", "T087"], "tick": 111}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 111}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 112}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 112}
+{"deadline": 168, "event": "completion", "kind": "backup", "on_time": true, "task": "T087", "tick": 112, "turnaround": 111}
+{"candidates": 13, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T087", "T084"], "tick": 112}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 112}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 113}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 113}
+{"candidates": 12, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T084", "T085"], "tick": 113}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 113}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 114}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 114}
+{"candidates": 12, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T084", "T085"], "tick": 114}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 114}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 115}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 115}
+{"candidates": 12, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T084", "T085"], "tick": 115}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 115}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 116}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 116}
+{"candidates": 12, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T084", "T085"], "tick": 116}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 116}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 117}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 117}
+{"candidates": 12, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T084", "T085"], "tick": 117}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 117}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 118}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 118}
+{"deadline": 158, "event": "completion", "kind": "backup", "on_time": true, "task": "T084", "tick": 118, "turnaround": 116}
+{"candidates": 12, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T084", "T085"], "tick": 118}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 118}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 119}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 119}
+{"deadline": 169, "event": "completion", "kind": "backup", "on_time": true, "task": "T085", "tick": 119, "turnaround": 117}
+{"candidates": 11, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T085", "T078"], "tick": 119}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 119}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 120}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 120}
+{"candidates": 10, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T078", "T081"], "tick": 120}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 120}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 121}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 121}
+{"candidates": 10, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T078", "T081"], "tick": 121}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 121}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 122}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 122}
+{"candidates": 10, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T078", "T081"], "tick": 122}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 122}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 123}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 123}
+{"candidates": 10, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T078", "T081"], "tick": 123}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 123}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 124}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 124}
+{"candidates": 10, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T078", "T081"], "tick": 124}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 124}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 125}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 125}
+{"deadline": 176, "event": "completion", "kind": "backup", "on_time": true, "task": "T081", "tick": 125, "turnaround": 121}
+{"candidates": 10, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T078", "T081"], "tick": 125}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 125}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 126}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 126}
+{"deadline": 169, "event": "completion", "kind": "backup", "on_time": true, "task": "T078", "tick": 126, "turnaround": 122}
+{"candidates": 9, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T078", "T080"], "tick": 126}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 126}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 127}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 127}
+{"candidates": 8, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T080", "T089"], "tick": 127}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 127}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 128}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 128}
+{"candidates": 8, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T080", "T089"], "tick": 128}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 128}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 129}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 129}
+{"candidates": 8, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T080", "T089"], "tick": 129}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 129}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 130}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 130}
+{"candidates": 8, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T080", "T089"], "tick": 130}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 130}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 131}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 131}
+{"candidates": 8, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T080", "T089"], "tick": 131}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 131}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 132}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 132}
+{"deadline": 173, "event": "completion", "kind": "backup", "on_time": true, "task": "T089", "tick": 132, "turnaround": 127}
+{"candidates": 8, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T080", "T089"], "tick": 132}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 132}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 133}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 133}
+{"candidates": 7, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T080", "T076"], "tick": 133}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 133}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 134}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 134}
+{"candidates": 7, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T080", "T076"], "tick": 134}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 134}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 135}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 135}
+{"deadline": 155, "event": "completion", "kind": "backup", "on_time": true, "task": "T080", "tick": 135, "turnaround": 130}
+{"candidates": 7, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T080", "T076"], "tick": 135}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 135}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 136}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 136}
+{"candidates": 6, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T076", "T079"], "tick": 136}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 136}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 137}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 137}
+{"candidates": 6, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T076", "T079"], "tick": 137}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 137}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 138}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 138}
+{"candidates": 6, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T076", "T079"], "tick": 138}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 138}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 139}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 139}
+{"deadline": 180, "event": "completion", "kind": "backup", "on_time": true, "task": "T076", "tick": 139, "turnaround": 132}
+{"candidates": 6, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T076", "T079"], "tick": 139}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 139}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 140}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 140}
+{"candidates": 5, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T079", "T083"], "tick": 140}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 140}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 141}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 141}
+{"deadline": 174, "event": "completion", "kind": "backup", "on_time": true, "task": "T079", "tick": 141, "turnaround": 133}
+{"candidates": 5, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T079", "T083"], "tick": 141}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 141}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 142}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 142}
+{"candidates": 4, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T083", "T088"], "tick": 142}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 142}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 143}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 143}
+{"candidates": 4, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T083", "T088"], "tick": 143}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 143}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 144}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 144}
+{"candidates": 4, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T083", "T088"], "tick": 144}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 144}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 145}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 145}
+{"candidates": 4, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T083", "T088"], "tick": 145}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 145}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 146}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 146}
+{"candidates": 4, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T083", "T088"], "tick": 146}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 146}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 147}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 147}
+{"deadline": 171, "event": "completion", "kind": "backup", "on_time": true, "task": "T083", "tick": 147, "turnaround": 138}
+{"deadline": 162, "event": "completion", "kind": "backup", "on_time": true, "task": "T088", "tick": 147, "turnaround": 138}
+{"candidates": 4, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T083", "T088"], "tick": 147}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 147}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 148}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 148}
+{"candidates": 2, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T077", "T086"], "tick": 148}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 148}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 149}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 149}
+{"candidates": 2, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T077", "T086"], "tick": 149}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 149}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 150}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 150}
+{"candidates": 2, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T077", "T086"], "tick": 150}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 150}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 151}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 151}
+{"candidates": 2, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T077", "T086"], "tick": 151}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 151}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 152}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 152}
+{"candidates": 2, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T077", "T086"], "tick": 152}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 152}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 153}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 153}
+{"candidates": 2, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T077", "T086"], "tick": 153}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 153}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 154}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 154}
+{"candidates": 2, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T077", "T086"], "tick": 154}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 154}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 155}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 155}
+{"deadline": 167, "event": "completion", "kind": "backup", "on_time": true, "task": "T086", "tick": 155, "turnaround": 145}
+{"candidates": 2, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T077", "T086"], "tick": 155}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 155}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 156}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 156}
+{"candidates": 1, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T077"], "tick": 156}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 156}
+{"candidates": 0, "controller": "traditional", "domain": "admit", "event": "decision", "selected": [], "tick": 157}
+{"candidates": 0, "controller": "traditional", "domain": "cpu", "event": "decision", "selected": [], "tick": 157}
+{"deadline": 163, "event": "completion", "kind": "backup", "on_time": true, "task": "T077", "tick": 157, "turnaround": 147}
+{"candidates": 1, "controller": "traditional", "domain": "disk", "event": "decision", "selected": ["T077"], "tick": 157}
+{"candidates": 0, "controller": "traditional", "domain": "network", "event": "decision", "selected": [], "tick": 157}
+{"completed": 100, "controller": "traditional", "cpu_utilisation": 0.5665, "deadline_misses": 36, "deadlock_ticks": 0, "disk_utilisation": 0.8987, "event": "episode_summary", "makespan": 158, "mean_turnaround": 58.4, "network_utilisation": 0.5949, "p95_interactive_turnaround": 87, "seed": 4402, "simulation_seconds": 0.3263, "total": 100, "unfinished": [], "weighted_completion_cost": 31194}
