@@ -27,6 +27,7 @@ truth.**
 | [`fleet/`](fleet/telegram_organ.py) | The watchdog: observes services, auto-heals registered failures (precise-PID restarts), escalates uncertainty (dialog / Telegram) | Python | watchdog.py |
 | [`numbat-os/`](numbat-os/TELEGRAM.md) | **The kernel in C** — same contract, second implementation: gate, sha256 ledger, d1 typed decider, runner, TDLib Telegram organ | C | [TELEGRAM](numbat-os/TELEGRAM.md) |
 | [`numbat-godot/`](numbat-godot/README.md) | The Control Deck seed: Godot editor dock (objective, decision feed, approve/deny, weaning gauge) + HTTP seam + headless gated scene edits | GDScript | [README](numbat-godot/README.md) |
+| [`../numbat-gateway/`](../numbat-gateway/README.md) | The house gateway (standalone repo `slothitude/numbat-gateway`, private; split out of numbat-os 2026-12-15): authenticated filter/router/endpoint (llama-swap + NVIDIA/OpenRouter by model prefix, Anthropic compat layer) + the merged gpt-bridge and numbat-mcp tool server. Deployed on Lappy at `~/numbat-gateway/` | Python | [README](../numbat-gateway/README.md) |
 | [`jev-unix/`](jev-unix/README.md) | The vision canon (VISION 1-9 + 8B + North Star + the live SPECS/INDEX.md board), the 100-task scheduler gym, minion-c (the C coding capability) | mixed | [VISIONS](jev-unix/VISION-1* onwards) |
 
 ## The cascade

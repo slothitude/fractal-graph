@@ -12,7 +12,7 @@ C kernel speaks it as easily as Python.
 
 ```
 cd C:/Users/aaron/qa && C:/Python313/python.exe -m pytest numbat-protocol -q
-# 30 passed
+# 38 passed
 ```
 
 ## The seven task classes
@@ -202,6 +202,34 @@ cd C:/Users/aaron/qa && C:/Python313/python.exe numbat-protocol/godot_seam.py
 (same required env keys as the server; the dock points at this port when
 the owner cuts over)
 
+## The fleet watchdog consumer (SPEC-38 M4)
+
+`watchdog_consumer.py` — `WatchdogProtocolClient`, the watchdog's mouth and
+ears on the wire, a CLIENT like the seam proxy: everything goes through
+`AgentServer.submit`, never a bypass. A `fleet_snapshot` probe row
+(`{"name", "up", "detail"}`) escalates through `escalate(row)`: a HEALTHY
+row escalates nothing; an unhealthy one becomes a `task.offer` to a healing
+agent covering `fleet.heal`, **the probe state as objective** (verbatim,
+capped) — and because the watchdog is the offer's originator, the healing
+agent's `task.accept`/`task.progress`/`task.proposal`/`task.review`/
+`task.outcome` land on the WATCHDOG INBOX (`outcomes()`, long-poll with
+cursor discipline) instead of a poll return. With the authority token held
+(it already carries stricter-than-gate authority by design), `quarantine()`
+and `cancel()` are available — `make_control` stamps `node_id="authority"`;
+without the token they raise before anything is built.
+
+**The vocabulary law (the M4 gate):** the client opens no ledger file,
+writes no records, mints no decision words — the watchdog's own ledger
+stays the watchdog's own (`DECISIONS` = healed / escalate-skipped /
+verify-failed / healthy, read-only-asserted against `../fleet/watchdog.py`
+in the tests), the agent-server ledger carries only protocol traffic, and
+a watchdog-side ledger file is byte-unchanged by the whole flow.
+
+BOUNDARY: the one-line wiring INSIDE `../fleet/watchdog.py` (an escalation
+arm calling this client) is an edit to `qa/fleet/`, which is READ-ONLY for
+numbat-protocol — reported, not done. This module is the ready-made client
+for that arm.
+
 ## Speaking it from a C kernel (or any future node)
 
 There is exactly one cross-language rule: **byte-identical canonical JSON**.
@@ -219,6 +247,23 @@ kernel already has both (`sha256.h`, json-c). A receiving kernel that can
 produce the same canonical bytes for the same message can verify any
 Python-sealed envelope, and vice versa. Schema validation is the same
 table: required keys, caps, enums, unknown-key rejection — fail loud.
+
+**M5 status — the Python-sealed oracle is landed; the C client is not.**
+`c_vectors.py` emits `c-vectors.jsonl` (committed, deterministic): two
+pinned envelopes, one per key family — a `task.offer` under the test task
+key and an `agent.quarantine` under the test authority token — each with
+its exact canonical body bytes, `envelope_hash` and `signature`, plus the
+test key hex. The two canonical-JSON tripwires are baked in on purpose: a
+NON-ASCII objective (kept raw, no `\uXXXX` escapes) and a FRACTIONAL unix
+timestamp (`1765000000.5`, shortest-repr digits). A C client recovers
+`canonical_json` with any conformant JSON parser, hashes, compares, then
+verifies the signature over `canonical || key_bytes` — the whole
+implementation-independence proof in one file, and the tests pin the file
+byte-identical to the generator (any float-repr or unicode-escaping drift
+fails loud). The C leg itself — the libcurl client in `../numbat-os` that
+POSTs these bytes and the `selftest.sh` checks — is an edit to
+`numbat-os/`, READ-ONLY for this project (boundary law): reported, not
+done.
 
 ## The ledger bridge
 
@@ -244,24 +289,29 @@ unmodified).
 | --- | --- |
 | `protocol.py` | types table, `FieldSpec` validation, `MessageEnvelope`, `envelope_hash`/`sign`/`verify`, `make_message`/`make_control`, `Lease`/`lease_valid` |
 | `agent_server.py` | `AgentServer` — intake, ledger-backed dedup, leases + sweeper + retry-elsewhere, manifest registry + capability routing, overflow requeue, boot replay, the HTTP surface |
-| `godot_seam.py` | the dock's seam contract served as a proxy client of the agent server |
+| `godot_seam.py` | the dock's seam contract served as a proxy client of the agent server (M3) |
+| `watchdog_consumer.py` | `WatchdogProtocolClient` — probe rows in as `task.offer` traffic, outcomes out via the watchdog inbox, token-gated quarantine/cancel (M4) |
+| `c_vectors.py` + `c-vectors.jsonl` | the Python-sealed envelope vectors (deterministic, committed) a C kernel verifies byte-identically — the M5 Python half |
 | `ledger_bridge.py` | `records_from_messages`, `intake_records`, `refusal_record` — envelopes to jev_abi Ledger record shape |
 | `test_protocol.py` | 14 offline tests (integrity, signatures, authority gate, caps, leases, idempotency, bridge shape) |
 | `test_agent_server.py` | 6: 4 interop (round-trip survives the wire, signature-reject fails loud, idempotent replay dispatches once, lease expiry never revives) + 2 over-the-wire (two agents drive offer→accept→progress→proposal→review→outcome on real HTTP; replay + auth over the wire) |
 | `test_scheduler_recovery.py` | 8: manifest registry + capability match + reload, manifest shape fails loud, in-flight cap, per-agent lease cap, overflow requeue + suspend, boot replay from ledger alone, boot cap-3 close, and the M2 kill-test (real kill/restart mid-task) |
 | `test_seam_proxy.py` | 2: the M3 gate (the dock's own renderers render the agent-server ledger) + seam contract shapes |
+| `test_watchdog_consumer.py` | 4: the M4 gate (dead probe → offer, outcome → watchdog inbox, vocabulary unchanged + its own ledger byte-unchanged), probe-row fail-loud + objective verbatim, each escalation a new task, authority verbs token-gated then applied |
+| `test_c_vectors.py` | 4: determinism + the committed golden file byte-identical, canonical tripwires (unicode raw, float exact, recoverable from the envelope alone), hash/signature recompute + tamper/wrong-key rejection, sealed bytes intake clean on a fresh server (dedup + auth family split) |
 
-**30 tests, all green** — offline: real loopback HTTP only, fake clocks,
+**38 tests, all green** — offline: real loopback HTTP only, fake clocks,
 temp ledgers, no model, no network (graded 2026-12-15,
-`C:/Python313/python.exe -m pytest numbat-protocol -q` → 30 passed).
+`C:/Python313/python.exe -m pytest numbat-protocol -q` → 38 passed).
 
 ## What's next
 
-- **M4 — the fleet watchdog as a protocol citizen:** `../fleet/watchdog.py`
-  escalations become `task.offer` traffic; a healing agent's outcome lands
-  on the watchdog inbox; the watchdog's ledger vocabulary unchanged.
-- **M5 — the C kernel proposer as an agent:** `../numbat-os` speaks the
-  envelope over libcurl — canonical JSON + sha256, which it already links.
-  The canonical-bytes round-trip against Python is the tripwire.
+- **M5 C leg — the C kernel proposer as an agent:** `../numbat-os` speaks
+  the envelope over libcurl, verifying the committed `c-vectors.jsonl`
+  byte-identically (canonical JSON + sha256, which it already links), with
+  `selftest.sh` staying green. That is an edit to `numbat-os/` — outside
+  this project's boundary, an owner action.
+- **Watchdog wiring:** an escalation arm inside `../fleet/watchdog.py`
+  calling `WatchdogProtocolClient` — likewise outside this boundary.
 - Spec board: `../jev-unix/SPECS/SPEC-38-agent-server-protocol.md` (index:
   `../jev-unix/SPECS/INDEX.md`).

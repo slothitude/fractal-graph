@@ -210,7 +210,12 @@ library is absent.
   library with zero credentials and no Telegram session.
 - The bot exists (sloth_numbatbot); its token/api_id/api_hash live only in the
   owner's env, never in the repo (`TELEGRAM.md` §5).
-- Owner gates remaining: the first `--bind-chat`, then the M7 tap.
+- **M7 is partial (2026-12-15):** the bind and a live round trip have
+  happened — the Lappy daemon ledger carries `chat-bind` and real
+  escalation legs (`esc-open` → `esc-response` → `esc-resolved` →
+  `notify-sent`) plus the chat lane (`proposal-in` / `digest-sent`);
+  the negative pair is parked by the owner. The daemon and the chat
+  brain run now in tmux — see "Live on Lappy" below.
 
 ## What's next
 
@@ -293,6 +298,53 @@ The laws it keeps:
 | `NUMBAT_CHAT_URL` | brain endpoint (default llama-swap `:8180/v1/chat/completions`) |
 | `NUMBAT_TG_CHAT_ID` | the bound chat, for the send guard |
 | `NUMBAT_CHAT_LEDGER` | ledger path for the fallback state digest |
+
+### Live on Lappy — the deployed reality (2026-12-15)
+
+The chat brain is not a plan: it runs now, on Lappy, in two tmux sessions.
+
+- **tmux `m7`** — `numbat-telegramd` against the REAL tdjson
+  (`NUMBAT_TDJSON=.../libtdjson.so`), state dir `/tmp/m7/tdlib-db`,
+  socket `/tmp/m7/tgd.sock`; credentials come from `~/.env` and are
+  never printed.
+- **tmux `tgchat`** — `tg_interactive.py`, env-driven:
+
+  ```sh
+  NUMBAT_TGD_SOCKET=/tmp/m7/tgd.sock \
+  NUMBAT_CHAT_MODEL=minicpm5 \
+  NUMBAT_TG_CHAT_ID=<bound chat> \
+  python3 tg_interactive.py
+  ```
+
+  (the live brain is `minicpm5` — the RAM-resident model; `qwen4`
+  stays the file default)
+
+The live `tg-ledger.jsonl` proves both lanes: `chat-bind`, the chat
+round trip (`proposal-in` / `digest-sent`), and the escalation legs
+(`esc-open` → `esc-response` → `esc-resolved` → `notify-sent`).
+
+Two laws the live drive taught:
+
+- **The queue carries the text** (`tgdaemon.c`): proposals RETAIN the
+  raw text (`struct tg_proposal.text[1024]`); `receive_proposal` echoes
+  it; only the hash reaches the ledger. The brain answers real free
+  text — no daemon gap on the happy path.
+- **The timeout law: 300 s.** `BRAIN_TIMEOUT_S = 300` — a llama-swap
+  model reload under churn takes 15 s to ~4.6 min, and the old 90 s
+  default killed a live brain mid-reload ("brain down for proposal 2
+  (TimeoutError)", 2026-12-15). 300 s is the reload window, not a guess.
+
+Known daemon gaps (noted for C-side follow-up; none fatal):
+
+1. **No peek/requeue** — `receive_proposal` consumes; a proposal pulled
+   but never answered cannot be put back.
+2. **1023-char truncation** — proposals cap at `TG_PROPOSAL_TEXT`
+   (1023); longer owner messages lose their tail.
+3. **Single-chat v1** — one bound chat is served; no multi-chat routing.
+4. **No state lane** — the brain cannot ask the daemon for state; the
+   fallback digest reads `tg-ledger.jsonl` read-only instead.
+5. **Single consumer** — a second `receive_proposal` waiter is refused;
+   one brain owns the queue.
 
 Tests: `test_tg_interactive.py` — **21 PASS, 0 FAIL**, PURE (a scripted
 fake socket, the `fake_tdjson` precedent, plus an injected brain

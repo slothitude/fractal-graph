@@ -78,7 +78,11 @@ SYSTEM_PROMPT = (
 
 DEFAULT_BRAIN_URL = "http://192.168.0.33:8180/v1/chat/completions"
 DEFAULT_MODEL = "qwen4"
-BRAIN_TIMEOUT_S = 90.0
+# 300 s, not 90: a llama-swap model reload under churn can take 15 s to
+# ~4.6 min, so 90 s was killing live brains mid-reload ("brain down for
+# proposal 2 (TimeoutError)", 2026-12-15). The LIVE Lappy copy runs 300;
+# this is the source of truth catching up to it.
+BRAIN_TIMEOUT_S = 300.0
 
 # Daemon caps (tgdaemon.c): proposals carry <=1023 chars (TG_PROPOSAL_TEXT),
 # send_digest text lands in req->text[2048]. Stay under both so the digest
