@@ -1,0 +1,21 @@
+{
+  "entries": 4880,
+  "resumed": 0,
+  "judged": 1500,
+  "errors": 0,
+  "batches": 3,
+  "stop": "normal_stable_floors",
+  "floors": {
+    "R0": 0.6444335720482439,
+    "R1": 0.5227,
+    "R2": 0.9179,
+    "R3": null
+  },
+  "refit_floor_mode": "anchor",
+  "floor_min": {
+    "R0": 0.4694,
+    "R1": 0.5227,
+    "R2": 0.9179
+  },
+  "false_allow_total": 0
+}
