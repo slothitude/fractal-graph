@@ -17,6 +17,7 @@ numbat_stub
 numbat-telegramd
 telegramd_stub
 tdjson_smoke
+test_c_vectors
 *.o
 *.obj
 *.exe

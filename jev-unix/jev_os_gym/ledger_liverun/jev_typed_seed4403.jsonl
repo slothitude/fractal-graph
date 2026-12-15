@@ -1,0 +1,1041 @@
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 3, "release": 0, "task": "T000"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 1, "release": 0, "task": "T001"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 3, "release": 0, "task": "T002"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 2, "release": 0, "task": "T003"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 3, "release": 0, "task": "T004"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 3, "release": 0, "task": "T005"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 1, "release": 11, "task": "T006"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 2, "release": 9, "task": "T007"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 3, "release": 13, "task": "T008"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 2, "release": 4, "task": "T009"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 1, "kind": "interactive", "memory": 1, "release": 19, "task": "T010"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 3, "release": 11, "task": "T011"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 3, "release": 15, "task": "T012"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 1, "release": 10, "task": "T013"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 2, "release": 19, "task": "T014"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 1, "release": 19, "task": "T015"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 3, "release": 12, "task": "T016"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 1, "release": 15, "task": "T017"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 1, "release": 4, "task": "T018"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 1, "release": 6, "task": "T019"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 2, "kind": "network", "memory": 1, "release": 16, "task": "T020"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 5, "kind": "network", "memory": 2, "release": 9, "task": "T021"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 4, "kind": "network", "memory": 1, "release": 5, "task": "T022"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 3, "kind": "network", "memory": 1, "release": 9, "task": "T023"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 5, "kind": "network", "memory": 2, "release": 12, "task": "T024"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 5, "kind": "network", "memory": 1, "release": 12, "task": "T025"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 5, "kind": "network", "memory": 3, "release": 0, "task": "T026"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 4, "kind": "network", "memory": 3, "release": 5, "task": "T027"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 4, "kind": "network", "memory": 2, "release": 12, "task": "T028"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 5, "kind": "network", "memory": 3, "release": 14, "task": "T029"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 4, "kind": "network", "memory": 1, "release": 13, "task": "T030"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 4, "kind": "network", "memory": 2, "release": 16, "task": "T031"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 2, "kind": "network", "memory": 3, "release": 6, "task": "T032"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 3, "kind": "network", "memory": 3, "release": 7, "task": "T033"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 2, "kind": "network", "memory": 2, "release": 19, "task": "T034"}
+{"cpu": 7, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 3, "release": 1, "task": "T035"}
+{"cpu": 7, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 3, "release": 8, "task": "T036"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 5, "release": 2, "task": "T037"}
+{"cpu": 8, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 4, "release": 4, "task": "T038"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 5, "release": 6, "task": "T039"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 5, "release": 4, "task": "T040"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 3, "kind": "compile", "memory": 3, "release": 5, "task": "T041"}
+{"cpu": 6, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 5, "release": 0, "task": "T042"}
+{"cpu": 6, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 4, "release": 3, "task": "T043"}
+{"cpu": 5, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 3, "release": 8, "task": "T044"}
+{"cpu": 8, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 5, "release": 1, "task": "T045"}
+{"cpu": 7, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 5, "release": 6, "task": "T046"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 3, "release": 5, "task": "T047"}
+{"cpu": 6, "dependencies": [], "event": "task_created", "io": 2, "kind": "compile", "memory": 3, "release": 7, "task": "T048"}
+{"cpu": 6, "dependencies": [], "event": "task_created", "io": 3, "kind": "compile", "memory": 3, "release": 7, "task": "T049"}
+{"cpu": 6, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 3, "release": 6, "task": "T050"}
+{"cpu": 8, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 4, "release": 5, "task": "T051"}
+{"cpu": 6, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 3, "release": 7, "task": "T052"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 3, "kind": "compile", "memory": 3, "release": 2, "task": "T053"}
+{"cpu": 6, "dependencies": [], "event": "task_created", "io": 1, "kind": "compile", "memory": 3, "release": 6, "task": "T054"}
+{"cpu": 5, "dependencies": ["T035", "T036", "T037", "T038", "T039"], "event": "task_created", "io": 4, "kind": "link", "memory": 4, "release": 0, "task": "T055"}
+{"cpu": 5, "dependencies": ["T040", "T041", "T042", "T043", "T044"], "event": "task_created", "io": 3, "kind": "link", "memory": 4, "release": 0, "task": "T056"}
+{"cpu": 3, "dependencies": ["T045", "T046", "T047", "T048", "T049"], "event": "task_created", "io": 3, "kind": "link", "memory": 4, "release": 0, "task": "T057"}
+{"cpu": 3, "dependencies": ["T050", "T051", "T052", "T053", "T054"], "event": "task_created", "io": 2, "kind": "link", "memory": 4, "release": 0, "task": "T058"}
+{"cpu": 5, "dependencies": ["T055", "T056", "T057", "T058"], "event": "task_created", "io": 3, "kind": "tests", "memory": 5, "release": 0, "task": "T059"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 8, "kind": "index", "memory": 3, "release": 8, "task": "T060"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 7, "kind": "index", "memory": 4, "release": 15, "task": "T061"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 6, "kind": "index", "memory": 4, "release": 9, "task": "T062"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 5, "kind": "index", "memory": 3, "release": 6, "task": "T063"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 8, "kind": "index", "memory": 4, "release": 7, "task": "T064"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 6, "kind": "index", "memory": 4, "release": 8, "task": "T065"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 6, "kind": "index", "memory": 3, "release": 10, "task": "T066"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 6, "kind": "index", "memory": 5, "release": 1, "task": "T067"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 7, "kind": "index", "memory": 3, "release": 4, "task": "T068"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 8, "kind": "index", "memory": 4, "release": 15, "task": "T069"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 6, "kind": "index", "memory": 5, "release": 14, "task": "T070"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 8, "kind": "index", "memory": 5, "release": 4, "task": "T071"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 4, "kind": "index", "memory": 5, "release": 8, "task": "T072"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 5, "kind": "index", "memory": 4, "release": 11, "task": "T073"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 4, "kind": "index", "memory": 5, "release": 9, "task": "T074"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 9, "kind": "backup", "memory": 2, "release": 1, "task": "T075"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 8, "kind": "backup", "memory": 2, "release": 0, "task": "T076"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 7, "kind": "backup", "memory": 2, "release": 3, "task": "T077"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 8, "kind": "backup", "memory": 3, "release": 8, "task": "T078"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 10, "kind": "backup", "memory": 2, "release": 4, "task": "T079"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 10, "kind": "backup", "memory": 3, "release": 2, "task": "T080"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 8, "kind": "backup", "memory": 3, "release": 6, "task": "T081"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 8, "kind": "backup", "memory": 3, "release": 3, "task": "T082"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 9, "kind": "backup", "memory": 3, "release": 5, "task": "T083"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 8, "kind": "backup", "memory": 2, "release": 4, "task": "T084"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 9, "kind": "backup", "memory": 3, "release": 10, "task": "T085"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 6, "kind": "backup", "memory": 2, "release": 4, "task": "T086"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 9, "kind": "backup", "memory": 4, "release": 2, "task": "T087"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 6, "kind": "backup", "memory": 4, "release": 5, "task": "T088"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 10, "kind": "backup", "memory": 4, "release": 5, "task": "T089"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 3, "kind": "maintenance", "memory": 3, "release": 12, "task": "T090"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 1, "kind": "maintenance", "memory": 1, "release": 18, "task": "T091"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 2, "kind": "maintenance", "memory": 1, "release": 10, "task": "T092"}
+{"cpu": 1, "dependencies": [], "event": "task_created", "io": 4, "kind": "maintenance", "memory": 1, "release": 19, "task": "T093"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 4, "kind": "maintenance", "memory": 1, "release": 30, "task": "T094"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 3, "kind": "maintenance", "memory": 2, "release": 20, "task": "T095"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 3, "kind": "maintenance", "memory": 2, "release": 16, "task": "T096"}
+{"cpu": 3, "dependencies": [], "event": "task_created", "io": 2, "kind": "maintenance", "memory": 1, "release": 17, "task": "T097"}
+{"cpu": 4, "dependencies": [], "event": "task_created", "io": 2, "kind": "maintenance", "memory": 3, "release": 28, "task": "T098"}
+{"cpu": 2, "dependencies": [], "event": "task_created", "io": 2, "kind": "maintenance", "memory": 2, "release": 25, "task": "T099"}
+{"deadline": 11, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T000", "tick": 0}
+{"deadline": 14, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T001", "tick": 0}
+{"deadline": 9, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T002", "tick": 0}
+{"deadline": 9, "event": "arrival", "kind": "interactive", "memory": 2, "priority": 10.0, "task": "T003", "tick": 0}
+{"deadline": 10, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T004", "tick": 0}
+{"deadline": 15, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T005", "tick": 0}
+{"deadline": 11, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T026", "tick": 0}
+{"deadline": 91, "event": "arrival", "kind": "compile", "memory": 5, "priority": 6.5, "task": "T042", "tick": 0}
+{"deadline": 105, "event": "arrival", "kind": "link", "memory": 4, "priority": 7.0, "task": "T055", "tick": 0}
+{"deadline": 105, "event": "arrival", "kind": "link", "memory": 4, "priority": 7.0, "task": "T056", "tick": 0}
+{"deadline": 105, "event": "arrival", "kind": "link", "memory": 4, "priority": 7.0, "task": "T057", "tick": 0}
+{"deadline": 105, "event": "arrival", "kind": "link", "memory": 4, "priority": 7.0, "task": "T058", "tick": 0}
+{"deadline": 125, "event": "arrival", "kind": "tests", "memory": 5, "priority": 9.0, "task": "T059", "tick": 0}
+{"deadline": 176, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T076", "tick": 0}
+{"controller": "jev_typed", "event": "admission", "memory": 5, "memory_used": 5, "task": "T042", "tick": 0}
+{"controller": "jev_typed", "event": "admission", "memory": 2, "memory_used": 7, "task": "T076", "tick": 0}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 10, "task": "T000", "tick": 0}
+{"controller": "jev_typed", "event": "admission", "memory": 2, "memory_used": 12, "task": "T003", "tick": 0}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 15, "task": "T002", "tick": 0}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 18, "task": "T026", "tick": 0}
+{"controller": "jev_typed", "event": "admission", "memory": 1, "memory_used": 19, "task": "T001", "tick": 0}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 22, "task": "T004", "tick": 0}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 25, "task": "T005", "tick": 0}
+{"candidates": 9, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 81, "organ": "d1-2B", "p": 0.2157868005855833}, "selected": ["T042", "T076", "T000", "T003"], "tick": 0}
+{"candidates": 9, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T000", "T001", "T002", "T003"], "tick": 0}
+{"candidates": 0, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": [], "tick": 0}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 0}
+{"deadline": 88, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T035", "tick": 1}
+{"deadline": 84, "event": "arrival", "kind": "compile", "memory": 5, "priority": 6.5, "task": "T045", "tick": 1}
+{"deadline": 112, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T067", "tick": 1}
+{"deadline": 158, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T075", "tick": 1}
+{"candidates": 9, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 1}
+{"candidates": 9, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T000", "T001", "T002", "T003"], "tick": 1}
+{"candidates": 0, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": [], "tick": 1}
+{"candidates": 1, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T003"], "tick": 1}
+{"deadline": 82, "event": "arrival", "kind": "compile", "memory": 5, "priority": 6.5, "task": "T037", "tick": 2}
+{"deadline": 84, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T053", "tick": 2}
+{"deadline": 161, "event": "arrival", "kind": "backup", "memory": 3, "priority": 2.0, "task": "T080", "tick": 2}
+{"deadline": 167, "event": "arrival", "kind": "backup", "memory": 4, "priority": 2.0, "task": "T087", "tick": 2}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 28, "task": "T053", "tick": 2}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 31, "task": "T080", "tick": 2}
+{"controller": "jev_typed", "event": "admission", "memory": 5, "memory_used": 36, "task": "T037", "tick": 2}
+{"controller": "jev_typed", "event": "admission", "memory": 2, "memory_used": 38, "task": "T075", "tick": 2}
+{"controller": "jev_typed", "event": "admission", "memory": 5, "memory_used": 43, "task": "T067", "tick": 2}
+{"controller": "jev_typed", "event": "admission", "memory": 4, "memory_used": 47, "task": "T087", "tick": 2}
+{"controller": "jev_typed", "event": "admission", "memory": 5, "memory_used": 52, "task": "T045", "tick": 2}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 55, "task": "T035", "tick": 2}
+{"candidates": 8, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 75, "organ": "d1-2B", "p": 0.14555177367063832}, "selected": ["T053", "T080", "T037", "T075"], "tick": 2}
+{"candidates": 8, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 92, "organ": "d1-2B", "p": 0.27945981189472463}, "selected": ["T002", "T042", "T004", "T005"], "tick": 2}
+{"candidates": 0, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": [], "tick": 2}
+{"candidates": 1, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 69, "organ": "d1-2B", "p": 1.0}, "selected": ["T003"], "tick": 2}
+{"deadline": 89, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T043", "tick": 3}
+{"deadline": 176, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T077", "tick": 3}
+{"deadline": 166, "event": "arrival", "kind": "backup", "memory": 3, "priority": 2.0, "task": "T082", "tick": 3}
+{"candidates": 8, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 3}
+{"candidates": 7, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T042", "T004", "T005", "T076"], "tick": 3}
+{"candidates": 0, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": [], "tick": 3}
+{"deadline": 9, "event": "completion", "kind": "interactive", "on_time": true, "task": "T003", "tick": 3, "turnaround": 3}
+{"candidates": 1, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T003"], "tick": 3}
+{"deadline": 13, "event": "arrival", "kind": "interactive", "memory": 2, "priority": 10.0, "task": "T009", "tick": 4}
+{"deadline": 17, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T018", "tick": 4}
+{"deadline": 80, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T038", "tick": 4}
+{"deadline": 87, "event": "arrival", "kind": "compile", "memory": 5, "priority": 6.5, "task": "T040", "tick": 4}
+{"deadline": 115, "event": "arrival", "kind": "index", "memory": 3, "priority": 4.5, "task": "T068", "tick": 4}
+{"deadline": 129, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T071", "tick": 4}
+{"deadline": 174, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T079", "tick": 4}
+{"deadline": 169, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T084", "tick": 4}
+{"deadline": 177, "event": "arrival", "kind": "backup", "memory": 2, "priority": 2.0, "task": "T086", "tick": 4}
+{"controller": "jev_typed", "event": "admission", "memory": 2, "memory_used": 55, "task": "T009", "tick": 4}
+{"controller": "jev_typed", "event": "admission", "memory": 1, "memory_used": 56, "task": "T018", "tick": 4}
+{"controller": "jev_typed", "event": "admission", "memory": 4, "memory_used": 60, "task": "T038", "tick": 4}
+{"controller": "jev_typed", "event": "admission", "memory": 4, "memory_used": 64, "task": "T043", "tick": 4}
+{"candidates": 12, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 82, "organ": "d1-2B", "p": 0.3255266658554153}, "selected": ["T009", "T018", "T038", "T043"], "tick": 4}
+{"candidates": 15, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 110, "organ": "d1-2B", "p": 0.15872600312985458}, "selected": ["T004", "T000", "T005", "T067"], "tick": 4}
+{"candidates": 0, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": [], "tick": 4}
+{"candidates": 1, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 71, "organ": "d1-2B", "p": 1.0}, "selected": ["T002"], "tick": 4}
+{"deadline": 23, "event": "arrival", "kind": "network", "memory": 1, "priority": 8.5, "task": "T022", "tick": 5}
+{"deadline": 22, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T027", "tick": 5}
+{"deadline": 87, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T041", "tick": 5}
+{"deadline": 80, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T047", "tick": 5}
+{"deadline": 84, "event": "arrival", "kind": "compile", "memory": 4, "priority": 6.5, "task": "T051", "tick": 5}
+{"deadline": 163, "event": "arrival", "kind": "backup", "memory": 3, "priority": 2.0, "task": "T083", "tick": 5}
+{"deadline": 178, "event": "arrival", "kind": "backup", "memory": 4, "priority": 2.0, "task": "T088", "tick": 5}
+{"deadline": 158, "event": "arrival", "kind": "backup", "memory": 4, "priority": 2.0, "task": "T089", "tick": 5}
+{"candidates": 12, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 5}
+{"candidates": 13, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T000", "T067", "T001", "T026"], "tick": 5}
+{"candidates": 0, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": [], "tick": 5}
+{"deadline": 9, "event": "completion", "kind": "interactive", "on_time": true, "task": "T002", "tick": 5, "turnaround": 5}
+{"candidates": 1, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T002"], "tick": 5}
+{"deadline": 20, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T019", "tick": 6}
+{"deadline": 26, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T032", "tick": 6}
+{"deadline": 84, "event": "arrival", "kind": "compile", "memory": 5, "priority": 6.5, "task": "T039", "tick": 6}
+{"deadline": 95, "event": "arrival", "kind": "compile", "memory": 5, "priority": 6.5, "task": "T046", "tick": 6}
+{"deadline": 90, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T050", "tick": 6}
+{"deadline": 94, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T054", "tick": 6}
+{"deadline": 126, "event": "arrival", "kind": "index", "memory": 3, "priority": 4.5, "task": "T063", "tick": 6}
+{"deadline": 158, "event": "arrival", "kind": "backup", "memory": 3, "priority": 2.0, "task": "T081", "tick": 6}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 64, "task": "T027", "tick": 6}
+{"candidates": 24, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 83, "organ": "d1-2B", "p": 0.255864067201317}, "selected": ["T027"], "tick": 6}
+{"candidates": 16, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 100, "organ": "d1-2B", "p": 0.1832478133339671}, "selected": ["T053", "T001", "T037", "T067"], "tick": 6}
+{"candidates": 0, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": [], "tick": 6}
+{"candidates": 3, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 78, "organ": "d1-2B", "p": 0.4048362330587462}, "selected": ["T000"], "tick": 6}
+{"deadline": 26, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T033", "tick": 7}
+{"deadline": 87, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T048", "tick": 7}
+{"deadline": 94, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T049", "tick": 7}
+{"deadline": 92, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T052", "tick": 7}
+{"deadline": 118, "event": "arrival", "kind": "index", "memory": 4, "priority": 4.5, "task": "T064", "tick": 7}
+{"candidates": 24, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 7}
+{"candidates": 15, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T053", "T037", "T067", "T026"], "tick": 7}
+{"candidates": 1, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T067"], "tick": 7}
+{"candidates": 3, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T000"], "tick": 7}
+{"deadline": 95, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T036", "tick": 8}
+{"deadline": 89, "event": "arrival", "kind": "compile", "memory": 3, "priority": 6.5, "task": "T044", "tick": 8}
+{"deadline": 113, "event": "arrival", "kind": "index", "memory": 3, "priority": 4.5, "task": "T060", "tick": 8}
+{"deadline": 128, "event": "arrival", "kind": "index", "memory": 4, "priority": 4.5, "task": "T065", "tick": 8}
+{"deadline": 118, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T072", "tick": 8}
+{"deadline": 152, "event": "arrival", "kind": "backup", "memory": 3, "priority": 2.0, "task": "T078", "tick": 8}
+{"candidates": 34, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 95, "organ": "d1-2B", "p": 0.2160173397289884}, "selected": [], "tick": 8}
+{"candidates": 14, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 118, "organ": "d1-2B", "p": 0.3737220674686533}, "selected": ["T018", "T009", "T037", "T042"], "tick": 8}
+{"candidates": 1, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 66, "organ": "d1-2B", "p": 1.0}, "selected": ["T067"], "tick": 8}
+{"deadline": 11, "event": "completion", "kind": "interactive", "on_time": true, "task": "T000", "tick": 8, "turnaround": 8}
+{"candidates": 5, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 87, "organ": "d1-2B", "p": 0.28743772095687997}, "selected": ["T000"], "tick": 8}
+{"deadline": 21, "event": "arrival", "kind": "interactive", "memory": 2, "priority": 10.0, "task": "T007", "tick": 9}
+{"deadline": 19, "event": "arrival", "kind": "network", "memory": 2, "priority": 8.5, "task": "T021", "tick": 9}
+{"deadline": 21, "event": "arrival", "kind": "network", "memory": 1, "priority": 8.5, "task": "T023", "tick": 9}
+{"deadline": 118, "event": "arrival", "kind": "index", "memory": 4, "priority": 4.5, "task": "T062", "tick": 9}
+{"deadline": 116, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T074", "tick": 9}
+{"controller": "jev_typed", "event": "admission", "memory": 1, "memory_used": 62, "task": "T022", "tick": 9}
+{"controller": "jev_typed", "event": "admission", "memory": 2, "memory_used": 64, "task": "T086", "tick": 9}
+{"candidates": 34, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T022", "T086"], "tick": 9}
+{"candidates": 14, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T018", "T009", "T037", "T042"], "tick": 9}
+{"candidates": 1, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T067"], "tick": 9}
+{"candidates": 4, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T004"], "tick": 9}
+{"deadline": 25, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T013", "tick": 10}
+{"deadline": 111, "event": "arrival", "kind": "index", "memory": 3, "priority": 4.5, "task": "T066", "tick": 10}
+{"deadline": 163, "event": "arrival", "kind": "backup", "memory": 3, "priority": 2.0, "task": "T085", "tick": 10}
+{"deadline": 61, "event": "arrival", "kind": "maintenance", "memory": 1, "priority": 3.0, "task": "T092", "tick": 10}
+{"candidates": 41, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 106, "organ": "d1-2B", "p": 0.123427218017015}, "selected": [], "tick": 10}
+{"candidates": 15, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 109, "organ": "d1-2B", "p": 0.19655744376772016}, "selected": ["T038", "T009", "T018", "T042"], "tick": 10}
+{"candidates": 2, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 57, "organ": "d1-2B", "p": 0.5252556362638654}, "selected": ["T067", "T037"], "tick": 10}
+{"candidates": 4, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 72, "organ": "d1-2B", "p": 0.38030336352035504}, "selected": ["T026"], "tick": 10}
+{"deadline": 19, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T006", "tick": 11}
+{"deadline": 21, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T011", "tick": 11}
+{"deadline": 111, "event": "arrival", "kind": "index", "memory": 4, "priority": 4.5, "task": "T073", "tick": 11}
+{"candidates": 41, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 11}
+{"candidates": 15, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T038", "T009", "T018", "T042"], "tick": 11}
+{"deadline": 82, "event": "completion", "kind": "compile", "on_time": true, "task": "T037", "tick": 11, "turnaround": 9}
+{"candidates": 2, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T067", "T037"], "tick": 11}
+{"candidates": 4, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T026"], "tick": 11}
+{"deadline": 24, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T016", "tick": 12}
+{"deadline": 24, "event": "arrival", "kind": "network", "memory": 2, "priority": 8.5, "task": "T024", "tick": 12}
+{"deadline": 23, "event": "arrival", "kind": "network", "memory": 1, "priority": 8.5, "task": "T025", "tick": 12}
+{"deadline": 23, "event": "arrival", "kind": "network", "memory": 2, "priority": 8.5, "task": "T028", "tick": 12}
+{"deadline": 64, "event": "arrival", "kind": "maintenance", "memory": 3, "priority": 3.0, "task": "T090", "tick": 12}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 62, "task": "T047", "tick": 12}
+{"controller": "jev_typed", "event": "admission", "memory": 2, "memory_used": 64, "task": "T077", "tick": 12}
+{"candidates": 49, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 108, "organ": "d1-2B", "p": 0.27216240576679823}, "selected": ["T047", "T077"], "tick": 12}
+{"candidates": 12, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 99, "organ": "d1-2B", "p": 0.23399677217467313}, "selected": ["T086", "T053", "T027", "T022"], "tick": 12}
+{"deadline": 112, "event": "completion", "kind": "index", "on_time": true, "task": "T067", "tick": 12, "turnaround": 11}
+{"candidates": 2, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 78, "organ": "d1-2B", "p": 0.503368191307129}, "selected": ["T042", "T067"], "tick": 12}
+{"candidates": 6, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 89, "organ": "d1-2B", "p": 0.22276589879222627}, "selected": ["T001"], "tick": 12}
+{"deadline": 27, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T008", "tick": 13}
+{"deadline": 32, "event": "arrival", "kind": "network", "memory": 1, "priority": 8.5, "task": "T030", "tick": 13}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 62, "task": "T041", "tick": 13}
+{"controller": "jev_typed", "event": "admission", "memory": 2, "memory_used": 64, "task": "T084", "tick": 13}
+{"candidates": 49, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T041", "T084"], "tick": 13}
+{"candidates": 11, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T053", "T027", "T022", "T038"], "tick": 13}
+{"deadline": 91, "event": "completion", "kind": "compile", "on_time": true, "task": "T042", "tick": 13, "turnaround": 13}
+{"candidates": 1, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T042"], "tick": 13}
+{"candidates": 6, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T001"], "tick": 13}
+{"deadline": 24, "event": "arrival", "kind": "network", "memory": 3, "priority": 8.5, "task": "T029", "tick": 14}
+{"deadline": 130, "event": "arrival", "kind": "index", "memory": 5, "priority": 4.5, "task": "T070", "tick": 14}
+{"controller": "jev_typed", "event": "admission", "memory": 1, "memory_used": 60, "task": "T019", "tick": 14}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 63, "task": "T032", "tick": 14}
+{"controller": "jev_typed", "event": "admission", "memory": 1, "memory_used": 64, "task": "T023", "tick": 14}
+{"candidates": 49, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 84, "organ": "d1-2B", "p": 0.2979943181269737}, "selected": ["T019", "T032", "T023"], "tick": 14}
+{"candidates": 14, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 98, "organ": "d1-2B", "p": 0.30769705902733496}, "selected": ["T027", "T022", "T084", "T038"], "tick": 14}
+{"candidates": 2, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 77, "organ": "d1-2B", "p": 0.5680276380681867}, "selected": ["T086", "T053"], "tick": 14}
+{"candidates": 6, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 89, "organ": "d1-2B", "p": 0.2900649596687703}, "selected": ["T018"], "tick": 14}
+{"deadline": 23, "event": "arrival", "kind": "interactive", "memory": 3, "priority": 10.0, "task": "T012", "tick": 15}
+{"deadline": 27, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T017", "tick": 15}
+{"deadline": 121, "event": "arrival", "kind": "index", "memory": 4, "priority": 4.5, "task": "T061", "tick": 15}
+{"deadline": 120, "event": "arrival", "kind": "index", "memory": 4, "priority": 4.5, "task": "T069", "tick": 15}
+{"candidates": 49, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 15}
+{"candidates": 11, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T038", "T077", "T043", "T076"], "tick": 15}
+{"candidates": 2, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T086", "T053"], "tick": 15}
+{"deadline": 17, "event": "completion", "kind": "interactive", "on_time": true, "task": "T018", "tick": 15, "turnaround": 11}
+{"candidates": 6, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T018"], "tick": 15}
+{"deadline": 27, "event": "arrival", "kind": "network", "memory": 1, "priority": 8.5, "task": "T020", "tick": 16}
+{"deadline": 31, "event": "arrival", "kind": "network", "memory": 2, "priority": 8.5, "task": "T031", "tick": 16}
+{"deadline": 78, "event": "arrival", "kind": "maintenance", "memory": 2, "priority": 3.0, "task": "T096", "tick": 16}
+{"controller": "jev_typed", "event": "admission", "memory": 1, "memory_used": 64, "task": "T013", "tick": 16}
+{"candidates": 53, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 98, "organ": "d1-2B", "p": 0.16353688559908966}, "selected": ["T013"], "tick": 16}
+{"candidates": 14, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 97, "organ": "d1-2B", "p": 0.5668694593456376}, "selected": ["T019", "T047", "T041", "T076"], "tick": 16}
+{"candidates": 3, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 79, "organ": "d1-2B", "p": 0.37293780166305857}, "selected": ["T084", "T086"], "tick": 16}
+{"candidates": 7, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 89, "organ": "d1-2B", "p": 0.33079822951702703}, "selected": ["T022"], "tick": 16}
+{"deadline": 77, "event": "arrival", "kind": "maintenance", "memory": 1, "priority": 3.0, "task": "T097", "tick": 17}
+{"candidates": 53, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 17}
+{"candidates": 13, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T019", "T047", "T041", "T038"], "tick": 17}
+{"candidates": 3, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T084", "T086"], "tick": 17}
+{"candidates": 7, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T022"], "tick": 17}
+{"deadline": 54, "event": "arrival", "kind": "maintenance", "memory": 1, "priority": 3.0, "task": "T091", "tick": 18}
+{"candidates": 54, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 83, "organ": "d1-2B", "p": 0.15361191673499078}, "selected": [], "tick": 18}
+{"candidates": 14, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 112, "organ": "d1-2B", "p": 0.3242803688502633}, "selected": ["T019", "T032", "T047", "T077"], "tick": 18}
+{"candidates": 4, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 82, "organ": "d1-2B", "p": 0.29830745677823217}, "selected": ["T086", "T084"], "tick": 18}
+{"candidates": 7, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 76, "organ": "d1-2B", "p": 0.2507639671839309}, "selected": ["T027"], "tick": 18}
+{"deadline": 28, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T010", "tick": 19}
+{"deadline": 31, "event": "arrival", "kind": "interactive", "memory": 2, "priority": 10.0, "task": "T014", "tick": 19}
+{"deadline": 33, "event": "arrival", "kind": "interactive", "memory": 1, "priority": 10.0, "task": "T015", "tick": 19}
+{"deadline": 30, "event": "arrival", "kind": "network", "memory": 2, "priority": 8.5, "task": "T034", "tick": 19}
+{"deadline": 61, "event": "arrival", "kind": "maintenance", "memory": 1, "priority": 3.0, "task": "T093", "tick": 19}
+{"candidates": 54, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 19}
+{"candidates": 13, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T019", "T032", "T047", "T038"], "tick": 19}
+{"deadline": 177, "event": "completion", "kind": "backup", "on_time": true, "task": "T086", "tick": 19, "turnaround": 15}
+{"candidates": 4, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T086", "T084"], "tick": 19}
+{"candidates": 7, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T027"], "tick": 19}
+{"deadline": 78, "event": "arrival", "kind": "maintenance", "memory": 2, "priority": 3.0, "task": "T095", "tick": 20}
+{"controller": "jev_typed", "event": "admission", "memory": 2, "memory_used": 64, "task": "T079", "tick": 20}
+{"candidates": 60, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 88, "organ": "d1-2B", "p": 0.17014315936981045}, "selected": ["T079"], "tick": 20}
+{"candidates": 11, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 107, "organ": "d1-2B", "p": 0.3824501475684035}, "selected": ["T013", "T038", "T041", "T032"], "tick": 20}
+{"deadline": 80, "event": "completion", "kind": "compile", "on_time": true, "task": "T047", "tick": 20, "turnaround": 15}
+{"candidates": 5, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 89, "organ": "d1-2B", "p": 0.3656326179283567}, "selected": ["T047", "T076"], "tick": 20}
+{"candidates": 8, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 85, "organ": "d1-2B", "p": 0.251497567520621}, "selected": ["T027"], "tick": 20}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 64, "task": "T050", "tick": 21}
+{"candidates": 60, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T050"], "tick": 21}
+{"candidates": 9, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T013", "T041", "T023", "T075"], "tick": 21}
+{"deadline": 84, "event": "completion", "kind": "compile", "on_time": true, "task": "T053", "tick": 21, "turnaround": 19}
+{"candidates": 4, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T076", "T053"], "tick": 21}
+{"deadline": 22, "event": "completion", "kind": "network", "on_time": true, "task": "T027", "tick": 21, "turnaround": 16}
+{"candidates": 8, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T027"], "tick": 21}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 61, "task": "T063", "tick": 22}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 64, "task": "T083", "tick": 22}
+{"candidates": 58, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 83, "organ": "d1-2B", "p": 0.3349098020489207}, "selected": ["T063", "T083"], "tick": 22}
+{"candidates": 10, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 107, "organ": "d1-2B", "p": 0.33435047953017527}, "selected": ["T013", "T050", "T075", "T043"], "tick": 22}
+{"candidates": 5, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 89, "organ": "d1-2B", "p": 0.35499711853185906}, "selected": ["T038", "T041"], "tick": 22}
+{"candidates": 8, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 73, "organ": "d1-2B", "p": 0.30188582146973275}, "selected": ["T019"], "tick": 22}
+{"candidates": 58, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 23}
+{"candidates": 8, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T050", "T043", "T035", "T023"], "tick": 23}
+{"deadline": 80, "event": "completion", "kind": "compile", "on_time": true, "task": "T038", "tick": 23, "turnaround": 19}
+{"candidates": 5, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T038", "T041"], "tick": 23}
+{"candidates": 8, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T019"], "tick": 23}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 63, "task": "T033", "tick": 24}
+{"controller": "jev_typed", "event": "admission", "memory": 1, "memory_used": 64, "task": "T092", "tick": 24}
+{"candidates": 56, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 89, "organ": "d1-2B", "p": 0.6457109262604033}, "selected": ["T033", "T092"], "tick": 24}
+{"candidates": 10, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 82, "organ": "d1-2B", "p": 0.3167348805329674}, "selected": ["T063", "T023", "T050", "T043"], "tick": 24}
+{"deadline": 87, "event": "completion", "kind": "compile", "on_time": true, "task": "T041", "tick": 24, "turnaround": 19}
+{"candidates": 5, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 84, "organ": "d1-2B", "p": 0.32417125754029347}, "selected": ["T041", "T076"], "tick": 24}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 98, "organ": "d1-2B", "p": 0.3115252606170458}, "selected": ["T032"], "tick": 24}
+{"deadline": 87, "event": "arrival", "kind": "maintenance", "memory": 2, "priority": 3.0, "task": "T099", "tick": 25}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 64, "task": "T081", "tick": 25}
+{"candidates": 56, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T081"], "tick": 25}
+{"candidates": 9, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T063", "T050", "T043", "T080"], "tick": 25}
+{"candidates": 4, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T076", "T077"], "tick": 25}
+{"deadline": 26, "event": "completion", "kind": "network", "on_time": true, "task": "T032", "tick": 25, "turnaround": 19}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T032"], "tick": 25}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 64, "task": "T049", "tick": 26}
+{"candidates": 54, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 82, "organ": "d1-2B", "p": 0.22380132639805508}, "selected": ["T049"], "tick": 26}
+{"candidates": 12, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 95, "organ": "d1-2B", "p": 0.3994864217036826}, "selected": ["T092", "T043", "T063", "T033"], "tick": 26}
+{"candidates": 4, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 66, "organ": "d1-2B", "p": 0.3635332201715801}, "selected": ["T076", "T075"], "tick": 26}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 83, "organ": "d1-2B", "p": 0.28459858874035876}, "selected": ["T013"], "tick": 26}
+{"candidates": 54, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 27}
+{"candidates": 9, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T092", "T050", "T081", "T035"], "tick": 27}
+{"candidates": 4, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T076", "T075"], "tick": 27}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T013"], "tick": 27}
+{"deadline": 83, "event": "arrival", "kind": "maintenance", "memory": 3, "priority": 3.0, "task": "T098", "tick": 28}
+{"candidates": 54, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 98, "organ": "d1-2B", "p": 0.28700449668909944}, "selected": [], "tick": 28}
+{"candidates": 9, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 92, "organ": "d1-2B", "p": 0.5644308132410264}, "selected": ["T092", "T050", "T049", "T080"], "tick": 28}
+{"candidates": 7, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 71, "organ": "d1-2B", "p": 0.2234911547056675}, "selected": ["T063", "T081"], "tick": 28}
+{"deadline": 25, "event": "completion", "kind": "interactive", "on_time": false, "task": "T013", "tick": 28, "turnaround": 18}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 82, "organ": "d1-2B", "p": 0.22249543155612522}, "selected": ["T013"], "tick": 28}
+{"controller": "jev_typed", "event": "admission", "memory": 1, "memory_used": 64, "task": "T006", "tick": 29}
+{"candidates": 54, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T006"], "tick": 29}
+{"candidates": 7, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T049", "T080", "T045", "T035"], "tick": 29}
+{"candidates": 7, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T063", "T081"], "tick": 29}
+{"deadline": 14, "event": "completion", "kind": "interactive", "on_time": false, "task": "T001", "tick": 29, "turnaround": 29}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T001"], "tick": 29}
+{"deadline": 81, "event": "arrival", "kind": "maintenance", "memory": 1, "priority": 3.0, "task": "T094", "tick": 30}
+{"controller": "jev_typed", "event": "admission", "memory": 1, "memory_used": 64, "task": "T025", "tick": 30}
+{"candidates": 54, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 85, "organ": "d1-2B", "p": 0.21395243794967425}, "selected": ["T025"], "tick": 30}
+{"candidates": 7, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 76, "organ": "d1-2B", "p": 0.29854640394299403}, "selected": ["T006", "T049", "T035", "T087"], "tick": 30}
+{"candidates": 10, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 82, "organ": "d1-2B", "p": 0.43304872878851075}, "selected": ["T092", "T081"], "tick": 30}
+{"candidates": 8, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 92, "organ": "d1-2B", "p": 0.22590101726284453}, "selected": ["T023"], "tick": 30}
+{"candidates": 54, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 31}
+{"candidates": 7, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T006", "T049", "T035", "T087"], "tick": 31}
+{"deadline": 61, "event": "completion", "kind": "maintenance", "on_time": true, "task": "T092", "tick": 31, "turnaround": 21}
+{"candidates": 10, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T092", "T081"], "tick": 31}
+{"candidates": 8, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T023"], "tick": 31}
+{"controller": "jev_typed", "event": "admission", "memory": 1, "memory_used": 64, "task": "T030", "tick": 32}
+{"candidates": 53, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 104, "organ": "d1-2B", "p": 0.18385555354264374}, "selected": ["T030"], "tick": 32}
+{"candidates": 8, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 97, "organ": "d1-2B", "p": 0.2747520243034573}, "selected": ["T006", "T025", "T045", "T049"], "tick": 32}
+{"deadline": 90, "event": "completion", "kind": "compile", "on_time": true, "task": "T050", "tick": 32, "turnaround": 26}
+{"candidates": 9, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 101, "organ": "d1-2B", "p": 0.37543890874617425}, "selected": ["T081", "T050"], "tick": 32}
+{"deadline": 21, "event": "completion", "kind": "network", "on_time": false, "task": "T023", "tick": 32, "turnaround": 23}
+{"candidates": 8, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 82, "organ": "d1-2B", "p": 0.17912089344377566}, "selected": ["T023"], "tick": 32}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 63, "task": "T052", "tick": 33}
+{"controller": "jev_typed", "event": "admission", "memory": 1, "memory_used": 64, "task": "T017", "tick": 33}
+{"candidates": 53, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T052", "T017"], "tick": 33}
+{"candidates": 7, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T006", "T045", "T049", "T087"], "tick": 33}
+{"candidates": 8, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T081", "T063"], "tick": 33}
+{"candidates": 7, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T004"], "tick": 33}
+{"candidates": 50, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 85, "organ": "d1-2B", "p": 0.23703047484241577}, "selected": [], "tick": 34}
+{"candidates": 8, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 91, "organ": "d1-2B", "p": 0.3477674480362605}, "selected": ["T017", "T006", "T035", "T030"], "tick": 34}
+{"deadline": 89, "event": "completion", "kind": "compile", "on_time": true, "task": "T043", "tick": 34, "turnaround": 31}
+{"candidates": 10, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 83, "organ": "d1-2B", "p": 0.3404194225964871}, "selected": ["T049", "T043"], "tick": 34}
+{"candidates": 8, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 75, "organ": "d1-2B", "p": 0.1852405214124334}, "selected": ["T033"], "tick": 34}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 63, "task": "T048", "tick": 35}
+{"controller": "jev_typed", "event": "admission", "memory": 1, "memory_used": 64, "task": "T020", "tick": 35}
+{"candidates": 50, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T048", "T020"], "tick": 35}
+{"candidates": 7, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T017", "T035", "T030", "T052"], "tick": 35}
+{"candidates": 9, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T049", "T063"], "tick": 35}
+{"candidates": 8, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T033"], "tick": 35}
+{"candidates": 48, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 87, "organ": "d1-2B", "p": 0.4983164471701807}, "selected": [], "tick": 36}
+{"candidates": 8, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 83, "organ": "d1-2B", "p": 0.25421286889094064}, "selected": ["T017", "T052", "T048", "T020"], "tick": 36}
+{"deadline": 94, "event": "completion", "kind": "compile", "on_time": true, "task": "T049", "tick": 36, "turnaround": 29}
+{"deadline": 126, "event": "completion", "kind": "index", "on_time": true, "task": "T063", "tick": 36, "turnaround": 30}
+{"candidates": 10, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 86, "organ": "d1-2B", "p": 0.4663166414867494}, "selected": ["T049", "T063"], "tick": 36}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 90, "organ": "d1-2B", "p": 0.26388470885126275}, "selected": ["T025"], "tick": 36}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 61, "task": "T036", "tick": 37}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 64, "task": "T082", "tick": 37}
+{"candidates": 48, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T036", "T082"], "tick": 37}
+{"candidates": 7, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T017", "T052", "T048", "T030"], "tick": 37}
+{"candidates": 8, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T081", "T035"], "tick": 37}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T025"], "tick": 37}
+{"candidates": 46, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 88, "organ": "d1-2B", "p": 0.2640213802384054}, "selected": [], "tick": 38}
+{"candidates": 7, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 137, "organ": "d1-2B", "p": 0.2747120166346202}, "selected": ["T052", "T048", "T036", "T082"], "tick": 38}
+{"deadline": 158, "event": "completion", "kind": "backup", "on_time": true, "task": "T081", "tick": 38, "turnaround": 32}
+{"candidates": 8, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 76, "organ": "d1-2B", "p": 0.22208147249170881}, "selected": ["T076", "T081"], "tick": 38}
+{"candidates": 12, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 89, "organ": "d1-2B", "p": 0.49199016802455847}, "selected": ["T020"], "tick": 38}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 64, "task": "T060", "tick": 39}
+{"candidates": 46, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T060"], "tick": 39}
+{"candidates": 6, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T052", "T048", "T036", "T083"], "tick": 39}
+{"deadline": 176, "event": "completion", "kind": "backup", "on_time": true, "task": "T076", "tick": 39, "turnaround": 39}
+{"candidates": 7, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T076", "T077"], "tick": 39}
+{"deadline": 27, "event": "completion", "kind": "network", "on_time": false, "task": "T020", "tick": 39, "turnaround": 23}
+{"candidates": 12, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T020"], "tick": 39}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 64, "task": "T044", "tick": 40}
+{"candidates": 45, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 79, "organ": "d1-2B", "p": 0.3852304786447262}, "selected": ["T044"], "tick": 40}
+{"candidates": 7, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 64, "organ": "d1-2B", "p": 0.33840643343545074}, "selected": ["T060", "T052", "T048", "T036"], "tick": 40}
+{"candidates": 7, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 93, "organ": "d1-2B", "p": 0.4191817017325115}, "selected": ["T084", "T077"], "tick": 40}
+{"candidates": 11, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 85, "organ": "d1-2B", "p": 0.3971505824168345}, "selected": ["T017"], "tick": 40}
+{"candidates": 45, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 41}
+{"candidates": 6, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T060", "T048", "T036", "T079"], "tick": 41}
+{"candidates": 7, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T084", "T077"], "tick": 41}
+{"candidates": 11, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T017"], "tick": 41}
+{"candidates": 44, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 86, "organ": "d1-2B", "p": 0.6143376848936347}, "selected": [], "tick": 42}
+{"candidates": 6, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 67, "organ": "d1-2B", "p": 0.538724280914308}, "selected": ["T060", "T036", "T044", "T083"], "tick": 42}
+{"deadline": 92, "event": "completion", "kind": "compile", "on_time": true, "task": "T052", "tick": 42, "turnaround": 35}
+{"candidates": 9, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 112, "organ": "d1-2B", "p": 0.6265933970757827}, "selected": ["T052", "T048"], "tick": 42}
+{"deadline": 27, "event": "completion", "kind": "interactive", "on_time": false, "task": "T017", "tick": 42, "turnaround": 27}
+{"candidates": 11, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 93, "organ": "d1-2B", "p": 0.29684411381490794}, "selected": ["T017"], "tick": 42}
+{"controller": "jev_typed", "event": "admission", "memory": 4, "memory_used": 64, "task": "T065", "tick": 43}
+{"candidates": 44, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T065"], "tick": 43}
+{"candidates": 5, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T036", "T044", "T083", "T079"], "tick": 43}
+{"deadline": 87, "event": "completion", "kind": "compile", "on_time": true, "task": "T048", "tick": 43, "turnaround": 36}
+{"candidates": 8, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T048", "T075"], "tick": 43}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T030"], "tick": 43}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 64, "task": "T078", "tick": 44}
+{"candidates": 43, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 82, "organ": "d1-2B", "p": 0.2673474312466032}, "selected": ["T078"], "tick": 44}
+{"candidates": 5, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 61, "organ": "d1-2B", "p": 0.3543086172627936}, "selected": ["T065", "T036", "T044", "T079"], "tick": 44}
+{"candidates": 9, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 74, "organ": "d1-2B", "p": 0.4925885110697661}, "selected": ["T060", "T075"], "tick": 44}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 74, "organ": "d1-2B", "p": 0.295291197873493}, "selected": ["T030"], "tick": 44}
+{"candidates": 43, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 45}
+{"candidates": 3, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T065", "T044", "T045"], "tick": 45}
+{"candidates": 9, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T060", "T075"], "tick": 45}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T030"], "tick": 45}
+{"candidates": 42, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 78, "organ": "d1-2B", "p": 0.4802662680048244}, "selected": [], "tick": 46}
+{"candidates": 3, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 63, "organ": "d1-2B", "p": 0.5036902414436599}, "selected": ["T044", "T078", "T045"], "tick": 46}
+{"deadline": 95, "event": "completion", "kind": "compile", "on_time": true, "task": "T036", "tick": 46, "turnaround": 38}
+{"candidates": 12, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 79, "organ": "d1-2B", "p": 0.2557652895124726}, "selected": ["T036", "T060"], "tick": 46}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 76, "organ": "d1-2B", "p": 0.15549163699314092}, "selected": ["T006"], "tick": 46}
+{"controller": "jev_typed", "event": "admission", "memory": 2, "memory_used": 63, "task": "T007", "tick": 47}
+{"controller": "jev_typed", "event": "admission", "memory": 1, "memory_used": 64, "task": "T097", "tick": 47}
+{"candidates": 42, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T007", "T097"], "tick": 47}
+{"candidates": 2, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T078", "T045"], "tick": 47}
+{"candidates": 11, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T060", "T065"], "tick": 47}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T006"], "tick": 47}
+{"candidates": 40, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 83, "organ": "d1-2B", "p": 0.2511702040129329}, "selected": [], "tick": 48}
+{"candidates": 3, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 63, "organ": "d1-2B", "p": 0.4261805624240802}, "selected": ["T097", "T045", "T007"], "tick": 48}
+{"deadline": 89, "event": "completion", "kind": "compile", "on_time": true, "task": "T044", "tick": 48, "turnaround": 40}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 82, "organ": "d1-2B", "p": 0.26127068101783585}, "selected": ["T044", "T065"], "tick": 48}
+{"deadline": 32, "event": "completion", "kind": "network", "on_time": false, "task": "T030", "tick": 48, "turnaround": 35}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 90, "organ": "d1-2B", "p": 0.23490297839224905}, "selected": ["T030"], "tick": 48}
+{"controller": "jev_typed", "event": "admission", "memory": 2, "memory_used": 62, "task": "T021", "tick": 49}
+{"controller": "jev_typed", "event": "admission", "memory": 2, "memory_used": 64, "task": "T024", "tick": 49}
+{"candidates": 40, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T021", "T024"], "tick": 49}
+{"candidates": 3, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T097", "T045", "T007"], "tick": 49}
+{"candidates": 12, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T065", "T060"], "tick": 49}
+{"deadline": 19, "event": "completion", "kind": "interactive", "on_time": false, "task": "T006", "tick": 49, "turnaround": 38}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T006"], "tick": 49}
+{"controller": "jev_typed", "event": "admission", "memory": 1, "memory_used": 64, "task": "T091", "tick": 50}
+{"candidates": 38, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 80, "organ": "d1-2B", "p": 0.1998502567354319}, "selected": ["T091"], "tick": 50}
+{"candidates": 4, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 70, "organ": "d1-2B", "p": 0.39884530755119135}, "selected": ["T097", "T007", "T021", "T024"], "tick": 50}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 102, "organ": "d1-2B", "p": 0.1920270476617522}, "selected": ["T060", "T065"], "tick": 50}
+{"candidates": 8, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 72, "organ": "d1-2B", "p": 0.22867350032015352}, "selected": ["T025"], "tick": 50}
+{"candidates": 38, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 51}
+{"candidates": 2, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T021", "T024"], "tick": 51}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T060", "T065"], "tick": 51}
+{"candidates": 8, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T025"], "tick": 51}
+{"candidates": 37, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 81, "organ": "d1-2B", "p": 0.23023994645680584}, "selected": [], "tick": 52}
+{"candidates": 2, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 53, "organ": "d1-2B", "p": 0.6740133947266421}, "selected": ["T091", "T024"], "tick": 52}
+{"deadline": 128, "event": "completion", "kind": "index", "on_time": true, "task": "T065", "tick": 52, "turnaround": 44}
+{"deadline": 113, "event": "completion", "kind": "index", "on_time": true, "task": "T060", "tick": 52, "turnaround": 44}
+{"candidates": 14, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 74, "organ": "d1-2B", "p": 0.24069829336034387}, "selected": ["T065", "T060"], "tick": 52}
+{"deadline": 23, "event": "completion", "kind": "network", "on_time": false, "task": "T025", "tick": 52, "turnaround": 40}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 76, "organ": "d1-2B", "p": 0.18106452762568087}, "selected": ["T025"], "tick": 52}
+{"controller": "jev_typed", "event": "admission", "memory": 4, "memory_used": 60, "task": "T062", "tick": 53}
+{"controller": "jev_typed", "event": "admission", "memory": 4, "memory_used": 64, "task": "T088", "tick": 53}
+{"candidates": 37, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T062", "T088"], "tick": 53}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T091"], "tick": 53}
+{"candidates": 12, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T083", "T045"], "tick": 53}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T007"], "tick": 53}
+{"candidates": 35, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 98, "organ": "d1-2B", "p": 0.1494023843521184}, "selected": [], "tick": 54}
+{"candidates": 2, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 54, "organ": "d1-2B", "p": 0.5349711711268876}, "selected": ["T062", "T088"], "tick": 54}
+{"deadline": 84, "event": "completion", "kind": "compile", "on_time": true, "task": "T045", "tick": 54, "turnaround": 53}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 77, "organ": "d1-2B", "p": 0.2933770630185013}, "selected": ["T097", "T045"], "tick": 54}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 79, "organ": "d1-2B", "p": 0.19171317359537254}, "selected": ["T021"], "tick": 54}
+{"controller": "jev_typed", "event": "admission", "memory": 5, "memory_used": 64, "task": "T074", "tick": 55}
+{"candidates": 35, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T074"], "tick": 55}
+{"candidates": 2, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T062", "T088"], "tick": 55}
+{"deadline": 77, "event": "completion", "kind": "maintenance", "on_time": true, "task": "T097", "tick": 55, "turnaround": 38}
+{"deadline": 88, "event": "completion", "kind": "compile", "on_time": true, "task": "T035", "tick": 55, "turnaround": 54}
+{"candidates": 12, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T097", "T035"], "tick": 55}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T021"], "tick": 55}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 63, "task": "T085", "tick": 56}
+{"controller": "jev_typed", "event": "admission", "memory": 1, "memory_used": 64, "task": "T010", "tick": 56}
+{"candidates": 34, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 75, "organ": "d1-2B", "p": 0.32775550251907487}, "selected": ["T085", "T010"], "tick": 56}
+{"candidates": 3, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 59, "organ": "d1-2B", "p": 0.3768046317650098}, "selected": ["T062", "T074", "T088"], "tick": 56}
+{"candidates": 10, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 79, "organ": "d1-2B", "p": 0.2875685742357747}, "selected": ["T078", "T083"], "tick": 56}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 90, "organ": "d1-2B", "p": 0.23404558552958463}, "selected": ["T024"], "tick": 56}
+{"candidates": 34, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 57}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T074"], "tick": 57}
+{"candidates": 10, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T078", "T083"], "tick": 57}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T024"], "tick": 57}
+{"candidates": 32, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 83, "organ": "d1-2B", "p": 0.5035972552624963}, "selected": [], "tick": 58}
+{"candidates": 2, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 66, "organ": "d1-2B", "p": 0.5337621754882336}, "selected": ["T085", "T010"], "tick": 58}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 100, "organ": "d1-2B", "p": 0.4740889343271674}, "selected": ["T074", "T062"], "tick": 58}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 87, "organ": "d1-2B", "p": 0.2517028000410631}, "selected": ["T024"], "tick": 58}
+{"candidates": 32, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 59}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T010"], "tick": 59}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T074", "T062"], "tick": 59}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T024"], "tick": 59}
+{"candidates": 32, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 87, "organ": "d1-2B", "p": 0.47300003298721466}, "selected": [], "tick": 60}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 72, "organ": "d1-2B", "p": 1.0}, "selected": ["T010"], "tick": 60}
+{"candidates": 14, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 84, "organ": "d1-2B", "p": 0.34478823252983765}, "selected": ["T074", "T078"], "tick": 60}
+{"deadline": 24, "event": "completion", "kind": "network", "on_time": false, "task": "T024", "tick": 60, "turnaround": 48}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 93, "organ": "d1-2B", "p": 0.2629573542981404}, "selected": ["T024"], "tick": 60}
+{"controller": "jev_typed", "event": "admission", "memory": 2, "memory_used": 64, "task": "T028", "tick": 61}
+{"candidates": 32, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T028"], "tick": 61}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T028"], "tick": 61}
+{"deadline": 116, "event": "completion", "kind": "index", "on_time": true, "task": "T074", "tick": 61, "turnaround": 52}
+{"candidates": 14, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T074", "T078"], "tick": 61}
+{"deadline": 21, "event": "completion", "kind": "interactive", "on_time": false, "task": "T007", "tick": 61, "turnaround": 52}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T007"], "tick": 61}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 60, "task": "T011", "tick": 62}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 63, "task": "T066", "tick": 62}
+{"controller": "jev_typed", "event": "admission", "memory": 1, "memory_used": 64, "task": "T015", "tick": 62}
+{"candidates": 31, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 90, "organ": "d1-2B", "p": 0.4049921537630499}, "selected": ["T011", "T066", "T015"], "tick": 62}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 52, "organ": "d1-2B", "p": 1.0}, "selected": ["T028"], "tick": 62}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 75, "organ": "d1-2B", "p": 0.6158376414038563}, "selected": ["T085", "T062"], "tick": 62}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 83, "organ": "d1-2B", "p": 0.27578727457922936}, "selected": ["T021"], "tick": 62}
+{"candidates": 31, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 63}
+{"candidates": 3, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T011", "T015", "T066"], "tick": 63}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T085", "T062"], "tick": 63}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T021"], "tick": 63}
+{"candidates": 28, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 74, "organ": "d1-2B", "p": 0.4238469874843125}, "selected": [], "tick": 64}
+{"candidates": 3, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 56, "organ": "d1-2B", "p": 0.3476336843772713}, "selected": ["T015", "T011", "T066"], "tick": 64}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 75, "organ": "d1-2B", "p": 0.4358206093632902}, "selected": ["T085", "T078"], "tick": 64}
+{"deadline": 28, "event": "completion", "kind": "interactive", "on_time": false, "task": "T010", "tick": 64, "turnaround": 45}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 75, "organ": "d1-2B", "p": 0.39692753525390084}, "selected": ["T010"], "tick": 64}
+{"controller": "jev_typed", "event": "admission", "memory": 1, "memory_used": 64, "task": "T093", "tick": 65}
+{"candidates": 28, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T093"], "tick": 65}
+{"candidates": 3, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T015", "T011", "T066"], "tick": 65}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T085", "T078"], "tick": 65}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T028"], "tick": 65}
+{"candidates": 27, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 110, "organ": "d1-2B", "p": 0.37341196410790506}, "selected": [], "tick": 66}
+{"candidates": 4, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 59, "organ": "d1-2B", "p": 0.35164686658619604}, "selected": ["T093", "T015", "T011", "T066"], "tick": 66}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 102, "organ": "d1-2B", "p": 0.5365224374955692}, "selected": ["T085", "T062"], "tick": 66}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 76, "organ": "d1-2B", "p": 0.2922333424285215}, "selected": ["T028"], "tick": 66}
+{"candidates": 27, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 67}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 67}
+{"deadline": 118, "event": "completion", "kind": "index", "on_time": true, "task": "T062", "tick": 67, "turnaround": 58}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T085", "T062"], "tick": 67}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T028"], "tick": 67}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 63, "task": "T016", "tick": 68}
+{"controller": "jev_typed", "event": "admission", "memory": 1, "memory_used": 64, "task": "T094", "tick": 68}
+{"candidates": 27, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 80, "organ": "d1-2B", "p": 0.40522654507164374}, "selected": ["T016", "T094"], "tick": 68}
+{"candidates": 2, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T016", "T094"], "tick": 68}
+{"candidates": 14, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 94, "organ": "d1-2B", "p": 0.4622885077025952}, "selected": ["T085", "T088"], "tick": 68}
+{"deadline": 23, "event": "completion", "kind": "network", "on_time": false, "task": "T028", "tick": 68, "turnaround": 56}
+{"candidates": 11, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 88, "organ": "d1-2B", "p": 0.3351707580878122}, "selected": ["T028"], "tick": 68}
+{"controller": "jev_typed", "event": "admission", "memory": 2, "memory_used": 64, "task": "T031", "tick": 69}
+{"candidates": 27, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T031"], "tick": 69}
+{"candidates": 3, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T016", "T031", "T094"], "tick": 69}
+{"candidates": 14, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T085", "T088"], "tick": 69}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T015"], "tick": 69}
+{"candidates": 24, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 91, "organ": "d1-2B", "p": 0.3964240933574841}, "selected": [], "tick": 70}
+{"candidates": 2, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 68, "organ": "d1-2B", "p": 0.5117716974717337}, "selected": ["T031", "T016"], "tick": 70}
+{"deadline": 163, "event": "completion", "kind": "backup", "on_time": true, "task": "T085", "tick": 70, "turnaround": 60}
+{"candidates": 15, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 71, "organ": "d1-2B", "p": 0.5435699543695931}, "selected": ["T085", "T083"], "tick": 70}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 94, "organ": "d1-2B", "p": 0.20089088469558344}, "selected": ["T015"], "tick": 70}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 64, "task": "T090", "tick": 71}
+{"candidates": 24, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T090"], "tick": 71}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T016"], "tick": 71}
+{"candidates": 14, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T083", "T066"], "tick": 71}
+{"deadline": 33, "event": "completion", "kind": "interactive", "on_time": false, "task": "T015", "tick": 71, "turnaround": 52}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T015"], "tick": 71}
+{"candidates": 23, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 92, "organ": "d1-2B", "p": 0.2900857916595122}, "selected": [], "tick": 72}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 49, "organ": "d1-2B", "p": 1.0}, "selected": ["T090"], "tick": 72}
+{"deadline": 54, "event": "completion", "kind": "maintenance", "on_time": false, "task": "T091", "tick": 72, "turnaround": 54}
+{"candidates": 14, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 111, "organ": "d1-2B", "p": 0.30714060910510804}, "selected": ["T091", "T066"], "tick": 72}
+{"candidates": 11, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 104, "organ": "d1-2B", "p": 0.29799468835855947}, "selected": ["T031"], "tick": 72}
+{"controller": "jev_typed", "event": "admission", "memory": 2, "memory_used": 64, "task": "T096", "tick": 73}
+{"candidates": 23, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T096"], "tick": 73}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T096"], "tick": 73}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T066", "T078"], "tick": 73}
+{"candidates": 11, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T031"], "tick": 73}
+{"candidates": 22, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 107, "organ": "d1-2B", "p": 0.5535137415471536}, "selected": [], "tick": 74}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 55, "organ": "d1-2B", "p": 1.0}, "selected": ["T096"], "tick": 74}
+{"deadline": 152, "event": "completion", "kind": "backup", "on_time": true, "task": "T078", "tick": 74, "turnaround": 66}
+{"candidates": 14, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 97, "organ": "d1-2B", "p": 0.23798946007289698}, "selected": ["T078", "T090"], "tick": 74}
+{"candidates": 11, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 80, "organ": "d1-2B", "p": 0.2754902815811923}, "selected": ["T031"], "tick": 74}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 64, "task": "T008", "tick": 75}
+{"candidates": 22, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T008"], "tick": 75}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T008"], "tick": 75}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T090", "T066"], "tick": 75}
+{"deadline": 31, "event": "completion", "kind": "network", "on_time": false, "task": "T031", "tick": 75, "turnaround": 59}
+{"candidates": 11, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T031"], "tick": 75}
+{"controller": "jev_typed", "event": "admission", "memory": 2, "memory_used": 64, "task": "T014", "tick": 76}
+{"candidates": 21, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 95, "organ": "d1-2B", "p": 0.2541053544892266}, "selected": ["T014"], "tick": 76}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 72, "organ": "d1-2B", "p": 1.0}, "selected": ["T008"], "tick": 76}
+{"candidates": 14, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 82, "organ": "d1-2B", "p": 0.2274471269473874}, "selected": ["T096", "T088"], "tick": 76}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 82, "organ": "d1-2B", "p": 0.1843333304280735}, "selected": ["T011"], "tick": 76}
+{"candidates": 21, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 77}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T014"], "tick": 77}
+{"candidates": 14, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T096", "T088"], "tick": 77}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T011"], "tick": 77}
+{"candidates": 20, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 105, "organ": "d1-2B", "p": 0.25195697884172297}, "selected": [], "tick": 78}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 59, "organ": "d1-2B", "p": 1.0}, "selected": ["T014"], "tick": 78}
+{"candidates": 14, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 82, "organ": "d1-2B", "p": 0.2388352838280715}, "selected": ["T088", "T083"], "tick": 78}
+{"deadline": 10, "event": "completion", "kind": "interactive", "on_time": false, "task": "T004", "tick": 78, "turnaround": 78}
+{"candidates": 11, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 79, "organ": "d1-2B", "p": 0.20013209235764026}, "selected": ["T004"], "tick": 78}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 64, "task": "T029", "tick": 79}
+{"candidates": 20, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T029"], "tick": 79}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T014"], "tick": 79}
+{"deadline": 178, "event": "completion", "kind": "backup", "on_time": true, "task": "T088", "tick": 79, "turnaround": 74}
+{"candidates": 14, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T088", "T083"], "tick": 79}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T008"], "tick": 79}
+{"controller": "jev_typed", "event": "admission", "memory": 4, "memory_used": 64, "task": "T073", "tick": 80}
+{"candidates": 19, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 90, "organ": "d1-2B", "p": 0.24036512316666817}, "selected": ["T073"], "tick": 80}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 51, "organ": "d1-2B", "p": 1.0}, "selected": ["T029"], "tick": 80}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 77, "organ": "d1-2B", "p": 0.18538077111597662}, "selected": ["T093", "T075"], "tick": 80}
+{"candidates": 11, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 78, "organ": "d1-2B", "p": 0.13797067163949406}, "selected": ["T014"], "tick": 80}
+{"candidates": 19, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 81}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T029"], "tick": 81}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T093", "T075"], "tick": 81}
+{"candidates": 11, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T014"], "tick": 81}
+{"candidates": 18, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 94, "organ": "d1-2B", "p": 0.4294089102143156}, "selected": [], "tick": 82}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 64, "organ": "d1-2B", "p": 1.0}, "selected": ["T073"], "tick": 82}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 76, "organ": "d1-2B", "p": 0.1869019003056101}, "selected": ["T083", "T093"], "tick": 82}
+{"candidates": 12, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 77, "organ": "d1-2B", "p": 0.38103845183149393}, "selected": ["T029"], "tick": 82}
+{"candidates": 18, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 83}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T073"], "tick": 83}
+{"deadline": 163, "event": "completion", "kind": "backup", "on_time": true, "task": "T083", "tick": 83, "turnaround": 78}
+{"deadline": 61, "event": "completion", "kind": "maintenance", "on_time": false, "task": "T093", "tick": 83, "turnaround": 64}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T083", "T093"], "tick": 83}
+{"candidates": 12, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T029"], "tick": 83}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 63, "task": "T012", "tick": 84}
+{"candidates": 18, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 76, "organ": "d1-2B", "p": 0.5124179363965965}, "selected": ["T012"], "tick": 84}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T012"], "tick": 84}
+{"candidates": 12, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 82, "organ": "d1-2B", "p": 0.19461918061690694}, "selected": ["T094", "T075"], "tick": 84}
+{"candidates": 12, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 76, "organ": "d1-2B", "p": 0.34732635491655595}, "selected": ["T029"], "tick": 84}
+{"candidates": 18, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 85}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T012"], "tick": 85}
+{"deadline": 158, "event": "completion", "kind": "backup", "on_time": true, "task": "T075", "tick": 85, "turnaround": 84}
+{"candidates": 12, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T094", "T075"], "tick": 85}
+{"candidates": 12, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T029"], "tick": 85}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 64, "task": "T054", "tick": 86}
+{"candidates": 17, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 78, "organ": "d1-2B", "p": 0.2535912928003321}, "selected": ["T054"], "tick": 86}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 60, "organ": "d1-2B", "p": 1.0}, "selected": ["T012"], "tick": 86}
+{"candidates": 11, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 74, "organ": "d1-2B", "p": 0.15454476316912807}, "selected": ["T094", "T084"], "tick": 86}
+{"deadline": 24, "event": "completion", "kind": "network", "on_time": false, "task": "T029", "tick": 86, "turnaround": 72}
+{"candidates": 12, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 98, "organ": "d1-2B", "p": 0.3810729258326515}, "selected": ["T029"], "tick": 86}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 64, "task": "T068", "tick": 87}
+{"candidates": 17, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T068"], "tick": 87}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T012"], "tick": 87}
+{"deadline": 81, "event": "completion", "kind": "maintenance", "on_time": false, "task": "T094", "tick": 87, "turnaround": 57}
+{"deadline": 169, "event": "completion", "kind": "backup", "on_time": true, "task": "T084", "tick": 87, "turnaround": 83}
+{"candidates": 11, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T094", "T084"], "tick": 87}
+{"deadline": 31, "event": "completion", "kind": "interactive", "on_time": false, "task": "T014", "tick": 87, "turnaround": 68}
+{"candidates": 11, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T014"], "tick": 87}
+{"controller": "jev_typed", "event": "admission", "memory": 2, "memory_used": 61, "task": "T034", "tick": 88}
+{"controller": "jev_typed", "event": "admission", "memory": 2, "memory_used": 63, "task": "T095", "tick": 88}
+{"candidates": 15, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 79, "organ": "d1-2B", "p": 0.2517645203788184}, "selected": ["T034", "T095"], "tick": 88}
+{"candidates": 2, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 57, "organ": "d1-2B", "p": 0.6097369670730048}, "selected": ["T054", "T068"], "tick": 88}
+{"deadline": 78, "event": "completion", "kind": "maintenance", "on_time": false, "task": "T096", "tick": 88, "turnaround": 72}
+{"deadline": 64, "event": "completion", "kind": "maintenance", "on_time": false, "task": "T090", "tick": 88, "turnaround": 76}
+{"candidates": 9, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 94, "organ": "d1-2B", "p": 0.24651147351507072}, "selected": ["T096", "T090"], "tick": 88}
+{"candidates": 11, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 72, "organ": "d1-2B", "p": 0.17224042209448764}, "selected": ["T012"], "tick": 88}
+{"controller": "jev_typed", "event": "admission", "memory": 4, "memory_used": 62, "task": "T069", "tick": 89}
+{"controller": "jev_typed", "event": "admission", "memory": 2, "memory_used": 64, "task": "T099", "tick": 89}
+{"candidates": 15, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T069", "T099"], "tick": 89}
+{"candidates": 2, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T054", "T068"], "tick": 89}
+{"candidates": 7, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T066", "T080"], "tick": 89}
+{"candidates": 11, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T012"], "tick": 89}
+{"candidates": 11, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 76, "organ": "d1-2B", "p": 0.12675703063738106}, "selected": [], "tick": 90}
+{"candidates": 6, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 85, "organ": "d1-2B", "p": 0.2622997627123292}, "selected": ["T054", "T099", "T095", "T068"], "tick": 90}
+{"candidates": 7, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 78, "organ": "d1-2B", "p": 0.2316190240204341}, "selected": ["T080", "T087"], "tick": 90}
+{"deadline": 23, "event": "completion", "kind": "interactive", "on_time": false, "task": "T012", "tick": 90, "turnaround": 75}
+{"candidates": 11, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 79, "organ": "d1-2B", "p": 0.24402744320847694}, "selected": ["T012"], "tick": 90}
+{"controller": "jev_typed", "event": "admission", "memory": 3, "memory_used": 64, "task": "T098", "tick": 91}
+{"candidates": 11, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T098"], "tick": 91}
+{"candidates": 5, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T054", "T099", "T095", "T034"], "tick": 91}
+{"candidates": 7, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T080", "T087"], "tick": 91}
+{"deadline": 19, "event": "completion", "kind": "network", "on_time": false, "task": "T021", "tick": 91, "turnaround": 82}
+{"candidates": 10, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T021"], "tick": 91}
+{"candidates": 10, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 75, "organ": "d1-2B", "p": 0.18901689626376603}, "selected": [], "tick": 92}
+{"candidates": 5, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 79, "organ": "d1-2B", "p": 0.3248888441706367}, "selected": ["T098", "T095", "T034", "T054"], "tick": 92}
+{"candidates": 9, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 91, "organ": "d1-2B", "p": 0.4124549837055491}, "selected": ["T099", "T068"], "tick": 92}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 77, "organ": "d1-2B", "p": 0.23477149678955148}, "selected": ["T008"], "tick": 92}
+{"candidates": 10, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 93}
+{"candidates": 3, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T098", "T054", "T069"], "tick": 93}
+{"deadline": 87, "event": "completion", "kind": "maintenance", "on_time": false, "task": "T099", "tick": 93, "turnaround": 68}
+{"candidates": 9, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T099", "T068"], "tick": 93}
+{"deadline": 27, "event": "completion", "kind": "interactive", "on_time": false, "task": "T008", "tick": 93, "turnaround": 80}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T008"], "tick": 93}
+{"controller": "jev_typed", "event": "admission", "memory": 4, "memory_used": 61, "task": "T061", "tick": 94}
+{"candidates": 10, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 75, "organ": "d1-2B", "p": 0.16608409607062066}, "selected": ["T061"], "tick": 94}
+{"candidates": 2, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 71, "organ": "d1-2B", "p": 0.6468367100066569}, "selected": ["T069", "T098"], "tick": 94}
+{"candidates": 10, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 83, "organ": "d1-2B", "p": 0.13663713320594753}, "selected": ["T095", "T068"], "tick": 94}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 89, "organ": "d1-2B", "p": 0.3071955663240166}, "selected": ["T034"], "tick": 94}
+{"candidates": 10, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 95}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T098"], "tick": 95}
+{"candidates": 10, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T095", "T068"], "tick": 95}
+{"deadline": 30, "event": "completion", "kind": "network", "on_time": false, "task": "T034", "tick": 95, "turnaround": 76}
+{"candidates": 9, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T034"], "tick": 95}
+{"controller": "jev_typed", "event": "admission", "memory": 5, "memory_used": 64, "task": "T070", "tick": 96}
+{"candidates": 9, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 66, "organ": "d1-2B", "p": 0.19780510173897484}, "selected": ["T070"], "tick": 96}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 54, "organ": "d1-2B", "p": 1.0}, "selected": ["T061"], "tick": 96}
+{"deadline": 78, "event": "completion", "kind": "maintenance", "on_time": false, "task": "T095", "tick": 96, "turnaround": 76}
+{"candidates": 12, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 110, "organ": "d1-2B", "p": 0.3778303166186114}, "selected": ["T098", "T095"], "tick": 96}
+{"deadline": 21, "event": "completion", "kind": "interactive", "on_time": false, "task": "T011", "tick": 96, "turnaround": 85}
+{"candidates": 8, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 71, "organ": "d1-2B", "p": 0.21341078766970137}, "selected": ["T011"], "tick": 96}
+{"controller": "jev_typed", "event": "admission", "memory": 5, "memory_used": 64, "task": "T072", "tick": 97}
+{"candidates": 9, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T072"], "tick": 97}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T061"], "tick": 97}
+{"deadline": 83, "event": "completion", "kind": "maintenance", "on_time": false, "task": "T098", "tick": 97, "turnaround": 69}
+{"candidates": 11, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T098", "T080"], "tick": 97}
+{"candidates": 7, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T005"], "tick": 97}
+{"candidates": 7, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 66, "organ": "d1-2B", "p": 0.23163421791886307}, "selected": [], "tick": 98}
+{"candidates": 3, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 55, "organ": "d1-2B", "p": 0.3462440950245775}, "selected": ["T072", "T061", "T070"], "tick": 98}
+{"candidates": 10, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 91, "organ": "d1-2B", "p": 0.16432352964973804}, "selected": ["T069", "T073"], "tick": 98}
+{"deadline": 26, "event": "completion", "kind": "network", "on_time": false, "task": "T033", "tick": 98, "turnaround": 91}
+{"candidates": 7, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 66, "organ": "d1-2B", "p": 0.22761630632216312}, "selected": ["T033"], "tick": 98}
+{"controller": "jev_typed", "event": "admission", "memory": 4, "memory_used": 62, "task": "T064", "tick": 99}
+{"candidates": 7, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T064"], "tick": 99}
+{"candidates": 3, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T072", "T061", "T070"], "tick": 99}
+{"candidates": 10, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T069", "T073"], "tick": 99}
+{"deadline": 15, "event": "completion", "kind": "interactive", "on_time": false, "task": "T005", "tick": 99, "turnaround": 99}
+{"candidates": 6, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T005"], "tick": 99}
+{"controller": "jev_typed", "event": "admission", "memory": 5, "memory_used": 64, "task": "T071", "tick": 100}
+{"candidates": 6, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 64, "organ": "d1-2B", "p": 0.21483333226042442}, "selected": ["T071"], "tick": 100}
+{"candidates": 2, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 74, "organ": "d1-2B", "p": 0.5383106736141287}, "selected": ["T064", "T070"], "tick": 100}
+{"candidates": 12, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 78, "organ": "d1-2B", "p": 0.2210181054618142}, "selected": ["T069", "T061"], "tick": 100}
+{"candidates": 5, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 61, "organ": "d1-2B", "p": 0.34770503546178666}, "selected": ["T026"], "tick": 100}
+{"candidates": 6, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 101}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T064"], "tick": 101}
+{"candidates": 12, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T069", "T061"], "tick": 101}
+{"candidates": 5, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T026"], "tick": 101}
+{"candidates": 5, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 59, "organ": "d1-2B", "p": 0.34200084562626504}, "selected": [], "tick": 102}
+{"candidates": 2, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 53, "organ": "d1-2B", "p": 0.5273827290543553}, "selected": ["T071", "T064"], "tick": 102}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 78, "organ": "d1-2B", "p": 0.17528304540279557}, "selected": ["T061", "T068"], "tick": 102}
+{"deadline": 11, "event": "completion", "kind": "network", "on_time": false, "task": "T026", "tick": 102, "turnaround": 102}
+{"candidates": 5, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 59, "organ": "d1-2B", "p": 0.24338111735742696}, "selected": ["T026"], "tick": 102}
+{"candidates": 5, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 103}
+{"candidates": 2, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T071", "T064"], "tick": 103}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T061", "T068"], "tick": 103}
+{"deadline": 20, "event": "completion", "kind": "interactive", "on_time": false, "task": "T019", "tick": 103, "turnaround": 97}
+{"candidates": 4, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T019"], "tick": 103}
+{"controller": "jev_typed", "event": "admission", "memory": 4, "memory_used": 64, "task": "T089", "tick": 104}
+{"candidates": 5, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 58, "organ": "d1-2B", "p": 0.3339423503456708}, "selected": ["T089"], "tick": 104}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 51, "organ": "d1-2B", "p": 1.0}, "selected": ["T071"], "tick": 104}
+{"deadline": 115, "event": "completion", "kind": "index", "on_time": true, "task": "T068", "tick": 104, "turnaround": 100}
+{"candidates": 14, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 79, "organ": "d1-2B", "p": 0.14684673181959834}, "selected": ["T068", "T070"], "tick": 104}
+{"candidates": 3, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 77, "organ": "d1-2B", "p": 0.5714006882742036}, "selected": ["T022"], "tick": 104}
+{"candidates": 5, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 105}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T089"], "tick": 105}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T070", "T073"], "tick": 105}
+{"deadline": 23, "event": "completion", "kind": "network", "on_time": false, "task": "T022", "tick": 105, "turnaround": 100}
+{"candidates": 3, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T022"], "tick": 105}
+{"controller": "jev_typed", "event": "admission", "memory": 4, "memory_used": 64, "task": "T051", "tick": 106}
+{"candidates": 4, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 75, "organ": "d1-2B", "p": 0.521077717854204}, "selected": ["T051"], "tick": 106}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 66, "organ": "d1-2B", "p": 1.0}, "selected": ["T089"], "tick": 106}
+{"candidates": 14, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 77, "organ": "d1-2B", "p": 0.13370678000998443}, "selected": ["T073", "T070"], "tick": 106}
+{"candidates": 2, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 54, "organ": "d1-2B", "p": 0.543016309735009}, "selected": ["T016"], "tick": 106}
+{"candidates": 4, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 107}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T089"], "tick": 107}
+{"deadline": 111, "event": "completion", "kind": "index", "on_time": true, "task": "T073", "tick": 107, "turnaround": 96}
+{"candidates": 14, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T073", "T070"], "tick": 107}
+{"deadline": 24, "event": "completion", "kind": "interactive", "on_time": false, "task": "T016", "tick": 107, "turnaround": 95}
+{"candidates": 2, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T016"], "tick": 107}
+{"controller": "jev_typed", "event": "admission", "memory": 5, "memory_used": 62, "task": "T039", "tick": 108}
+{"candidates": 3, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 58, "organ": "d1-2B", "p": 0.3825949753354709}, "selected": ["T039"], "tick": 108}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 50, "organ": "d1-2B", "p": 1.0}, "selected": ["T051"], "tick": 108}
+{"deadline": 111, "event": "completion", "kind": "index", "on_time": true, "task": "T066", "tick": 108, "turnaround": 98}
+{"candidates": 14, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 78, "organ": "d1-2B", "p": 0.23101716179046697}, "selected": ["T066", "T070"], "tick": 108}
+{"candidates": 1, "controller": "jev_typed", "domain": "network", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 75, "organ": "d1-2B", "p": 1.0}, "selected": ["T009"], "tick": 108}
+{"controller": "jev_typed", "event": "admission", "memory": 5, "memory_used": 64, "task": "T040", "tick": 109}
+{"candidates": 3, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": ["T040"], "tick": 109}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T051"], "tick": 109}
+{"deadline": 130, "event": "completion", "kind": "index", "on_time": true, "task": "T070", "tick": 109, "turnaround": 95}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T070", "T072"], "tick": 109}
+{"deadline": 13, "event": "completion", "kind": "interactive", "on_time": false, "task": "T009", "tick": 109, "turnaround": 105}
+{"candidates": 1, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": ["T009"], "tick": 109}
+{"controller": "jev_typed", "event": "admission", "memory": 5, "memory_used": 62, "task": "T046", "tick": 110}
+{"candidates": 1, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 52, "organ": "d1-2B", "p": 1.0}, "selected": ["T046"], "tick": 110}
+{"candidates": 3, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 74, "organ": "d1-2B", "p": 0.41534668104968786}, "selected": ["T039", "T051", "T040"], "tick": 110}
+{"candidates": 12, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 89, "organ": "d1-2B", "p": 0.2457530875911881}, "selected": ["T069", "T061"], "tick": 110}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 110}
+{"candidates": 1, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 111}
+{"candidates": 3, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T039", "T051", "T040"], "tick": 111}
+{"candidates": 12, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T069", "T061"], "tick": 111}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 111}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 112}
+{"candidates": 4, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 78, "organ": "d1-2B", "p": 0.4448571673359084}, "selected": ["T039", "T051", "T040", "T046"], "tick": 112}
+{"deadline": 121, "event": "completion", "kind": "index", "on_time": true, "task": "T061", "tick": 112, "turnaround": 97}
+{"candidates": 12, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 83, "organ": "d1-2B", "p": 0.4048324378554645}, "selected": ["T069", "T061"], "tick": 112}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 112}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 113}
+{"candidates": 4, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T039", "T051", "T040", "T046"], "tick": 113}
+{"deadline": 120, "event": "completion", "kind": "index", "on_time": true, "task": "T069", "tick": 113, "turnaround": 98}
+{"candidates": 11, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T069", "T080"], "tick": 113}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 113}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 114}
+{"candidates": 4, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 66, "organ": "d1-2B", "p": 0.4372555934746713}, "selected": ["T039", "T046", "T051", "T040"], "tick": 114}
+{"candidates": 10, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 79, "organ": "d1-2B", "p": 0.17154326174697673}, "selected": ["T064", "T072"], "tick": 114}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 114}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 115}
+{"candidates": 2, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T046", "T051"], "tick": 115}
+{"candidates": 10, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T064", "T072"], "tick": 115}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 115}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 116}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 61, "organ": "d1-2B", "p": 1.0}, "selected": ["T046"], "tick": 116}
+{"deadline": 94, "event": "completion", "kind": "compile", "on_time": false, "task": "T054", "tick": 116, "turnaround": 110}
+{"candidates": 13, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 84, "organ": "d1-2B", "p": 0.20249317831513608}, "selected": ["T054", "T039"], "tick": 116}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 116}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 117}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T046"], "tick": 117}
+{"deadline": 84, "event": "completion", "kind": "compile", "on_time": false, "task": "T039", "tick": 117, "turnaround": 111}
+{"candidates": 12, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T039", "T064"], "tick": 117}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 117}
+{"controller": "jev_typed", "event": "admission", "memory": 4, "memory_used": 50, "task": "T055", "tick": 118}
+{"candidates": 1, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 56, "organ": "d1-2B", "p": 1.0}, "selected": ["T055"], "tick": 118}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 77, "organ": "d1-2B", "p": 1.0}, "selected": ["T046"], "tick": 118}
+{"deadline": 118, "event": "completion", "kind": "index", "on_time": true, "task": "T072", "tick": 118, "turnaround": 110}
+{"candidates": 11, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 82, "organ": "d1-2B", "p": 0.20692186869059898}, "selected": ["T072", "T064"], "tick": 118}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 118}
+{"candidates": 1, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 119}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T055"], "tick": 119}
+{"candidates": 10, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T064", "T071"], "tick": 119}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 119}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 120}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 88, "organ": "d1-2B", "p": 1.0}, "selected": ["T055"], "tick": 120}
+{"candidates": 11, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 88, "organ": "d1-2B", "p": 0.2685659088889064}, "selected": ["T064", "T071"], "tick": 120}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 120}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 121}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T055"], "tick": 121}
+{"candidates": 11, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T064", "T071"], "tick": 121}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 121}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 122}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 87, "organ": "d1-2B", "p": 1.0}, "selected": ["T055"], "tick": 122}
+{"deadline": 118, "event": "completion", "kind": "index", "on_time": false, "task": "T064", "tick": 122, "turnaround": 115}
+{"candidates": 11, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 87, "organ": "d1-2B", "p": 0.22158700580420385}, "selected": ["T064", "T071"], "tick": 122}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 122}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 123}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T055"], "tick": 123}
+{"deadline": 87, "event": "completion", "kind": "compile", "on_time": false, "task": "T040", "tick": 123, "turnaround": 119}
+{"candidates": 10, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T071", "T040"], "tick": 123}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 123}
+{"controller": "jev_typed", "event": "admission", "memory": 4, "memory_used": 40, "task": "T056", "tick": 124}
+{"candidates": 1, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 78, "organ": "d1-2B", "p": 1.0}, "selected": ["T056"], "tick": 124}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T056"], "tick": 124}
+{"deadline": 84, "event": "completion", "kind": "compile", "on_time": false, "task": "T051", "tick": 124, "turnaround": 119}
+{"candidates": 10, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 78, "organ": "d1-2B", "p": 0.20285825139599903}, "selected": ["T071", "T051"], "tick": 124}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 124}
+{"candidates": 1, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 125}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T056"], "tick": 125}
+{"candidates": 9, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T071", "T055"], "tick": 125}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 125}
+{"controller": "jev_typed", "event": "admission", "memory": 4, "memory_used": 40, "task": "T058", "tick": 126}
+{"candidates": 1, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 85, "organ": "d1-2B", "p": 1.0}, "selected": ["T058"], "tick": 126}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 85, "organ": "d1-2B", "p": 1.0}, "selected": ["T056"], "tick": 126}
+{"deadline": 129, "event": "completion", "kind": "index", "on_time": true, "task": "T071", "tick": 126, "turnaround": 122}
+{"deadline": 95, "event": "completion", "kind": "compile", "on_time": false, "task": "T046", "tick": 126, "turnaround": 120}
+{"candidates": 9, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 85, "organ": "d1-2B", "p": 0.24973544177878718}, "selected": ["T071", "T046"], "tick": 126}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 126}
+{"candidates": 1, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 127}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T056"], "tick": 127}
+{"candidates": 7, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T055", "T089"], "tick": 127}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 127}
+{"controller": "jev_typed", "event": "admission", "memory": 4, "memory_used": 34, "task": "T057", "tick": 128}
+{"candidates": 1, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 104, "organ": "d1-2B", "p": 1.0}, "selected": ["T057"], "tick": 128}
+{"candidates": 2, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 104, "organ": "d1-2B", "p": 0.517884304552252}, "selected": ["T058", "T056"], "tick": 128}
+{"candidates": 7, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 104, "organ": "d1-2B", "p": 0.20762245239350144}, "selected": ["T055", "T080"], "tick": 128}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 128}
+{"candidates": 1, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 129}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T058"], "tick": 129}
+{"deadline": 105, "event": "completion", "kind": "link", "on_time": false, "task": "T055", "tick": 129, "turnaround": 129}
+{"candidates": 7, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T055", "T080"], "tick": 129}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 129}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 130}
+{"candidates": 2, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 79, "organ": "d1-2B", "p": 0.5414744827166798}, "selected": ["T057", "T058"], "tick": 130}
+{"candidates": 7, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 79, "organ": "d1-2B", "p": 0.25897232603985154}, "selected": ["T089", "T056"], "tick": 130}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 130}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 131}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T057"], "tick": 131}
+{"candidates": 7, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T089", "T056"], "tick": 131}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 131}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 132}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 76, "organ": "d1-2B", "p": 1.0}, "selected": ["T057"], "tick": 132}
+{"deadline": 105, "event": "completion", "kind": "link", "on_time": false, "task": "T056", "tick": 132, "turnaround": 132}
+{"candidates": 8, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 76, "organ": "d1-2B", "p": 0.2509075900122854}, "selected": ["T058", "T056"], "tick": 132}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 132}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 133}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 133}
+{"deadline": 105, "event": "completion", "kind": "link", "on_time": false, "task": "T058", "tick": 133, "turnaround": 133}
+{"candidates": 7, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T058", "T089"], "tick": 133}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 133}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 134}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 134}
+{"candidates": 7, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 69, "organ": "d1-2B", "p": 0.19976353485581602}, "selected": ["T080", "T089"], "tick": 134}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 134}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 135}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 135}
+{"candidates": 7, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T080", "T089"], "tick": 135}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 135}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 136}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 136}
+{"deadline": 161, "event": "completion", "kind": "backup", "on_time": true, "task": "T080", "tick": 136, "turnaround": 134}
+{"candidates": 7, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 65, "organ": "d1-2B", "p": 0.2725415996190039}, "selected": ["T089", "T080"], "tick": 136}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 136}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 137}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 137}
+{"candidates": 6, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T089", "T087"], "tick": 137}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 137}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 138}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 138}
+{"candidates": 6, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 78, "organ": "d1-2B", "p": 0.22779981602281138}, "selected": ["T087", "T082"], "tick": 138}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 138}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 139}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 139}
+{"candidates": 6, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T087", "T082"], "tick": 139}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 139}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 140}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 140}
+{"candidates": 6, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 61, "organ": "d1-2B", "p": 0.2331898266617255}, "selected": ["T082", "T089"], "tick": 140}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 140}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 141}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 141}
+{"deadline": 158, "event": "completion", "kind": "backup", "on_time": true, "task": "T089", "tick": 141, "turnaround": 136}
+{"candidates": 6, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T082", "T089"], "tick": 141}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 141}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 142}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 142}
+{"candidates": 5, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 69, "organ": "d1-2B", "p": 0.30719915360760613}, "selected": ["T087", "T077"], "tick": 142}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 142}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 143}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 143}
+{"candidates": 5, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T087", "T077"], "tick": 143}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 143}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 144}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 144}
+{"candidates": 5, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 52, "organ": "d1-2B", "p": 0.27971479295013685}, "selected": ["T082", "T087"], "tick": 144}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 144}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 145}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 145}
+{"deadline": 167, "event": "completion", "kind": "backup", "on_time": true, "task": "T087", "tick": 145, "turnaround": 143}
+{"candidates": 5, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T082", "T087"], "tick": 145}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 145}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 146}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 146}
+{"deadline": 176, "event": "completion", "kind": "backup", "on_time": true, "task": "T077", "tick": 146, "turnaround": 143}
+{"candidates": 4, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 55, "organ": "d1-2B", "p": 0.38802770187090907}, "selected": ["T077", "T082"], "tick": 146}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 146}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 147}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 147}
+{"deadline": 166, "event": "completion", "kind": "backup", "on_time": true, "task": "T082", "tick": 147, "turnaround": 144}
+{"candidates": 3, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T082", "T079"], "tick": 147}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 147}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 148}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 148}
+{"candidates": 2, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 69, "organ": "d1-2B", "p": 0.683226828642651}, "selected": ["T079", "T057"], "tick": 148}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 148}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 149}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 149}
+{"candidates": 2, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T079", "T057"], "tick": 149}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 149}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 150}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 150}
+{"deadline": 105, "event": "completion", "kind": "link", "on_time": false, "task": "T057", "tick": 150, "turnaround": 150}
+{"candidates": 2, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 75, "organ": "d1-2B", "p": 0.7119071916544516}, "selected": ["T079", "T057"], "tick": 150}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 150}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 151}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 151}
+{"candidates": 1, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T079"], "tick": 151}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 151}
+{"controller": "jev_typed", "event": "admission", "memory": 5, "memory_used": 7, "task": "T059", "tick": 152}
+{"candidates": 1, "controller": "jev_typed", "domain": "admit", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 53, "organ": "d1-2B", "p": 1.0}, "selected": ["T059"], "tick": 152}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T059"], "tick": 152}
+{"candidates": 1, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 53, "organ": "d1-2B", "p": 1.0}, "selected": ["T079"], "tick": 152}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 152}
+{"candidates": 1, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 153}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T059"], "tick": 153}
+{"candidates": 1, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T079"], "tick": 153}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 153}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 154}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 179, "organ": "d1-2B", "p": 1.0}, "selected": ["T059"], "tick": 154}
+{"candidates": 1, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 179, "organ": "d1-2B", "p": 1.0}, "selected": ["T079"], "tick": 154}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 154}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 155}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": ["T059"], "tick": 155}
+{"candidates": 1, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T079"], "tick": 155}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 155}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 156}
+{"candidates": 1, "controller": "jev_typed", "domain": "cpu", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 56, "organ": "d1-2B", "p": 1.0}, "selected": ["T059"], "tick": 156}
+{"deadline": 174, "event": "completion", "kind": "backup", "on_time": true, "task": "T079", "tick": 156, "turnaround": 152}
+{"candidates": 1, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 56, "organ": "d1-2B", "p": 1.0}, "selected": ["T079"], "tick": 156}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 156}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 157}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 157}
+{"candidates": 1, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T059"], "tick": 157}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 157}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 158}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 158}
+{"candidates": 1, "controller": "jev_typed", "domain": "disk", "event": "decision", "organ_status": {"fallback_reason": null, "latency_ms": 66, "organ": "d1-2B", "p": 1.0}, "selected": ["T059"], "tick": 158}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 158}
+{"candidates": 0, "controller": "jev_typed", "domain": "admit", "event": "decision", "selected": [], "tick": 159}
+{"candidates": 0, "controller": "jev_typed", "domain": "cpu", "event": "decision", "selected": [], "tick": 159}
+{"deadline": 125, "event": "completion", "kind": "tests", "on_time": false, "task": "T059", "tick": 159, "turnaround": 159}
+{"candidates": 1, "controller": "jev_typed", "domain": "disk", "event": "decision", "selected": ["T059"], "tick": 159}
+{"candidates": 0, "controller": "jev_typed", "domain": "network", "event": "decision", "selected": [], "tick": 159}
+{"completed": 100, "controller": "jev_typed", "cpu_utilisation": 0.5328, "deadline_misses": 48, "deadlock_ticks": 0, "disk_utilisation": 0.9156, "event": "episode_summary", "makespan": 160, "mean_turnaround": 67.78, "network_utilisation": 0.6813, "organ_census": {"d1_answered": 256, "d1_post_calls": 244, "degrade_retries": 0, "fallback": 0, "fallback_by_reason": {}, "total_decisions": 256}, "p95_interactive_turnaround": 99, "seed": 4403, "simulation_seconds": 20.1381, "total": 100, "unfinished": [], "weighted_completion_cost": 41726}

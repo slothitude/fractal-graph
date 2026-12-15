@@ -1,0 +1,234 @@
+{
+  "core_policies": {
+    "P1_traditional": {
+      "cost": {
+        "mean_wall_seconds": 0.3355,
+        "total_d1_calls": 0
+      },
+      "deadline_misses": 39.5,
+      "decisions_per_sec": 1978.66,
+      "ece": null,
+      "escalation_rate": 0.0,
+      "families": [
+        "standard-100"
+      ],
+      "jain_fairness": 0.713,
+      "label": "P1 traditional",
+      "mean_turnaround": 60.81,
+      "n_episodes": 4,
+      "organ_census": null,
+      "p50_interactive": 20.5,
+      "p95_interactive": 84.0,
+      "policy": "P1_traditional",
+      "seeds": [
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "source_files": [
+        "results_live_baseline_seed4400.json",
+        "results_live_baseline_seed4401.json",
+        "results_live_baseline_seed4402.json",
+        "results_live_baseline_seed4403.json"
+      ]
+    },
+    "P4_d1_2B": {
+      "cost": {
+        "mean_wall_seconds": 19.4512,
+        "total_d1_calls": 933
+      },
+      "deadline_misses": 48.75,
+      "decisions_per_sec": 32.24,
+      "ece": null,
+      "escalation_rate": 0.0,
+      "families": [
+        "standard-100"
+      ],
+      "jain_fairness": 0.719,
+      "label": "P4 d1-2B (reference; LIVE: census 952/952 answered)",
+      "mean_turnaround": 63.608,
+      "n_episodes": 4,
+      "organ_census": {
+        "answered_fraction": 1.0,
+        "d1_answered": 952,
+        "fallback": 0,
+        "fallback_by_reason": {},
+        "total_decisions": 952,
+        "verdict": "LIVE"
+      },
+      "p50_interactive": 41.0,
+      "p95_interactive": 78.75,
+      "policy": "P4_d1_2B",
+      "seeds": [
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "source_files": [
+        "results_live_d12b_liverun_seed4400.json",
+        "results_live_d12b_liverun_seed4401.json",
+        "results_live_d12b_liverun_seed4402.json",
+        "results_live_d12b_liverun_seed4403.json"
+      ]
+    },
+    "jev_cold": {
+      "cost": {
+        "mean_wall_seconds": 0.4637,
+        "total_d1_calls": 0
+      },
+      "deadline_misses": 32.0,
+      "decisions_per_sec": 1618.85,
+      "ece": null,
+      "escalation_rate": 0.0,
+      "families": [
+        "standard-100"
+      ],
+      "jain_fairness": 0.6839,
+      "label": "jev_cold (heuristic)",
+      "mean_turnaround": 61.383,
+      "n_episodes": 4,
+      "organ_census": null,
+      "p50_interactive": 15.5,
+      "p95_interactive": 25.0,
+      "policy": "jev_cold",
+      "seeds": [
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "source_files": [
+        "results_live_baseline_seed4400.json",
+        "results_live_baseline_seed4401.json",
+        "results_live_baseline_seed4402.json",
+        "results_live_baseline_seed4403.json"
+      ]
+    },
+    "jev_warm": {
+      "cost": {
+        "mean_wall_seconds": 0.8746,
+        "total_d1_calls": 0
+      },
+      "deadline_misses": 32.5,
+      "decisions_per_sec": 838.38,
+      "ece": null,
+      "escalation_rate": 0.0,
+      "families": [
+        "standard-100"
+      ],
+      "jain_fairness": 0.689,
+      "label": "jev_warm (heuristic)",
+      "mean_turnaround": 61.765,
+      "n_episodes": 4,
+      "organ_census": null,
+      "p50_interactive": 18.5,
+      "p95_interactive": 35.75,
+      "policy": "jev_warm",
+      "seeds": [
+        4400,
+        4401,
+        4402,
+        4403
+      ],
+      "source_files": [
+        "results_live_baseline_seed4400.json",
+        "results_live_baseline_seed4401.json",
+        "results_live_baseline_seed4402.json",
+        "results_live_baseline_seed4403.json"
+      ]
+    }
+  },
+  "deltas": {
+    "P1_traditional": {
+      "bootstrap_ci": {
+        "ci_high": 18.0,
+        "ci_low": -7.5,
+        "level": 0.95,
+        "mean": 5.25,
+        "resamples": 10000,
+        "seed": 0
+      },
+      "metric": "p95_interactive_turnaround vs P4_d1_2B",
+      "per_seed_delta": {
+        "4400": -3.0,
+        "4401": 23.0,
+        "4402": 13.0,
+        "4403": -12.0
+      },
+      "sign_test": {
+        "losses": 2,
+        "n": 4,
+        "p_two_sided": 1.0,
+        "ties": 0,
+        "wins": 2
+      }
+    },
+    "jev_cold": {
+      "bootstrap_ci": {
+        "ci_high": -43.5,
+        "ci_low": -64.0,
+        "level": 0.95,
+        "mean": -53.75,
+        "resamples": 10000,
+        "seed": 0
+      },
+      "metric": "p95_interactive_turnaround vs P4_d1_2B",
+      "per_seed_delta": {
+        "4400": -60.0,
+        "4401": -39.0,
+        "4402": -48.0,
+        "4403": -68.0
+      },
+      "sign_test": {
+        "losses": 4,
+        "n": 4,
+        "p_two_sided": 0.125,
+        "ties": 0,
+        "wins": 0
+      }
+    },
+    "jev_warm": {
+      "bootstrap_ci": {
+        "ci_high": -33.0,
+        "ci_low": -55.25,
+        "level": 0.95,
+        "mean": -43.0,
+        "resamples": 10000,
+        "seed": 0
+      },
+      "metric": "p95_interactive_turnaround vs P4_d1_2B",
+      "per_seed_delta": {
+        "4400": -44.0,
+        "4401": -35.0,
+        "4402": -31.0,
+        "4403": -62.0
+      },
+      "sign_test": {
+        "losses": 4,
+        "n": 4,
+        "p_two_sided": 0.125,
+        "ties": 0,
+        "wins": 0
+      }
+    }
+  },
+  "excluded_rows": [],
+  "experiment": "SPEC-32 flagship 4-policy comparison (shared-seed core)",
+  "notes": [
+    "Canon-imprecision correction (SPEC-32 \u00a72 gap 2, fixed by M1): the earlier claim 'p95 interactive 21-31 vs baseline ~70' compared unshared seed families \u2014 the d1 rows ran seeds 4400-4403 while the baseline rows ran 4100-4104 \u2014 and '~70' was imprecise: traditional's measured p95 interactive on its own family is 74-93 (aggregate 83.6) and qwen4's is 40 (mean turnaround 71.01, the probable source of '~70'). Every core-table row below now shares seeds 4400-4403.",
+    "VERIFIED-LIVE provenance (SPEC-32 headline run, 2026-12-15): LIVE d1-2B via /v1/systemone drove the gym's jev_typed controller on the shared flagship family 4400-4403 at the PREREGISTERED FULL-SWEEP horizon (max_ticks=500, the Simulator default every historical row used; preregistration ledger_liverun/preregistration.json). The endpoint was resident and warm (probe: 128/36/72 ms per one-forward-pass decision, output_tokens 0); pace 19.2-20.2 s per 100-task episode.",
+    "CENSUS (the fraud-catching law): seed 4400 d1_answered 231/fallback 0; seed 4401 231/0; seed 4402 234/0; seed 4403 256/0 \u2014 952/952 domain decisions answered by d1-2B (100.0%, verdict LIVE on every episode), degrade_retries 0, fallback_by_reason {} everywhere. The ledgers' organ_status blocks match the census exactly (231/231/234/256 blocks, every one naming organ d1-2B); replayed cached decisions carry no organ_status by design.",
+    "HEADLINE (exact admissible wording): 'On the shared flagship seeds 4400-4403 at the preregistered full-sweep horizon, a verified-live d1-2B organ (fallback=0 across all four complete episodes) answers every scheduling decision itself and completes 100/100 tasks per episode; its mean p95 interactive turnaround (78.75) is nominally below traditional's (84.00) but the per-seed delta CI straddles zero (2W/2L) \u2014 NOT separable as a win on this family \u2014 and its deadline misses are worse (mean 48.75 vs 39.50).' Any stronger 'beats baseline' sentence remains inadmissible without a wider seed family.",
+    "SEAGATE-ERA comparison (the M1 finding, now proven live): the legacy rows cited as 'p95 interactive 21-31' (results_live_d12b_typed.json + seed4401-4403) carry NO census and are byte-identical to the jev_cold fallback trajectories \u2014 they were never live d1. The verified-live d1-2B rows measure p95i [82, 60, 74, 99] (mean 78.75) vs those fallback rows [22, 21, 26, 31] (mean 25.00): real live d1 scheduling behaviour differs from the cold heuristic it had silently degenerated to; the legacy numbers describe jev_cold, not the organ.",
+    "Historical rows untouched: the cited flagship_table.md (and its result files) are unchanged evidence; this verified-live table is a NEW artifact (flagship_table_verified_live.md/.json) built by the same machinery from results_live_d12b_liverun_seed4400-4403.json + the M1 shared-seed baselines."
+  ],
+  "reference_rows": [],
+  "shared_seeds": [
+    4400,
+    4401,
+    4402,
+    4403
+  ]
+}

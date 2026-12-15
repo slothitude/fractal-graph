@@ -1,0 +1,52 @@
+{
+  "abort_rule": "if llama-swap churn returns mid-run (repeated 60 s timeouts / reload stalls visible in pace), abort the affected seed, rename its ledger PARTIAL_ABORTED_churn (the established convention), and report the honest partial \u2014 no substitution seeds, no retries beyond the runner's own built-in degrade retry",
+  "census_law": "every scored episode records organ_census (d1_answered / fallback / fallback_by_reason) and organ_verdict; every ledger decision carries an organ_status block naming the organ that answered",
+  "comparison_anchors": {
+    "P1_traditional_p95i_per_seed": [
+      79,
+      83,
+      87,
+      87
+    ],
+    "jev_cold_p95i_per_seed": [
+      22,
+      21,
+      26,
+      31
+    ],
+    "jev_warm_p95i_per_seed": [
+      38,
+      25,
+      43,
+      37
+    ],
+    "seagate_legacy_d1_p95i_per_seed_fallback": [
+      22,
+      21,
+      26,
+      31
+    ]
+  },
+  "created_ts": 1797311281.9571166,
+  "decision_interval": 2,
+  "endpoint": "http://192.168.0.33:8180",
+  "gpu_law": "inference consumption only \u2014 no llama-swap config change, no manual load/unload, no queue work",
+  "headline_rule": "the 'beats baseline' claim is admissible ONLY if the census shows d1_answered == total_decisions (fallback=0) across all four COMPLETE episodes (100/100 tasks, makespan under the horizon). Otherwise the honest partial is reported (X% answered, episodes incomplete) with NO superiority wording. Any admissible claim must cite the flagship_table bootstrap CI + sign test (SPEC-32 acceptance 4).",
+  "horizon_reason": "FULL SWEEP preregistered, NOT the bounded-24 E1 convention: probed 2026-12-15 06:50 and d1-2B is RESIDENT on llama-swap (/v1/models status loaded) with the systemone lane answering one-forward-pass decisions at 128/36/72 ms (output_tokens 0). The historical stall blocker (ttl -1 reload 15s-4.6min per call after idle) is absent right now, so the flagship recipe's own horizon (jev_os_gym.Simulator max_ticks=500, the horizon every historical evidence row used) is the preregistered horizon.",
+  "max_ticks": 500,
+  "model": "d1-2B",
+  "new_files_only": "results_live_d12b_liverun_seed<seed>.json + ledger_liverun/jev_typed_seed<seed>.jsonl + ledger_liverun/jev_warm_persistent.jsonl (fresh) + flagship_table_verified_live.md/.json; every existing evidence file stays untouched",
+  "organ": "d1-2B via /v1/systemone (the gym's jev_typed controller, LIVE)",
+  "runner": "run_m1_liverun.py (defaults)",
+  "seeds": [
+    4400,
+    4401,
+    4402,
+    4403
+  ],
+  "shared_seed_family_note": "the SAME family the M1 baselines ran (results_live_baseline_seed4400-4403.json); legacy seagate-era d1 rows (results_live_d12b_typed.json + seed4401-4403) are proven jev_cold fallback trajectories (byte-identical M1 finding) and are comparison notes only, never cells",
+  "spec": "SPEC-32 verified-live flagship headline run (the census decides)",
+  "tasks_per_episode": 100,
+  "warm_ledger_note": "ledger_liverun/jev_warm_persistent.jsonl (3 warmup episodes from the aborted 2026-12-15 02:09 attempt) renamed to jev_warm_persistent_ATTEMPT1_ABORTED.jsonl before this run so the warm history is byte-identical in recipe to ledger_m1 (exactly 3 warmup workloads, seeds 104400-104402). Rename preserves bytes; nothing deleted. jev_typed's fallback is the COLD heuristic and d1 is memoryless across calls, so warm-ledger content cannot affect scored-episode outcomes either way.",
+  "warmup_episodes": 3
+}

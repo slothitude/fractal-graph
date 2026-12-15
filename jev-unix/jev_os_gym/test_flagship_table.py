@@ -256,9 +256,27 @@ def test_policy_row_merges_census_and_renders_live_column(tmp_path):
     assert table["core_policies"]["P1_traditional"]["organ_census"] is None
     text = ft.render_markdown(table)
     assert "681/701=97.1% LIVE" in text
+    assert "-> LIVE" in text
     assert "Fallback census" in text
     assert "reasons: filtered=4, timeout=16" in text
-    assert "-> LIVE" in text
+
+
+def test_census_relabels_the_legacy_parenthetical(tmp_path):
+    """The 'LEGACY = proven jev_cold fallback' parenthetical described the
+    pre-instrumentation P4 evidence; a row whose census verdict says LIVE (or
+    MIXED) must not wear it — the label follows the census. No-census rows
+    (all historical evidence) keep the stored label byte-identically."""
+    legacy = ft.build_table(ft.collect_results([
+        _result_file(tmp_path / "d1.json", "jev_typed", 4400, 22, 61.55)]))
+    assert "LEGACY = proven jev_cold fallback" in \
+        legacy["core_policies"]["P4_d1_2B"]["label"]
+    live = ft.build_table(ft.collect_results([
+        _with_census(tmp_path / "live.json", "jev_typed", 4400, 82, 62.5,
+                     {"d1_answered": 231, "fallback": 0,
+                      "total_decisions": 231})]))
+    label = live["core_policies"]["P4_d1_2B"]["label"]
+    assert "LIVE: census 231/231 answered" in label
+    assert "LEGACY" not in label
 
 
 def test_fell_back_census_renders_verdict_not_live(tmp_path):

@@ -106,7 +106,10 @@ bash build_windows.sh        # or: build_windows.cmd from cmd.exe / double-click
   verified 2026-12-15): `numbat-telegramd`, `telegramd_stub`, and the offline
   suites all build against the **pinned vendored json-c**
   (`vendor/build_jsonc.sh` — json-c 0.19, tag `json-c-0.19-20260627`,
-  sha256 `37ad02...4e26de`, static `libjson-c.a`, binaries gitignored).
+  sha256 `37ad02...4e26de`, static `libjson-c.a`, binaries gitignored). The
+  SPEC-38 M5 C-client leg (`test_c_vectors.c` + the vendored oracle copy at
+  `fixtures/c-vectors.jsonl`) builds and grades here too — loopback sockets
+  via `tgsock.c`, so it needs no libcurl.
 - **The kernel is POSIX-only.** `runner.c` forks and runs `/bin/sh -c`; there
   is no Windows runner, so a `numbat.exe` link line would not link. Reported,
   not fixed (boundary law — a separate future decision). `d1decider.c` and
@@ -129,12 +132,16 @@ Both legs always rebuild first (a stale binary never grades itself).
 0 FAIL** — 46 kernel (sha256 FIPS vectors, denylist/shape/classify/policy,
 ledger self-hash) + 44 telegram organ payload builders + 234 daemon checks
 (startup gates, auth, binding, tiers, replays, sockets, fake tdjson, ledger
-legs) + 36 kernel-client checks, including the POSIX-only spawn gates.
+legs) + 36 kernel-client checks, including the POSIX-only spawn gates. The
+SPEC-38 M5 c-vectors leg below adds **15 more** (14 binary checks + 1
+oracle-drift cmp) — graded green on Rog's MinGW; the Lappy re-grade is the
+same sources and is pending a Lappy pass.
 
 **Windows** (`bash build_windows.sh`, Rog MinGW — the same tree, 2026-12-15):
-**329 PASS, 0 FAIL** + the real-tdjson smoke — 46 + 44 + 230 (daemon; the
+**344 PASS, 0 FAIL** + the real-tdjson smoke — 46 + 44 + 230 (daemon; the
 spawn gates SKIP honestly) + 9 kernel-client law checks (spawn gates SKIP
-honestly), and `tdjson_smoke` loads the vendored `tdjson.dll` for real
+honestly) + **15 c-vectors checks** (14 in `test_c_vectors` + 1 fixture-vs-
+oracle cmp), and `tdjson_smoke` loads the vendored `tdjson.dll` for real
 ("loaded: all five tdjson entry points resolved", TDLib **1.8.71**).
 
 Everything runs offline: fake tdjson + real local sockets + injected clock;
@@ -142,6 +149,26 @@ no test touches the network and nothing executes outside a temp sandbox. The
 live Telegram path is owner-gated — M0-M6 need no credentials at all, and the
 organ suite prints `SKIP: tdjson not present` and asserts fail-closed when the
 library is absent.
+
+## SPEC-38 M5 — the C client leg (the Python-sealed c-vectors oracle)
+
+The M5 gate: "C client round-trips a Python-sealed envelope and verifies the
+signature in C (byte-identical canonical JSON)". `test_c_vectors.c` is that
+proof, offline, per key family (task key + authority token):
+
+| File | What it does |
+|---|---|
+| `test_c_vectors.c` | re-serializes each pinned envelope minus its signature into the canonical bytes (`test_c_vectors.c`'s own serializer: sorted keys, compact separators, non-ASCII raw, CPython shortest-repr floats) and requires **byte equality** with the vector's `canonical_json`; recomputes `envelope_hash = sha256(bytes)` and `signature = sha256(bytes ‖ key_bytes)` with the kernel's own `sha256.c`; flips one body byte (hash AND signature must break) and re-signs with the other family's key (must not verify); then round-trips the sealed envelope over loopback `POST /v1/messages HTTP/1.1` to a stub receiver that re-parses the WIRE bytes, rebuilds the canonical bytes from those alone, re-verifies hash + signature, and answers `202 {"ok":true,...}` per SPEC-38 §3.2 |
+| `fixtures/c-vectors.jsonl` | a byte-identical copy of `../numbat-protocol/c-vectors.jsonl` — **the Python-sealed oracle and single source of truth; C never regenerates it**. Both suite scripts `cmp` the copy against the oracle when that tree is beside this one and FAIL on drift, so the fixture cannot rot silently; with the oracle tree absent the suite says so in a NOTE and still grades the staged fixture; with the fixture absent the suite prints an honest SKIP and the leg does NOT run |
+
+Where it runs: the wire leg rides the kernel's own `tgsock.c` shim (loopback
+TCP, ephemeral port, one process — the request fits the socket buffers, so a
+`select()` loop plays the receiver) because the MinGW toolchain ships no
+libcurl; on Linux the same `selftest.sh` line builds it against the distro
+json-c. The signature scheme replicated is `protocol.py`'s exactly: a plain
+keyed sha256 (`sha256(canonical body bytes ‖ key utf-8 bytes)`, hex lower —
+NOT HMAC), key = the raw bytes of the family key, hex-encoded in the vector
+file, never on the wire.
 
 ## M7 — live fire (owner)
 

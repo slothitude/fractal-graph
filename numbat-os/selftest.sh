@@ -13,7 +13,7 @@ cd "$(dirname "$0")"
 FAIL=0
 
 # always rebuild — a stale binary must never grade itself
-rm -f ./selftest ./numbat_stub ./test_telegram
+rm -f ./selftest ./numbat_stub ./test_telegram ./test_c_vectors
 gcc -O2 -Wall -DNUMBAT_SELFTEST_MAIN -o selftest \
     sha256.c gate.c ledger.c selftest.c || FAIL=1
 gcc -O2 -Wall -DNUMBAT_TELEGRAM_TEST -o test_telegram \
@@ -77,6 +77,43 @@ gcc -O2 -Wall -DNUMBAT_TGDCLIENT_TEST -o test_tgdclient \
     tgdclient.c tgsock.c test_tgdclient.c sha256.c $TG_TEST_LIBS || FAIL=1
 echo "== kernel telegramd-client checks (SPEC-37 M5) =="
 [ -x ./test_tgdclient ] && ./test_tgdclient || FAIL=1
+
+# --- SPEC-38 M5: the C-CLIENT leg — the kernel independently reproduces the
+# Python-sealed envelopes in qa/numbat-protocol/c-vectors.jsonl (byte-identical
+# canonical JSON, recomputed sha256 envelope_hash + signature), rejects a
+# one-byte tamper and a wrong-family key, and round-trips the sealed envelope
+# over loopback HTTP POST /v1/messages to a stub receiver that re-verifies.
+# The staged fixture fixtures/c-vectors.jsonl is a byte-identical copy of the
+# oracle — the single source of truth, Python-sealed, NEVER regenerated from
+# C — and is cmp-checked against it here so it cannot rot silently.
+rm -f ./test_c_vectors
+case "$(uname -s)" in
+    MINGW*|MSYS*|CYGWIN*)
+        CVEC_INC="-Ivendor/jsonc/include"
+        CVEC_LIB="-Lvendor/jsonc/lib -ljson-c -lws2_32 -lm";;
+    *) CVEC_INC=""; CVEC_LIB="-ljson-c -lm -ldl";;
+esac
+gcc -O2 -Wall -o test_c_vectors test_c_vectors.c sha256.c tgsock.c \
+    $CVEC_INC $CVEC_LIB || FAIL=1
+echo "== kernel c-vectors checks (SPEC-38 M5: C client vs the Python-sealed oracle) =="
+if [ ! -x ./test_c_vectors ]; then
+    echo "SKIP: test_c_vectors did not build — the C M5 leg did NOT run"
+    FAIL=1
+elif [ ! -f fixtures/c-vectors.jsonl ]; then
+    echo "SKIP: fixtures/c-vectors.jsonl absent — the Python-sealed oracle is not staged; the C M5 leg did NOT run"
+else
+    if [ -f ../numbat-protocol/c-vectors.jsonl ]; then
+        if cmp -s fixtures/c-vectors.jsonl ../numbat-protocol/c-vectors.jsonl; then
+            echo "PASS  c-vectors fixture is byte-identical to the oracle qa/numbat-protocol/c-vectors.jsonl"
+        else
+            echo "FAIL: fixtures/c-vectors.jsonl drifted from qa/numbat-protocol/c-vectors.jsonl — re-copy the oracle; never regenerate it from C"
+            FAIL=1
+        fi
+    else
+        echo "NOTE: qa/numbat-protocol/c-vectors.jsonl is not beside this tree — the oracle drift check is skipped (the staged fixture is still graded)"
+    fi
+    ./test_c_vectors fixtures/c-vectors.jsonl || FAIL=1
+fi
 
 # --- SPEC-37 owner gate 1 evidence: the credential-free tdjson load smoke.
 # Builds everywhere (tg_ops_dl.c needs no json-c); RUNS only when a real

@@ -319,9 +319,21 @@ def _policy_row(policy: str, prows: list[dict[str, Any]]) -> dict[str, Any]:
     # unknown stays unknown: no d1_calls recorded anywhere -> None, not 0
     d1_calls = sum(d1_values) if d1_values else None
     census = merge_census([r.get("organ_census") for r in prows])
+    # The LEGACY parenthetical described the pre-instrumentation evidence
+    # (every P4 row then was a proven jev_cold fallback trajectory). A policy
+    # whose merged census verdict says otherwise must not wear it: the census
+    # decides live-vs-fallback, so the label follows the census. Rows with no
+    # census (all historical evidence) keep the stored label byte-identically.
+    label = POLICY_LABELS.get(policy, policy)
+    if census and census.get("verdict") in ("LIVE", "MIXED"):
+        label = label.replace(
+            "LEGACY = proven jev_cold fallback",
+            "%s: census %d/%d answered" % (census["verdict"],
+                                           census["d1_answered"],
+                                           census["total_decisions"]))
     return {
         "policy": policy,
-        "label": POLICY_LABELS.get(policy, policy),
+        "label": label,
         "seeds": seeds,
         "families": families,
         "p95_interactive": round(p95i, 3) if p95i is not None else None,

@@ -1,0 +1,84 @@
+{
+  "experiment": "JEV-OS Gym v0.2",
+  "spec": "SPEC-32 evidence fix: live d1-2B re-run (family [4400])",
+  "tasks_per_episode": 100,
+  "episodes": 1,
+  "seed_start": 4400,
+  "warmup_episodes": 3,
+  "decision_interval": 2,
+  "endpoint": "http://192.168.0.33:8180",
+  "model": "d1-2B",
+  "shared_seed_family": [
+    4400
+  ],
+  "ledger_dir": "ledger_liverun",
+  "organ_provenance": true,
+  "results": [
+    {
+      "controller": "jev_typed",
+      "seed": 4400,
+      "completed": 100,
+      "total": 100,
+      "makespan": 155,
+      "weighted_completion_cost": 37482,
+      "deadline_misses": 46,
+      "mean_turnaround": 62.5,
+      "p95_interactive_turnaround": 82,
+      "cpu_utilisation": 0.5484,
+      "disk_utilisation": 0.9323,
+      "network_utilisation": 0.5871,
+      "unfinished": [],
+      "simulation_seconds": 19.2221,
+      "deadlock_ticks": 0,
+      "organ_census": {
+        "d1_answered": 231,
+        "fallback": 0,
+        "fallback_by_reason": {},
+        "total_decisions": 231,
+        "d1_post_calls": 226,
+        "degrade_retries": 0
+      },
+      "policy": "P4_d1_2B",
+      "workload_family": "standard-100",
+      "decision_stats": {
+        "tasks_completed": 100,
+        "turnaround": {
+          "n": 100,
+          "mean": 62.5,
+          "p50": 59.0,
+          "p95": 138.0
+        },
+        "turnaround_interactive": {
+          "n": 20,
+          "mean": 43.65,
+          "p50": 40.0,
+          "p95": 82.0
+        },
+        "jain_fairness": 0.7194,
+        "decisions": 620,
+        "decisions_per_sec": 32.2545,
+        "escalated_decisions": 0,
+        "escalation_rate": 0.0,
+        "ece": null,
+        "cost": {
+          "d1_calls": 226,
+          "degrade_retries": 0,
+          "wall_seconds": 19.2221,
+          "ensemble_consults": 0
+        }
+      },
+      "organ_verdict": "LIVE"
+    }
+  ],
+  "aggregate": {
+    "jev_typed": {
+      "completed": 100.0,
+      "makespan": 155.0,
+      "weighted_completion_cost": 37482.0,
+      "deadline_misses": 46.0,
+      "mean_turnaround": 62.5,
+      "p95_interactive_turnaround": 82.0,
+      "cpu_utilisation": 0.5484
+    }
+  }
+}

@@ -1106,7 +1106,7 @@
 {"deadline": 180, "event": "completion", "kind": "backup", "on_time": true, "task": "T082", "tick": 176, "turnaround": 170}
 {"candidates": 1, "controller": "jev_warm", "domain": "disk", "event": "decision", "selected": ["T082"], "tick": 176}
 {"candidates": 0, "controller": "jev_warm", "domain": "network", "event": "decision", "selected": [], "tick": 176}
-{"completed": 100, "controller": "jev_warm", "cpu_utilisation": 0.4788, "deadline_misses": 28, "deadlock_ticks": 0, "disk_utilisation": 0.8333, "event": "episode_summary", "makespan": 177, "mean_turnaround": 61.59, "network_utilisation": 0.5254, "p95_interactive_turnaround": 23, "seed": 104400, "simulation_seconds": 0.4394, "total": 100, "unfinished": [], "weighted_completion_cost": 31815}
+{"completed": 100, "controller": "jev_warm", "cpu_utilisation": 0.4788, "deadline_misses": 28, "deadlock_ticks": 0, "disk_utilisation": 0.8333, "event": "episode_summary", "makespan": 177, "mean_turnaround": 61.59, "network_utilisation": 0.5254, "p95_interactive_turnaround": 23, "seed": 104400, "simulation_seconds": 0.803, "total": 100, "unfinished": [], "weighted_completion_cost": 31815}
 {"cpu": 4, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 3, "release": 0, "task": "T000"}
 {"cpu": 4, "dependencies": [], "event": "task_created", "io": 1, "kind": "interactive", "memory": 1, "release": 0, "task": "T001"}
 {"cpu": 5, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 1, "release": 0, "task": "T002"}
@@ -2219,7 +2219,7 @@
 {"deadline": 179, "event": "completion", "kind": "backup", "on_time": true, "task": "T085", "tick": 177, "turnaround": 170}
 {"candidates": 1, "controller": "jev_warm", "domain": "disk", "event": "decision", "selected": ["T085"], "tick": 177}
 {"candidates": 0, "controller": "jev_warm", "domain": "network", "event": "decision", "selected": [], "tick": 177}
-{"completed": 100, "controller": "jev_warm", "cpu_utilisation": 0.4775, "deadline_misses": 28, "deadlock_ticks": 0, "disk_utilisation": 0.8343, "event": "episode_summary", "makespan": 178, "mean_turnaround": 60.55, "network_utilisation": 0.5281, "p95_interactive_turnaround": 26, "seed": 104401, "simulation_seconds": 0.5471, "total": 100, "unfinished": [], "weighted_completion_cost": 30706}
+{"completed": 100, "controller": "jev_warm", "cpu_utilisation": 0.4775, "deadline_misses": 28, "deadlock_ticks": 0, "disk_utilisation": 0.8343, "event": "episode_summary", "makespan": 178, "mean_turnaround": 60.55, "network_utilisation": 0.5281, "p95_interactive_turnaround": 26, "seed": 104401, "simulation_seconds": 0.9706, "total": 100, "unfinished": [], "weighted_completion_cost": 30706}
 {"cpu": 2, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 1, "release": 0, "task": "T000"}
 {"cpu": 2, "dependencies": [], "event": "task_created", "io": 2, "kind": "interactive", "memory": 1, "release": 0, "task": "T001"}
 {"cpu": 4, "dependencies": [], "event": "task_created", "io": 3, "kind": "interactive", "memory": 2, "release": 0, "task": "T002"}
@@ -3292,4 +3292,4 @@
 {"deadline": 177, "event": "completion", "kind": "backup", "on_time": true, "task": "T088", "tick": 167, "turnaround": 164}
 {"candidates": 1, "controller": "jev_warm", "domain": "disk", "event": "decision", "selected": ["T088"], "tick": 167}
 {"candidates": 0, "controller": "jev_warm", "domain": "network", "event": "decision", "selected": [], "tick": 167}
-{"completed": 100, "controller": "jev_warm", "cpu_utilisation": 0.5045, "deadline_misses": 27, "deadlock_ticks": 0, "disk_utilisation": 0.8125, "event": "episode_summary", "makespan": 168, "mean_turnaround": 58.24, "network_utilisation": 0.5536, "p95_interactive_turnaround": 23, "seed": 104402, "simulation_seconds": 0.5438, "total": 100, "unfinished": [], "weighted_completion_cost": 29914}
+{"completed": 100, "controller": "jev_warm", "cpu_utilisation": 0.5045, "deadline_misses": 27, "deadlock_ticks": 0, "disk_utilisation": 0.8125, "event": "episode_summary", "makespan": 168, "mean_turnaround": 58.24, "network_utilisation": 0.5536, "p95_interactive_turnaround": 23, "seed": 104402, "simulation_seconds": 0.9593, "total": 100, "unfinished": [], "weighted_completion_cost": 29914}

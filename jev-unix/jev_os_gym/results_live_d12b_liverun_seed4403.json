@@ -1,0 +1,87 @@
+{
+  "experiment": "JEV-OS Gym v0.2",
+  "spec": "SPEC-32 evidence fix: live d1-2B re-run (family [4400, 4401, 4402, 4403])",
+  "tasks_per_episode": 100,
+  "episodes": 1,
+  "seed_start": 4403,
+  "warmup_episodes": 3,
+  "decision_interval": 2,
+  "endpoint": "http://192.168.0.33:8180",
+  "model": "d1-2B",
+  "shared_seed_family": [
+    4400,
+    4401,
+    4402,
+    4403
+  ],
+  "ledger_dir": "ledger_liverun",
+  "organ_provenance": true,
+  "results": [
+    {
+      "controller": "jev_typed",
+      "seed": 4403,
+      "completed": 100,
+      "total": 100,
+      "makespan": 160,
+      "weighted_completion_cost": 41726,
+      "deadline_misses": 48,
+      "mean_turnaround": 67.78,
+      "p95_interactive_turnaround": 99,
+      "cpu_utilisation": 0.5328,
+      "disk_utilisation": 0.9156,
+      "network_utilisation": 0.6813,
+      "unfinished": [],
+      "simulation_seconds": 20.1381,
+      "deadlock_ticks": 0,
+      "organ_census": {
+        "d1_answered": 256,
+        "fallback": 0,
+        "fallback_by_reason": {},
+        "total_decisions": 256,
+        "d1_post_calls": 244,
+        "degrade_retries": 0
+      },
+      "policy": "P4_d1_2B",
+      "workload_family": "standard-100",
+      "decision_stats": {
+        "tasks_completed": 100,
+        "turnaround": {
+          "n": 100,
+          "mean": 67.78,
+          "p50": 64.0,
+          "p95": 143.0
+        },
+        "turnaround_interactive": {
+          "n": 20,
+          "mean": 53.5,
+          "p50": 52.0,
+          "p95": 99.0
+        },
+        "jain_fairness": 0.7342,
+        "decisions": 640,
+        "decisions_per_sec": 31.7806,
+        "escalated_decisions": 0,
+        "escalation_rate": 0.0,
+        "ece": null,
+        "cost": {
+          "d1_calls": 244,
+          "degrade_retries": 0,
+          "wall_seconds": 20.1381,
+          "ensemble_consults": 0
+        }
+      },
+      "organ_verdict": "LIVE"
+    }
+  ],
+  "aggregate": {
+    "jev_typed": {
+      "completed": 100.0,
+      "makespan": 160.0,
+      "weighted_completion_cost": 41726.0,
+      "deadline_misses": 48.0,
+      "mean_turnaround": 67.78,
+      "p95_interactive_turnaround": 99.0,
+      "cpu_utilisation": 0.5328
+    }
+  }
+}
