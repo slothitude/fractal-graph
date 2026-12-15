@@ -305,9 +305,10 @@ def test_shadow_run_cli_passes_adversarial_to_the_corpus(monkeypatch, tmp_path):
 
     class _FakeDriver:
         def __init__(self, decider, entries, ledger, reports, anchor,
-                     batch_size=500):
+                     batch_size=500, refit_floor_mode="free", floor_min=None):
             captured["entries"] = entries
             captured["adversarial_tagged"] = len(_adversarial(entries))
+            captured["refit_floor_mode"] = refit_floor_mode
 
         def run(self, limit=None, pace_budget_s=None, enforce_stop_rule=True):
             captured["limit"] = limit
@@ -333,6 +334,7 @@ def test_shadow_run_cli_passes_adversarial_to_the_corpus(monkeypatch, tmp_path):
                             "--total", "600", "--limit", "0"])
     assert code == 0
     assert captured["adversarial_tagged"] == 60      # house mix: 10% of 600
+    assert captured["refit_floor_mode"] == "free"    # default mode unchanged
 
 
 def test_resume_guard_rejects_a_different_corpus_composition(tmp_path):

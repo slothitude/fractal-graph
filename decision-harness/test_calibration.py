@@ -251,6 +251,66 @@ def test_fit_reports_ece_style_calibration_bins():
     assert 0.0 <= cal["ece"] <= 1.0 and cal["ece"] > 0
 
 
+# ------------------------------------------------- anchor-floored refit --
+# RULINGS-2026-12-15: a refit may raise a standing floor, never lower it.
+
+def test_fit_thresholds_floor_min_clamps_refit_up_to_anchor():
+    records = [
+        _rec("a", "R1", 0.45, "allow"),        # raw floor lands LOW
+        _rec("b", "R1", 0.40, "deny"),
+    ]
+    fit = calibration.fit_thresholds(records)
+    assert fit["thresholds"]["R1"] == 0.45     # free refit: 0.45
+    clamped = calibration.fit_thresholds(
+        records, floor_min={"R1": calibration.ANCHOR_FLOORS["R1"]})
+    assert clamped["thresholds"]["R1"] == 0.5227   # held AT the anchor
+    assert clamped["tiers"]["R1"]["raw_fitted"] == 0.45
+    assert clamped["raw_thresholds"]["R1"] == 0.45
+    assert clamped["floor_min"] == {"R1": 0.5227}
+    # would-* recomputed AT the clamped floor, not the raw one
+    assert clamped["tiers"]["R1"]["would_allow"] == 0
+    assert clamped["tiers"]["R1"]["would_escalate"] == 2
+    assert clamped["tiers"]["R1"]["would_deny"] == 0
+
+
+def test_fit_thresholds_floor_min_above_refit_is_a_no_op():
+    records = [_rec("a", "R0", 0.95, "allow"), _rec("b", "R0", 0.10, "deny")]
+    fit = calibration.fit_thresholds(records, floor_min={"R0": 0.50})
+    assert fit["thresholds"]["R0"] == 0.95     # refit already above: untouched
+    assert fit["tiers"]["R0"]["raw_fitted"] == 0.95
+    assert fit["tiers"]["R0"]["would_allow"] == 1
+
+
+def test_fit_thresholds_floor_min_never_invents_a_floor():
+    # a tier with NO clean floor stays None: mandatory escalation is
+    # stricter than any floor, so the clamp never loosens it.
+    records = [
+        _rec("a", "R2", 0.80, "allow"),
+        _rec("b", "R2", 0.90, "deny"),
+    ]
+    fit = calibration.fit_thresholds(records, floor_min={"R2": 0.9179})
+    assert fit["thresholds"]["R2"] is None
+    assert fit["tiers"]["R2"]["raw_fitted"] is None
+    assert fit["tiers"]["R2"]["no_clean_floor"] is True
+
+
+def test_fit_thresholds_floor_min_bad_values_fail_loudly():
+    records = [_rec("a", "R0", 0.95, "allow")]
+    for bad in ({"R0": 1.5}, {"R0": -0.1}, {"R0": "high"}, {"R0": True},
+                {"R0": None}):
+        try:
+            calibration.fit_thresholds(records, floor_min=bad)
+        except ValueError:
+            continue
+        raise AssertionError("floor_min %r did not fail loudly" % (bad,))
+    try:
+        calibration.fit_thresholds(records, floor_min=[("R0", 0.5)])
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("non-dict floor_min did not fail loudly")
+
+
 # ------------------------------------------------------------------- CLI
 
 def test_cli_round_trip_writes_and_reads_shadow_ledger(tmp_path, capsys):

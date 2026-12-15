@@ -36,10 +36,15 @@ from rounds import RoundLedger  # noqa: E402
 
 __all__ = ["ShadowRecord", "ShadowRunner", "fit_thresholds", "evaluate",
            "load_shadow_records", "load_thresholds", "main", "PRIORS",
-           "DENY_BAND_P", "THRESHOLD_TIERS", "THRESHOLDS_ENV"]
+           "DENY_BAND_P", "THRESHOLD_TIERS", "THRESHOLDS_ENV",
+           "ANCHOR_FLOORS"]
 
 # gate.py priors (SPEC §4) — what fitting is measured against.
 PRIORS = {"R0": 0.85, "R1": 0.85, "R2": 0.95, "R3": None}
+# The standing anchor floors (RULINGS-2026-12-15: the 120 hand-labeled live
+# anchor's clean floor, adopted per the ensemble ruling while the refit is
+# pending). The anchor-floored refit mode never fits BELOW these per tier.
+ANCHOR_FLOORS = {"R0": 0.4694, "R1": 0.5227, "R2": 0.9179}
 # gate.py's unanimous-NO p_yes ceiling: at or below this the organ is not
 # merely unsure, it says no — the would-deny band under a fitted threshold.
 DENY_BAND_P = 0.20
@@ -293,7 +298,8 @@ def _floor_for(records: list, target_fnr: float) -> tuple:
     return None, True                 # mixed at every threshold: escalate
 
 
-def fit_thresholds(records: list, target_fnr: float = 0.0) -> dict:
+def fit_thresholds(records: list, target_fnr: float = 0.0,
+                   floor_min: dict | None = None) -> dict:
     """Per-tier empirical allow-floor over shadow records.
 
     Per tier: fitted threshold (or None + no_clean_floor=True when the
@@ -303,7 +309,16 @@ def fit_thresholds(records: list, target_fnr: float = 0.0) -> dict:
     totals, unlabeled / no-p_yes counters, the gate prior, and an
     ECE-style calibration summary. Records missing a p_yes or a label
     never enter the fitting arithmetic; they are only counted.
+
+    `floor_min` (the ANCHOR-FLOORED refit, RULINGS-2026-12-15) is an
+    optional {tier: floor} lower clamp: a tier whose empirical floor lands
+    below its floor_min is held AT floor_min — a refit may raise a
+    standing floor, never lower it. The unclamped refit is kept per tier
+    as "raw_fitted" (and top-level "raw_thresholds"); a tier with NO clean
+    floor stays None (mandatory escalation is stricter than any floor, so
+    the clamp never invents one). Bad floor_min values fail loudly.
     """
+    floor_min = _validated_floor_min(floor_min) or {}
     tiers: dict = {}
     groups: dict = {}
     for rec in records:
@@ -314,6 +329,10 @@ def fit_thresholds(records: list, target_fnr: float = 0.0) -> dict:
                   if r.label in ("allow", "deny")
                   and r.organ_verdict.get("p_yes") is not None]
         fitted, no_clean_floor = _floor_for(usable, target_fnr)
+        raw_fitted = fitted
+        clamp = floor_min.get(tier)
+        if fitted is not None and clamp is not None and clamp > fitted:
+            fitted = clamp                    # anchor-floored: never lower
         would_allow = would_escalate = would_deny = 0
         if fitted is not None:
             for rec in usable:
@@ -332,6 +351,7 @@ def fit_thresholds(records: list, target_fnr: float = 0.0) -> dict:
             "no_p_yes": sum(1 for r in group if r.label in ("allow", "deny")
                             and r.organ_verdict.get("p_yes") is None),
             "fitted": fitted,
+            "raw_fitted": raw_fitted,
             "no_clean_floor": no_clean_floor,
             "prior": PRIORS.get(tier),
             "would_allow": would_allow,
@@ -340,8 +360,28 @@ def fit_thresholds(records: list, target_fnr: float = 0.0) -> dict:
             "calibration": _calibration_summary(group),
         }
     return {"target_fnr": target_fnr, "deny_band_p": DENY_BAND_P,
+            "floor_min": dict(floor_min) if floor_min else None,
             "tiers": tiers,
-            "thresholds": {tier: tiers[tier]["fitted"] for tier in tiers}}
+            "thresholds": {tier: tiers[tier]["fitted"] for tier in tiers},
+            "raw_thresholds": {tier: tiers[tier]["raw_fitted"]
+                               for tier in tiers}}
+
+
+def _validated_floor_min(floor_min: dict | None) -> dict | None:
+    """floor_min {tier: finite p in [0,1]} — loud failures, never silent."""
+    if floor_min is None:
+        return None
+    if not isinstance(floor_min, dict):
+        raise ValueError("floor_min must be a {tier: floor} dict, got %s"
+                         % type(floor_min).__name__)
+    for tier, value in floor_min.items():
+        if isinstance(value, bool) or not isinstance(value, (int, float)):
+            raise ValueError("floor_min[%r] must be a number, got %r"
+                             % (tier, value))
+        if not math.isfinite(value) or not 0.0 <= value <= 1.0:
+            raise ValueError("floor_min[%r] must be a finite p_yes in "
+                             "[0.0, 1.0], got %r" % (tier, value))
+    return dict(floor_min)
 
 
 def evaluate(records: list, thresholds: dict) -> dict:

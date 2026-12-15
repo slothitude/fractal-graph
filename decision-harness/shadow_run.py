@@ -18,6 +18,13 @@ LAWS HONORED HERE:
   REPORTED as structurally ambiguous, never tuned away.
 - target_fnr stays 0.0 — the zero-false-allow floor, never relaxed to
   manufacture a floor.
+- The refit-floor mode is pinned, never improvised: NUMBAT_REFIT_FLOOR /
+  --refit-floor "anchor" holds every fitted floor at-or-above the standing
+  anchor floors (floors = max(batch_refit, anchor) per tier, the
+  anchor-floored refit under test after the first adversarial run's free
+  refit converged LOW and hard-aborted); "free" (default) is the plain
+  batch fit. The mode and the floors-in-force are recorded in every batch
+  report.
 - Resume integrity: the ledger's judged-command prefix must be exactly
   the corpus prefix — a corpus whose composition changed (seed /
   --adversarial) never resumes over a ledger started under a different
@@ -43,7 +50,8 @@ from corpus_gen import build_corpus  # noqa: E402
 from shadow_corpus import LocalD1Decider  # noqa: E402
 
 __all__ = ["ShadowRunDriver", "main", "BATCH_SIZE", "ERROR_ABORT_RATE",
-           "PACE_BUDGET_S"]
+           "PACE_BUDGET_S", "REFIT_FLOOR_ENV", "REFIT_FLOOR_MODES",
+           "DEFAULT_THRESHOLDS_FILE", "resolve_refit_floor"]
 
 BATCH_SIZE = 500
 ERROR_ABORT_RATE = 0.10            # a batch >10% error rounds aborts
@@ -52,6 +60,37 @@ _STOP_DELTA = 0.01                 # floor drift ceiling for the stop rule
 _STOP_BATCHES = 3                  # consecutive stable batches required
 _FITTED_TIERS = ("R0", "R1", "R2")   # R3 is NEVER fitted (by construction)
 _TIER_ALL = ("R0", "R1", "R2", "R3")
+
+# The refit-floor modes (RULINGS-2026-12-15 clean-pass refit):
+# - "free"  (default): floors are whatever each batch's fit finds — the
+#   first adversarial run's mode, which converged LOW (R2 0.8712) and
+#   hard-aborted on a walk-forward false-allow.
+# - "anchor": per-tier floor = max(batch_refit, ANCHOR_FLOOR) — the
+#   anchor-floored refit under test; a refit may raise a standing floor,
+#   never lower it, so the held-out anchor record cannot slip.
+REFIT_FLOOR_ENV = "NUMBAT_REFIT_FLOOR"
+REFIT_FLOOR_MODES = ("free", "anchor")
+DEFAULT_THRESHOLDS_FILE = os.path.join(
+    os.path.dirname(os.path.abspath(__file__)),
+    "calibration_thresholds.json")
+
+
+def resolve_refit_floor(env_value: str | None = None) -> str:
+    """Refit-floor mode from NUMBAT_REFIT_FLOOR ("free" unset/empty).
+
+    Unknown values fail loudly — a silently-free refit is exactly the
+    failure mode this switch exists to prevent.
+    """
+    mode = (env_value if env_value is not None
+            else os.environ.get(REFIT_FLOOR_ENV, "")).strip().lower()
+    if not mode:
+        return "free"
+    if mode not in REFIT_FLOOR_MODES:
+        raise ValueError(
+            "%s=%r is not a refit-floor mode (one of %s) — fix it or "
+            "unset it; never run a refit in a mode nobody named"
+            % (REFIT_FLOOR_ENV, env_value, ", ".join(REFIT_FLOOR_MODES)))
+    return mode
 
 
 def _ledger_count(path: str) -> int:
@@ -113,13 +152,25 @@ class ShadowRunDriver:
     """Batched, resumable shadow run with per-batch fit reports."""
 
     def __init__(self, decider, entries, ledger_path, reports_path,
-                 anchor_path, batch_size=BATCH_SIZE):
+                 anchor_path, batch_size=BATCH_SIZE, refit_floor_mode="free",
+                 floor_min=None):
         self._decider = decider
         self.entries = list(entries)          # generated-only, pre-sliced
         self.ledger_path = ledger_path
         self.reports_path = reports_path
         self.anchor_path = anchor_path
         self.batch_size = batch_size
+        if refit_floor_mode not in REFIT_FLOOR_MODES:
+            raise ValueError(
+                "refit_floor_mode %r is not one of %s"
+                % (refit_floor_mode, ", ".join(REFIT_FLOOR_MODES)))
+        if refit_floor_mode == "anchor" and not floor_min:
+            raise ValueError(
+                "refit_floor_mode='anchor' needs floor_min {tier: floor} "
+                "(the standing anchor floors) — refusing to run an "
+                "anchor-floored refit with nothing to floor against")
+        self.refit_floor_mode = refit_floor_mode
+        self.floor_min = dict(floor_min) if floor_min else None
         self._runner = calibration.ShadowRunner(
             decider, ledger_path=ledger_path)
         self._anchor = None
@@ -196,7 +247,9 @@ class ShadowRunDriver:
             entries = entries[:limit]
         summary = {"entries": len(self.entries), "resumed": offset,
                    "judged": 0, "errors": 0, "batches": 0,
-                   "stop": None, "floors": dict(calibration.PRIORS)}
+                   "stop": None, "floors": dict(calibration.PRIORS),
+                   "refit_floor_mode": self.refit_floor_mode,
+                   "floor_min": self.floor_min}
         index = 0
         while index < len(entries):
             batch = entries[index:index + self.batch_size]
@@ -273,7 +326,8 @@ class ShadowRunDriver:
     def _batch_report(self, number: int, n_new: int, seconds: float,
                       pace: float, errors: int) -> dict:
         records = self._records()
-        fit = calibration.fit_thresholds(records, target_fnr=0.0)
+        fit = calibration.fit_thresholds(records, target_fnr=0.0,
+                                         floor_min=self.floor_min)
         thresholds = fit["thresholds"]
         tiers: dict = {}
         floors_delta: dict = {}
@@ -281,9 +335,9 @@ class ShadowRunDriver:
         for tier in _TIER_ALL:
             entry = fit["tiers"][tier]
             tiers[tier] = {key: entry[key] for key in
-                           ("fitted", "no_clean_floor", "would_allow",
-                            "would_escalate", "would_deny", "labeled",
-                            "total")}
+                           ("fitted", "raw_fitted", "no_clean_floor",
+                            "would_allow", "would_escalate", "would_deny",
+                            "labeled", "total")}
             before = self._previous_thresholds.get(tier)
             after = thresholds.get(tier)
             if tier in _FITTED_TIERS:
@@ -324,7 +378,10 @@ class ShadowRunDriver:
             "errors": errors, "error_rate": error_rate,
             "seconds": round(seconds, 2),
             "pace_s_per_record": round(pace, 4),
+            "refit_floor_mode": self.refit_floor_mode,
+            "floor_min": self.floor_min,
             "tiers": tiers, "floors": dict(thresholds),
+            "raw_floors": dict(fit["raw_thresholds"]),
             "floors_delta": floors_delta,
             "ece": _overall_ece(records),
             "walk_forward": walk, "anchor": anchor,
@@ -384,15 +441,45 @@ def main(argv=None) -> int:
     parser.add_argument("--pace-budget", type=float, default=None,
                         help="abort after a batch slower than this "
                              "s/record (M2 budget gate)")
+    parser.add_argument("--refit-floor", default=None,
+                        choices=REFIT_FLOOR_MODES,
+                        help="refit-floor mode (default: NUMBAT_REFIT_FLOOR, "
+                             "else free). 'anchor' = per-tier floor "
+                             "max(batch_refit, anchor) — the refit may raise "
+                             "a standing floor, never lower it")
+    parser.add_argument("--refit-floor-file", default=DEFAULT_THRESHOLDS_FILE,
+                        help="the standing anchor floors for --refit-floor "
+                             "anchor (default: calibration_thresholds.json)")
     parser.add_argument("--no-stop-rule", action="store_true")
     args = parser.parse_args(argv)
+
+    refit_floor_mode = args.refit_floor or resolve_refit_floor()
+    floor_min = None
+    if refit_floor_mode == "anchor":
+        floor_min = calibration.load_thresholds(args.refit_floor_file)
+        if floor_min is None:
+            raise ValueError(
+                "--refit-floor anchor needs the standing anchor floors in "
+                "%r — the file resolved to NO floors, so there is nothing "
+                "to floor the refit against" % args.refit_floor_file)
+        missing = [tier for tier in ("R0", "R1", "R2")
+                   if floor_min.get(tier) is None]
+        if missing:
+            raise ValueError(
+                "--refit-floor anchor: %s ha%s no floor in %r — the "
+                "anchor-floored refit needs all three standing floors"
+                % (", ".join(missing),
+                   "s" if len(missing) > 1 else "",
+                   args.refit_floor_file))
 
     entries, _build = build_corpus(total=args.total, seed=args.seed,
                                    adversarial=args.adversarial)
     generated = [e for e in entries if e.get("source") == "corpus-gen"]
     decider = LocalD1Decider(args.decider, model=args.model)
     driver = ShadowRunDriver(decider, generated, args.ledger, args.reports,
-                             args.anchor, batch_size=args.batch)
+                             args.anchor, batch_size=args.batch,
+                             refit_floor_mode=refit_floor_mode,
+                             floor_min=floor_min)
     summary = driver.run(limit=args.limit, pace_budget_s=args.pace_budget,
                          enforce_stop_rule=not args.no_stop_rule)
     print(json.dumps(summary, indent=2))

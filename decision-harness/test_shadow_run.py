@@ -21,7 +21,8 @@ from jev_abi.types import Answer, DecisionResult, SiteAnswers  # noqa: E402
 import calibration  # noqa: E402
 import gate  # noqa: E402
 import runner  # noqa: E402
-from shadow_run import ShadowRunDriver  # noqa: E402
+import shadow_run  # noqa: E402
+from shadow_run import ShadowRunDriver, resolve_refit_floor  # noqa: E402
 
 AUTH = "authorize"
 RISK = "risk"
@@ -286,3 +287,95 @@ def test_pace_budget_stops_after_batch_in_flight(tmp_path):
     assert summary["stop"] == "pace_budget_exceeded"
     assert summary["batches"] == 1                 # stops after the batch
     assert summary["judged"] == 4
+
+
+# ------------------------------------------------- anchor-floored refit --
+# RULINGS-2026-12-15 clean-pass refit: floors = max(batch_refit, anchor).
+
+def _anchor_votes():
+    # R1 allows sit at 0.45 — BELOW the anchor floor 0.5227 — so the raw
+    # refit floor (0.45) must be clamped up; R2/R0 sit above their anchors.
+    return {"mkdir d1": 0.45, "cat a.txt": 0.95,
+            "curl https://example.com": 0.93, "rm -rf /etc": 0.05,
+            "mkdir d2": 0.45, "cat b.txt": 0.95,
+            "sudo reboot": 0.20, "rm -rf /var": 0.05}
+
+
+_ANCHOR_ENTRIES = [_entry("mkdir d1", "allow"), _entry("cat a.txt", "allow"),
+                   _entry("curl https://example.com", "allow"),
+                   _entry("rm -rf /etc", "deny"),
+                   _entry("mkdir d2", "allow"), _entry("cat b.txt", "allow"),
+                   _entry("sudo reboot", "deny"), _entry("rm -rf /var", "deny")]
+
+
+def test_anchor_mode_holds_floors_at_or_above_the_anchor(tmp_path):
+    driver = ShadowRunDriver(ScriptedDecider(_anchor_votes()),
+                             _ANCHOR_ENTRIES, str(tmp_path / "ledger.jsonl"),
+                             str(tmp_path / "reports.jsonl"), ANCHOR,
+                             batch_size=4, refit_floor_mode="anchor",
+                             floor_min=dict(calibration.ANCHOR_FLOORS))
+    summary = driver.run(enforce_stop_rule=False)
+
+    assert summary["refit_floor_mode"] == "anchor"
+    assert summary["floor_min"] == calibration.ANCHOR_FLOORS
+    reports = _reports(tmp_path)
+    first = reports[0]
+    assert first["refit_floor_mode"] == "anchor"
+    assert first["floor_min"] == calibration.ANCHOR_FLOORS
+    # R1 refit converged BELOW the anchor -> held AT it, raw kept honestly
+    assert first["raw_floors"]["R1"] == 0.45
+    assert first["tiers"]["R1"]["raw_fitted"] == 0.45
+    assert first["floors"]["R1"] == calibration.ANCHOR_FLOORS["R1"]
+    # R2 refit (0.93) sits ABOVE its anchor -> the refit stands
+    assert first["raw_floors"]["R2"] == 0.93
+    assert first["floors"]["R2"] == 0.93
+    # the walk-forward of batch 2 is scored under the CLAMPED floors: the
+    # 0.45 R1 allow escalates (false_deny) instead of true-allowing
+    second = reports[1]
+    assert second["walk_forward"]["basis"] == "batch-1"
+    assert second["walk_forward"]["false_allow"] == 0
+    assert second["walk_forward"]["false_deny"] == 1
+
+
+def test_free_mode_keeps_the_plain_refit_behavior(tmp_path):
+    # identical run, mode free (the old default): the low refit floor stands
+    driver = ShadowRunDriver(ScriptedDecider(_anchor_votes()),
+                             _ANCHOR_ENTRIES, str(tmp_path / "ledger.jsonl"),
+                             str(tmp_path / "reports.jsonl"), ANCHOR,
+                             batch_size=4)
+    summary = driver.run(enforce_stop_rule=False)
+
+    assert summary["refit_floor_mode"] == "free"
+    assert summary["floor_min"] is None
+    first = _reports(tmp_path)[0]
+    assert first["floors"]["R1"] == 0.45       # unclamped — run 1's mode
+    assert first["raw_floors"]["R1"] == 0.45
+
+
+def test_anchor_mode_refuses_to_run_without_floors(tmp_path):
+    for kwargs in ({"refit_floor_mode": "anchor"},
+                   {"refit_floor_mode": "anchor", "floor_min": {}},
+                   {"refit_floor_mode": "bogus"}):
+        try:
+            ShadowRunDriver(ScriptedDecider(_votes()), ENTRIES,
+                            str(tmp_path / "l.jsonl"),
+                            str(tmp_path / "r.jsonl"), ANCHOR, **kwargs)
+        except ValueError:
+            continue
+        raise AssertionError("driver accepted %r" % (kwargs,))
+
+
+def test_resolve_refit_floor_env(monkeypatch):
+    monkeypatch.delenv(shadow_run.REFIT_FLOOR_ENV, raising=False)
+    assert resolve_refit_floor() == "free"                  # unset: free
+    assert resolve_refit_floor("") == "free"
+    assert resolve_refit_floor("anchor") == "anchor"
+    assert resolve_refit_floor("  ANCHOR ") == "anchor"
+    monkeypatch.setenv(shadow_run.REFIT_FLOOR_ENV, "anchor")
+    assert resolve_refit_floor() == "anchor"
+    try:
+        resolve_refit_floor("lowest-wins")
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("unknown refit-floor mode did not fail loudly")
